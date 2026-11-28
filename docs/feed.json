@@ -1,20 +1,80 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "43284db459afd003",
+      "id": "1740e3b3cfa1d8e9",
       "category": "honmei",
-      "title": "スイスブランドOn：日本展開でオンライン・店舗決済統合による購買体験の最適化",
-      "excerpt": "OnがAdyenの統合決済でオンラインと店舗での支払いを一元化し、日本でのユーザー体験の摩擦を排除。",
-      "source": "Adyen（ケーススタディ）",
+      "title": "NTTドコモ、Genesys CloudでコンタクトセンターをオムニチャネルAI化し応答効率とCX改善",
+      "excerpt": "Genesys Cloudの導入により、複数チャネル対応とAI支援により応対後作業が大幅削減、NPSやコスト改善も実現された事例。",
+      "source": "Genesys Customer Stories",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "通信",
+      "mechanismTags": [
+        "オムニチャネル統合",
+        "AIによる業務効率化"
+      ],
+      "url": "https://www.genesys.com/customer-stories/ntt-docomo"
+    },
+    {
+      "id": "328a28f04d12acd8",
+      "category": "ekkyou",
+      "title": "佐久市が自治サービスにLINEを活用し職員のUI改善含む運用効率化と市民利便性向上",
+      "excerpt": "自治体サービス予約をLINE限定とし、職員用管理画面のUXも整備。市民と職員双方の利便性とDX推進が進んだ自治事例。",
+      "source": "Bot Express",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "行政",
+      "mechanismTags": [
+        "チャット活用予約",
+        "スタッフUX改善"
+      ],
+      "url": "https://note.bot-express.com/n/n5c40ba7808e9"
+    },
+    {
+      "id": "41b3f99bebc53b8c",
+      "category": "ekkyou",
+      "title": "茨城県がRPAで申請処理時間を削減し住民向け対応を高品質化",
+      "excerpt": "RPA導入で年間約35,000時間業務短縮、1件あたり10分の処理時間削減を実現。住民対応の迅速化・品質向上に貢献。",
+      "source": "CCI France Japon",
       "format": "article",
       "estimatedMinutes": 4,
-      "industryTag": "小売",
+      "industryTag": "行政",
       "mechanismTags": [
-        "クロスチャネル決済統合",
-        "摩擦削減"
+        "RPA業務自動化",
+        "処理時間短縮"
       ],
-      "url": "https://www.adyen.com/en_SG/knowledge-hub/on-running-multi-channel"
+      "url": "https://www.ccifj.or.jp/publications/actus/n/news/capgemini-helps-the-ibaraki-prefectural-government-to-transform-its-business-operations-using-robotic-process-automation.html"
+    },
+    {
+      "id": "d41b40b68241491e",
+      "category": "ekkyou",
+      "title": "イギリス鉄道：駅プラットフォームでのカスタマー体験改善プロジェクト",
+      "excerpt": "駅プラットフォームでのサービスデザインにより、待ち時間や動線など感性的価値に着目した体験改善が図られた海外事例。",
+      "source": "経済産業省 商務情報政策局「デジタル産業宣言」報告書",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "交通",
+      "mechanismTags": [
+        "サービスデザイン",
+        "環境可視化"
+      ],
+      "url": "https://www.meti.go.jp/shingikai/mono_info_service/service_design/pdf/20200420_03.pdf"
+    },
+    {
+      "id": "240671867e5156b9",
+      "category": "teiten",
+      "title": "「つくりおき.jp」が公開翌月継続率100％を達成したサービス設計と運用体制",
+      "excerpt": "事前検証に9ヶ月かけ、LINE導入・おまかせ配送・自社キッチン構築などにより公開翌月に継続率100％、成長加速した事例。",
+      "source": "アプリマーケティング研究所",
+      "format": "article",
+      "estimatedMinutes": 7,
+      "industryTag": "食品宅配",
+      "mechanismTags": [
+        "スモールスタート設計",
+        "継続率向上施策"
+      ],
+      "url": "https://appmarketinglabo.net/tsukuriokijp-research/"
     }
   ]
 }

@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://transcom.com/case-studies/retail-leader-awesome-CX",
-    "https://www.webskyne.com/posts/how-a-saas-startup-reduced-churn-by-38-through-strategic-ux-redesign",
-    "https://www.med.kyoto-u.ac.jp/event/8421/",
-    "https://stephenboatright.com/projects/ux-design-case-study-blue-bottle/",
-    "https://markelabo.com/n/n4978ad140741",
     "https://www.concentinc.jp/works/jrw_servicedesign_201908/",
     "https://appmarketinglabo.net/duolingo-growth2024/",
     "https://appmarketinglabo.net/meety-growth/",
@@ -299,14 +294,14 @@
     "https://designers.org/172519",
     "https://appmarketinglabo.net/list/ (該当ページ)",
     "https://mad2007.co.jp/works/q625jghlid.html",
-    "https://www.adyen.com/en_SG/knowledge-hub/on-running-multi-channel"
+    "https://www.adyen.com/en_SG/knowledge-hub/on-running-multi-channel",
+    "https://www.genesys.com/customer-stories/ntt-docomo",
+    "https://note.bot-express.com/n/n5c40ba7808e9",
+    "https://www.ccifj.or.jp/publications/actus/n/news/capgemini-helps-the-ibaraki-prefectural-government-to-transform-its-business-operations-using-robotic-process-automation.html",
+    "https://www.meti.go.jp/shingikai/mono_info_service/service_design/pdf/20200420_03.pdf",
+    "https://appmarketinglabo.net/tsukuriokijp-research/"
   ],
   "titles": [
-    "B2B SaaSでUX再設計により解約率38％削減した事例",
-    "警察手続きをデジタル化し精神的負担を軽減",
-    "Blue Bottleカフェでの注文不安解消UX設計",
-    "なぜ「シャドテン」は年間20億円サブスクに成長できたか",
-    "サービスブループリントで輸送障害時の体験と業務を設計したJR西日本の鉄道体験改善",
     "UXリサーチを元に継続率を伸ばす施策を連続実行したDuolingoの仕組み",
     "「話したい」ボタンに変えたことでマッチング精度が上がったMeetyのUX改善",
     "Uber Eats：地域文化を反映したジャーニー設計でCX統一とKPI連動の仕組み",
@@ -601,6 +596,11 @@
     "Artemis Clinicsの医療ツーリズムアプリ（トルコ）",
     "TVer：オンボーディング簡素化による離脱削減施策",
     "ダスキン：EC-CUBEカスタマイズで会員統合と顧客体験強化",
-    "スイスブランドOn：日本展開でオンライン・店舗決済統合による購買体験の最適化"
+    "スイスブランドOn：日本展開でオンライン・店舗決済統合による購買体験の最適化",
+    "NTTドコモ、Genesys CloudでコンタクトセンターをオムニチャネルAI化し応答効率とCX改善",
+    "佐久市が自治サービスにLINEを活用し職員のUI改善含む運用効率化と市民利便性向上",
+    "茨城県がRPAで申請処理時間を削減し住民向け対応を高品質化",
+    "イギリス鉄道：駅プラットフォームでのカスタマー体験改善プロジェクト",
+    "「つくりおき.jp」が公開翌月継続率100％を達成したサービス設計と運用体制"
   ]
 }
