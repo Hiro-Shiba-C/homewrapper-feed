@@ -1,80 +1,34 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "id": "1740e3b3cfa1d8e9",
+      "id": "b0e8cf9f3376d577",
       "category": "honmei",
-      "title": "NTTドコモ、Genesys CloudでコンタクトセンターをオムニチャネルAI化し応答効率とCX改善",
-      "excerpt": "Genesys Cloudの導入により、複数チャネル対応とAI支援により応対後作業が大幅削減、NPSやコスト改善も実現された事例。",
-      "source": "Genesys Customer Stories",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "通信",
-      "mechanismTags": [
-        "オムニチャネル統合",
-        "AIによる業務効率化"
-      ],
-      "url": "https://www.genesys.com/customer-stories/ntt-docomo"
-    },
-    {
-      "id": "328a28f04d12acd8",
-      "category": "ekkyou",
-      "title": "佐久市が自治サービスにLINEを活用し職員のUI改善含む運用効率化と市民利便性向上",
-      "excerpt": "自治体サービス予約をLINE限定とし、職員用管理画面のUXも整備。市民と職員双方の利便性とDX推進が進んだ自治事例。",
-      "source": "Bot Express",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "行政",
-      "mechanismTags": [
-        "チャット活用予約",
-        "スタッフUX改善"
-      ],
-      "url": "https://note.bot-express.com/n/n5c40ba7808e9"
-    },
-    {
-      "id": "41b3f99bebc53b8c",
-      "category": "ekkyou",
-      "title": "茨城県がRPAで申請処理時間を削減し住民向け対応を高品質化",
-      "excerpt": "RPA導入で年間約35,000時間業務短縮、1件あたり10分の処理時間削減を実現。住民対応の迅速化・品質向上に貢献。",
-      "source": "CCI France Japon",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "行政",
-      "mechanismTags": [
-        "RPA業務自動化",
-        "処理時間短縮"
-      ],
-      "url": "https://www.ccifj.or.jp/publications/actus/n/news/capgemini-helps-the-ibaraki-prefectural-government-to-transform-its-business-operations-using-robotic-process-automation.html"
-    },
-    {
-      "id": "d41b40b68241491e",
-      "category": "ekkyou",
-      "title": "イギリス鉄道：駅プラットフォームでのカスタマー体験改善プロジェクト",
-      "excerpt": "駅プラットフォームでのサービスデザインにより、待ち時間や動線など感性的価値に着目した体験改善が図られた海外事例。",
-      "source": "経済産業省 商務情報政策局「デジタル産業宣言」報告書",
+      "title": "DMM.com：複数サービス横断でのUX最適化とクーポン活用",
+      "excerpt": "DMMの各サービスを統合的にUX最適化し、ジャーニー可視化やUI統一でDMMクーポン活用率を改善した施策",
+      "source": "Cocoda",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "交通",
+      "industryTag": "小売・エンタメ",
       "mechanismTags": [
-        "サービスデザイン",
-        "環境可視化"
+        "ジャーニー可視化",
+        "UI統一"
       ],
-      "url": "https://www.meti.go.jp/shingikai/mono_info_service/service_design/pdf/20200420_03.pdf"
+      "url": "https://cocoda.design/nemo10/p/p13a83c8ba68d"
     },
     {
-      "id": "240671867e5156b9",
-      "category": "teiten",
-      "title": "「つくりおき.jp」が公開翌月継続率100％を達成したサービス設計と運用体制",
-      "excerpt": "事前検証に9ヶ月かけ、LINE導入・おまかせ配送・自社キッチン構築などにより公開翌月に継続率100％、成長加速した事例。",
-      "source": "アプリマーケティング研究所",
+      "id": "22a5de7322963125",
+      "category": "ekkyou",
+      "title": "宇都宮市「教えてミヤリー」LINE UX見直しによる市民利便性向上",
+      "excerpt": "公式LINEのAI応答サービスにサービスデザイン専門家を加え、UX／UI観点でリニューアルした自治体の事例",
+      "source": "宇都宮市DX実現に向けた取組事例集",
       "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "食品宅配",
+      "estimatedMinutes": 5,
+      "industryTag": "行政",
       "mechanismTags": [
-        "スモールスタート設計",
-        "継続率向上施策"
+        "サービスデザイン導入"
       ],
-      "url": "https://appmarketinglabo.net/tsukuriokijp-research/"
+      "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf"
     }
   ]
 }

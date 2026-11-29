@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.concentinc.jp/works/jrw_servicedesign_201908/",
-    "https://appmarketinglabo.net/duolingo-growth2024/",
     "https://appmarketinglabo.net/meety-growth/",
     "https://www.members.co.jp/column/20250428-service-design",
     "https://www.fake.inc/blog/ServiceDesign",
@@ -299,11 +297,11 @@
     "https://note.bot-express.com/n/n5c40ba7808e9",
     "https://www.ccifj.or.jp/publications/actus/n/news/capgemini-helps-the-ibaraki-prefectural-government-to-transform-its-business-operations-using-robotic-process-automation.html",
     "https://www.meti.go.jp/shingikai/mono_info_service/service_design/pdf/20200420_03.pdf",
-    "https://appmarketinglabo.net/tsukuriokijp-research/"
+    "https://appmarketinglabo.net/tsukuriokijp-research/",
+    "https://cocoda.design/nemo10/p/p13a83c8ba68d",
+    "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf"
   ],
   "titles": [
-    "UXリサーチを元に継続率を伸ばす施策を連続実行したDuolingoの仕組み",
-    "「話したい」ボタンに変えたことでマッチング精度が上がったMeetyのUX改善",
     "Uber Eats：地域文化を反映したジャーニー設計でCX統一とKPI連動の仕組み",
     "IKEA／ANA／Monzo：裏側仕組みまで含めた統合的サービス設計事例",
     "e‑Gov：行政サービスでステークホルダー巻き込み UX設計キャッチ＆トライ",
@@ -601,6 +599,8 @@
     "佐久市が自治サービスにLINEを活用し職員のUI改善含む運用効率化と市民利便性向上",
     "茨城県がRPAで申請処理時間を削減し住民向け対応を高品質化",
     "イギリス鉄道：駅プラットフォームでのカスタマー体験改善プロジェクト",
-    "「つくりおき.jp」が公開翌月継続率100％を達成したサービス設計と運用体制"
+    "「つくりおき.jp」が公開翌月継続率100％を達成したサービス設計と運用体制",
+    "DMM.com：複数サービス横断でのUX最適化とクーポン活用",
+    "宇都宮市「教えてミヤリー」LINE UX見直しによる市民利便性向上"
   ]
 }
