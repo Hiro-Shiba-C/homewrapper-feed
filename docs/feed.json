@@ -1,34 +1,35 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
-      "id": "b0e8cf9f3376d577",
+      "id": "14af8c44670daf8c",
       "category": "honmei",
-      "title": "DMM.com：複数サービス横断でのUX最適化とクーポン活用",
-      "excerpt": "DMMの各サービスを統合的にUX最適化し、ジャーニー可視化やUI統一でDMMクーポン活用率を改善した施策",
-      "source": "Cocoda",
+      "title": "ANYTIMESのプラットフォームUX再設計で取引量400％増",
+      "excerpt": "IKEA提携をきっかけに、サポーター向けプレミアム機能やランディングページを刷新し、取引量が4倍増したプラットフォーム設計。",
+      "source": "Skydea（ケーススタディ）",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "小売・エンタメ",
+      "industryTag": "小売・サービス",
       "mechanismTags": [
-        "ジャーニー可視化",
-        "UI統一"
+        "プラットフォーム再設計",
+        "サブスクリプション強化"
       ],
-      "url": "https://cocoda.design/nemo10/p/p13a83c8ba68d"
+      "url": "https://skydea.co/work/anytimes"
     },
     {
-      "id": "22a5de7322963125",
+      "id": "0f42cddbc74e8c63",
       "category": "ekkyou",
-      "title": "宇都宮市「教えてミヤリー」LINE UX見直しによる市民利便性向上",
-      "excerpt": "公式LINEのAI応答サービスにサービスデザイン専門家を加え、UX／UI観点でリニューアルした自治体の事例",
-      "source": "宇都宮市DX実現に向けた取組事例集",
+      "title": "Pieces of Japan：工芸継承と体験設計の越境的アプローチ",
+      "excerpt": "工芸に未来をつなぐ“クラフトビレッジ”構想と、購入体験を超えた持続可能性を提示する体験設計のロングゲーム。",
+      "source": "Wallpaper*",
       "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "行政",
+      "estimatedMinutes": 8,
+      "industryTag": "地域・文化",
       "mechanismTags": [
-        "サービスデザイン導入"
+        "体験を軸にした関係構築",
+        "長期エコシステム設計"
       ],
-      "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf"
+      "url": "https://www.wallpaper.com/design-interiors/pieces-of-japan-tina-koyama-interview"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://appmarketinglabo.net/meety-growth/",
-    "https://www.members.co.jp/column/20250428-service-design",
     "https://www.fake.inc/blog/ServiceDesign",
     "https://www.e‑gov.go.jp/about‑site/e‑gov/servicedesign.html",
     "https://ryoharaguchi.jp/book/service‑ux/",
@@ -299,11 +297,11 @@
     "https://www.meti.go.jp/shingikai/mono_info_service/service_design/pdf/20200420_03.pdf",
     "https://appmarketinglabo.net/tsukuriokijp-research/",
     "https://cocoda.design/nemo10/p/p13a83c8ba68d",
-    "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf"
+    "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf",
+    "https://skydea.co/work/anytimes",
+    "https://www.wallpaper.com/design-interiors/pieces-of-japan-tina-koyama-interview"
   ],
   "titles": [
-    "Uber Eats：地域文化を反映したジャーニー設計でCX統一とKPI連動の仕組み",
-    "IKEA／ANA／Monzo：裏側仕組みまで含めた統合的サービス設計事例",
     "e‑Gov：行政サービスでステークホルダー巻き込み UX設計キャッチ＆トライ",
     "Oh My Glass：自宅試着で眼鏡選びUXを再設計",
     "SUZURI：日次作成者数2倍へ成長させた施策3つ",
@@ -601,6 +599,8 @@
     "イギリス鉄道：駅プラットフォームでのカスタマー体験改善プロジェクト",
     "「つくりおき.jp」が公開翌月継続率100％を達成したサービス設計と運用体制",
     "DMM.com：複数サービス横断でのUX最適化とクーポン活用",
-    "宇都宮市「教えてミヤリー」LINE UX見直しによる市民利便性向上"
+    "宇都宮市「教えてミヤリー」LINE UX見直しによる市民利便性向上",
+    "ANYTIMESのプラットフォームUX再設計で取引量400％増",
+    "Pieces of Japan：工芸継承と体験設計の越境的アプローチ"
   ]
 }
