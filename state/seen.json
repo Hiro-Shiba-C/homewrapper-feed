@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.fake.inc/blog/ServiceDesign",
-    "https://www.e‑gov.go.jp/about‑site/e‑gov/servicedesign.html",
-    "https://ryoharaguchi.jp/book/service‑ux/",
-    "https://appmarketinglabo.net/",
     "https://www.incudata.co.jp/casestudy/",
     "https://www.ntt.com/content/dam/nttcom/hq/jp/business/services/data-utilization/dxplatform/sdpf/simulation/pdf/01.pdf",
     "https://cxclip.karte.io/casestudy/case/",
@@ -299,13 +295,13 @@
     "https://cocoda.design/nemo10/p/p13a83c8ba68d",
     "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf",
     "https://skydea.co/work/anytimes",
-    "https://www.wallpaper.com/design-interiors/pieces-of-japan-tina-koyama-interview"
+    "https://www.wallpaper.com/design-interiors/pieces-of-japan-tina-koyama-interview",
+    "https://www.otsuka-shokai.co.jp/products/case/skgh-dx.html",
+    "https://www.ergonomics.jp/official/page-docs/lecture-report/kansai/2024_kansai.pdf#page=137",
+    "https://www.youtube.com/watch?v=ZggxvUY1NC8",
+    "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf#page=76"
   ],
   "titles": [
-    "e‑Gov：行政サービスでステークホルダー巻き込み UX設計キャッチ＆トライ",
-    "Oh My Glass：自宅試着で眼鏡選びUXを再設計",
-    "SUZURI：日次作成者数2倍へ成長させた施策3つ",
-    "Realとオンライン融合で最高のCX：日産自動車のCDP自走化事例",
     "顧客データ統合によるストレスフリーな航空体験：航空業界CX基盤構築",
     "KARTE活用で天候連動スタイリング提案、CVR2倍達成",
     "飲食モバイルオーダー体験最適化：現場観察でカート行動を改善",
@@ -601,6 +597,10 @@
     "DMM.com：複数サービス横断でのUX最適化とクーポン活用",
     "宇都宮市「教えてミヤリー」LINE UX見直しによる市民利便性向上",
     "ANYTIMESのプラットフォームUX再設計で取引量400％増",
-    "Pieces of Japan：工芸継承と体験設計の越境的アプローチ"
+    "Pieces of Japan：工芸継承と体験設計の越境的アプローチ",
+    "湘南鎌倉総合病院における院内搬送ロボット“temi”導入事例",
+    "血管撮影システムにおける人間中心設計プロセス事例",
+    "渋谷のクリニック空間設計ルームツアー",
+    "市公式LINE「教えてミヤリー」UX見直し事例"
   ]
 }

@@ -1,35 +1,61 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "id": "14af8c44670daf8c",
+      "id": "d60306a7e581f9fa",
       "category": "honmei",
-      "title": "ANYTIMESのプラットフォームUX再設計で取引量400％増",
-      "excerpt": "IKEA提携をきっかけに、サポーター向けプレミアム機能やランディングページを刷新し、取引量が4倍増したプラットフォーム設計。",
-      "source": "Skydea（ケーススタディ）",
+      "title": "湘南鎌倉総合病院における院内搬送ロボット“temi”導入事例",
+      "excerpt": "ロボットによる院内搬送とナレーション付き案内動画で看護師の負担を軽減し、UX向上を実現。",
+      "source": "大塚商会導入事例",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "小売・サービス",
+      "estimatedMinutes": 5,
+      "industryTag": "医療・福祉",
       "mechanismTags": [
-        "プラットフォーム再設計",
-        "サブスクリプション強化"
+        "自動搬送ロボット"
       ],
-      "url": "https://skydea.co/work/anytimes"
+      "url": "https://www.otsuka-shokai.co.jp/products/case/skgh-dx.html"
     },
     {
-      "id": "0f42cddbc74e8c63",
-      "category": "ekkyou",
-      "title": "Pieces of Japan：工芸継承と体験設計の越境的アプローチ",
-      "excerpt": "工芸に未来をつなぐ“クラフトビレッジ”構想と、購入体験を超えた持続可能性を提示する体験設計のロングゲーム。",
-      "source": "Wallpaper*",
+      "id": "071eb2484005a17a",
+      "category": "honmei",
+      "title": "血管撮影システムにおける人間中心設計プロセス事例",
+      "excerpt": "ユーザー調査からプロトタイプ評価まで人間中心設計を徹底し、操作負荷軽減に成功した医療装置設計。",
+      "source": "日本人間工学会関西支部大会資料",
       "format": "article",
-      "estimatedMinutes": 8,
-      "industryTag": "地域・文化",
+      "estimatedMinutes": 6,
+      "industryTag": "医療・福祉",
       "mechanismTags": [
-        "体験を軸にした関係構築",
-        "長期エコシステム設計"
+        "人間中心設計"
       ],
-      "url": "https://www.wallpaper.com/design-interiors/pieces-of-japan-tina-koyama-interview"
+      "url": "https://www.ergonomics.jp/official/page-docs/lecture-report/kansai/2024_kansai.pdf#page=137"
+    },
+    {
+      "id": "bdf2ba92f8f61439",
+      "category": "ekkyou",
+      "title": "渋谷のクリニック空間設計ルームツアー",
+      "excerpt": "光や動線、女性専用エリアや個室待合など不安軽減と動線設計に配慮した空間UX設計。",
+      "source": "YouTube動画",
+      "format": "video",
+      "estimatedMinutes": 10,
+      "industryTag": "医療・福祉",
+      "mechanismTags": [
+        "空間設計／安心動線"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZggxvUY1NC8"
+    },
+    {
+      "id": "3482a76113438d3c",
+      "category": "ekkyou",
+      "title": "市公式LINE「教えてミヤリー」UX見直し事例",
+      "excerpt": "LINE公式による市民対応にサービスデザイン導入、UX/UIを再設計し利便性向上。",
+      "source": "宇都宮市DX実現に向けた取組事例集",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "行政",
+      "mechanismTags": [
+        "サービスデザイン"
+      ],
+      "url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf#page=76"
     }
   ]
 }
