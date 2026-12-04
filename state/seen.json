@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.ntt.com/content/dam/nttcom/hq/jp/business/services/data-utilization/dxplatform/sdpf/simulation/pdf/01.pdf",
-    "https://cxclip.karte.io/casestudy/case/",
-    "https://appmarketinglabo.net/dinii-growth/",
-    "https://appmarketinglabo.net/rentio-marketing/",
     "https://appmarketinglabo.net/?p=30530",
     "https://insightx.tech/cases/marui/",
     "https://www.principle-c.com/case-study/ms-ins/",
@@ -299,13 +295,13 @@
     "https://www.ergonomics.jp/official/page-docs/lecture-report/kansai/2024_kansai.pdf#page=137",
     "https://www.youtube.com/watch?v=ZggxvUY1NC8",
     "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/031/070/100620482896001711441613/jireisyu318.pdf#page=76",
-    "https://tda000421-prd.ad.at.nttdocomo.co.jp/docomo/project/spr/"
+    "https://tda000421-prd.ad.at.nttdocomo.co.jp/docomo/project/spr/",
+    "https://cxkenkyujo.com/cx-success-case-studies-10/",
+    "https://www.members.co.jp/column/20250428-service-design",
+    "https://www.zyyx.jp/works/13926000/",
+    "https://www.intage.co.jp/lp/service/cxm/"
   ],
   "titles": [
-    "KARTE活用で天候連動スタイリング提案、CVR2倍達成",
-    "飲食モバイルオーダー体験最適化：現場観察でカート行動を改善",
-    "レンティオ：返却UX強化とポップアップ導入でCVR1.4倍化",
-    "家族アルバム「みてね」ユーザーテストで共感体験設計を深化",
     "丸井ウェブチャンネルのパーソナライズ基盤を進化させた刷新",
     "三井住友海上のCX向けデータ基盤整備によるUX改善定着",
     "クラブツーリズムのNPSと基幹システム連携による全社CX文化構築",
@@ -601,6 +597,10 @@
     "血管撮影システムにおける人間中心設計プロセス事例",
     "渋谷のクリニック空間設計ルームツアー",
     "市公式LINE「教えてミヤリー」UX見直し事例",
-    "個室スタイルでAI顔診断＋ディスプレイ体験で化粧品購入を再設計｜NTTドコモSmart Powder Room"
+    "個室スタイルでAI顔診断＋ディスプレイ体験で化粧品購入を再設計｜NTTドコモSmart Powder Room",
+    "スシロー：大型タッチディスプレイ「デジロー」による回転寿司体験再定義",
+    "Generali（イタリア保険）：グローバルCX統合と従業員体験最適化",
+    "店頭iPad接客支援アプリ開発事例（ワコール）",
+    "スモールビジネス向けCXM支援で現場展開と現場CX改善の仕組み構築"
   ]
 }

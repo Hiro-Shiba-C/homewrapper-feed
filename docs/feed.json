@@ -1,19 +1,62 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "items": [
     {
-      "id": "4a216beb224a9df2",
+      "id": "c79d9a21c06b51c9",
       "category": "honmei",
-      "title": "個室スタイルでAI顔診断＋ディスプレイ体験で化粧品購入を再設計｜NTTドコモSmart Powder Room",
-      "excerpt": "個室空間＋AI顔診断＋ミラーディスプレイでその場体験をリデザインし、再利用意欲89％・継続意向82％を獲得",
-      "source": "NTTドコモ プロジェクト事例",
+      "title": "スシロー：大型タッチディスプレイ「デジロー」による回転寿司体験再定義",
+      "excerpt": "テーブル設置の大型マルチタッチディスプレイ「デジロー」で注文・回転映像を一体化し、体験価値と効率を両立",
+      "source": "CX研究所",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "小売・美容",
+      "estimatedMinutes": 6,
+      "industryTag": "飲食",
       "mechanismTags": [
-        "体験空間設計"
+        "体験重視デジタル化"
       ],
-      "url": "https://tda000421-prd.ad.at.nttdocomo.co.jp/docomo/project/spr/"
+      "url": "https://cxkenkyujo.com/cx-success-case-studies-10/"
+    },
+    {
+      "id": "1d9ffba6cfab6984",
+      "category": "honmei",
+      "title": "Generali（イタリア保険）：グローバルCX統合と従業員体験最適化",
+      "excerpt": "全社的デザインシステム導入で顧客と従業員両者の体験統一・業務効率向上を実現",
+      "source": "メンバーズ コラム",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "金融・保険",
+      "mechanismTags": [
+        "デザインシステム統合"
+      ],
+      "url": "https://www.members.co.jp/column/20250428-service-design"
+    },
+    {
+      "id": "993e2100363b1824",
+      "category": "ekkyou",
+      "title": "店頭iPad接客支援アプリ開発事例（ワコール）",
+      "excerpt": "接客現場のテンポを止めず誘導できるUIで、提案型接客とECへの応用基盤を構築",
+      "source": "株式会社ジークス",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "小売・ファッション",
+      "mechanismTags": [
+        "接客フロー対応UI"
+      ],
+      "url": "https://www.zyyx.jp/works/13926000/"
+    },
+    {
+      "id": "ef7c4c6489b6c9a3",
+      "category": "ekkyou",
+      "title": "スモールビジネス向けCXM支援で現場展開と現場CX改善の仕組み構築",
+      "excerpt": "来店客体験を定義し店舗にフィードバック、会議体や現場ツールでCX浸透を仕組み化",
+      "source": "インテージ",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "小売・サービス",
+      "mechanismTags": [
+        "CXモニタリング",
+        "現場展開仕組み"
+      ],
+      "url": "https://www.intage.co.jp/lp/service/cxm/"
     }
   ]
 }
