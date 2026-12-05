@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://appmarketinglabo.net/?p=30530",
-    "https://insightx.tech/cases/marui/",
-    "https://www.principle-c.com/case-study/ms-ins/",
-    "https://emotion-tech.co.jp/case/2026/club-tourism/",
     "https://onboarding.co.jp/case/20250409",
     "https://sonicmoov.com/works/decencia",
     "https://www.i-studio.co.jp/whale/dx-ux/",
@@ -299,13 +295,13 @@
     "https://cxkenkyujo.com/cx-success-case-studies-10/",
     "https://www.members.co.jp/column/20250428-service-design",
     "https://www.zyyx.jp/works/13926000/",
-    "https://www.intage.co.jp/lp/service/cxm/"
+    "https://www.intage.co.jp/lp/service/cxm/",
+    "https://www.bebit.co.jp/xd/case/article/carfrontier/",
+    "https://www.meti.go.jp/policy/mono_info_service/healthcare/downloadfiles/bisnessmodel.pdf#page=18",
+    "https://markelabo.com/n/n283cd001bb0d",
+    "https://markelabo.com/n/n719f40c68e5b"
   ],
   "titles": [
-    "丸井ウェブチャンネルのパーソナライズ基盤を進化させた刷新",
-    "三井住友海上のCX向けデータ基盤整備によるUX改善定着",
-    "クラブツーリズムのNPSと基幹システム連携による全社CX文化構築",
-    "ANA Xの旅行予約におけるOnboarding導入で問い合わせ3割削減",
     "DECENCIAによる部門横断型UXワークショップで顧客体験視点に転換",
     "UX起点でDXを一気通貫に──長瀬産業のWeb刷新と営業連携による顧客体験改革",
     "スシローの「デジロー」で回転寿司体験にDXとエンタメ融合",
@@ -601,6 +597,10 @@
     "スシロー：大型タッチディスプレイ「デジロー」による回転寿司体験再定義",
     "Generali（イタリア保険）：グローバルCX統合と従業員体験最適化",
     "店頭iPad接客支援アプリ開発事例（ワコール）",
-    "スモールビジネス向けCXM支援で現場展開と現場CX改善の仕組み構築"
+    "スモールビジネス向けCXM支援で現場展開と現場CX改善の仕組み構築",
+    "タイヤフッド：UX改善でCVR1.3倍、タイヤ購入体験を再設計",
+    "くまもと健康支援研究所「元気が出る大学／学校」自治体×参加者双方から収益を得る仕組み",
+    "TimeTree、ユースケース紹介でカレンダー作成率2倍、利用促進のUX工夫",
+    "CAMPFIRE：スパイク分析×共感でUXを磨き支援を伸ばす"
   ]
 }

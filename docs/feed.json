@@ -1,62 +1,64 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "id": "c79d9a21c06b51c9",
+      "id": "0ced71e8cb5d9d15",
       "category": "honmei",
-      "title": "スシロー：大型タッチディスプレイ「デジロー」による回転寿司体験再定義",
-      "excerpt": "テーブル設置の大型マルチタッチディスプレイ「デジロー」で注文・回転映像を一体化し、体験価値と効率を両立",
-      "source": "CX研究所",
+      "title": "タイヤフッド：UX改善でCVR1.3倍、タイヤ購入体験を再設計",
+      "excerpt": "タイヤ購入と取付予約を一括化し、“思考・手間・時間”のコストを省く設計で、UX改善のみで成約率1.3倍を達成。",
+      "source": "エクスペリエンス・デザイン・パートナー",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "飲食",
+      "estimatedMinutes": 4,
+      "industryTag": "自動車・小売",
       "mechanismTags": [
-        "体験重視デジタル化"
+        "ワンストップ体験",
+        "コスト削減設計"
       ],
-      "url": "https://cxkenkyujo.com/cx-success-case-studies-10/"
+      "url": "https://www.bebit.co.jp/xd/case/article/carfrontier/"
     },
     {
-      "id": "1d9ffba6cfab6984",
-      "category": "honmei",
-      "title": "Generali（イタリア保険）：グローバルCX統合と従業員体験最適化",
-      "excerpt": "全社的デザインシステム導入で顧客と従業員両者の体験統一・業務効率向上を実現",
-      "source": "メンバーズ コラム",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "金融・保険",
-      "mechanismTags": [
-        "デザインシステム統合"
-      ],
-      "url": "https://www.members.co.jp/column/20250428-service-design"
-    },
-    {
-      "id": "993e2100363b1824",
+      "id": "42d8428b9bddcab4",
       "category": "ekkyou",
-      "title": "店頭iPad接客支援アプリ開発事例（ワコール）",
-      "excerpt": "接客現場のテンポを止めず誘導できるUIで、提案型接客とECへの応用基盤を構築",
-      "source": "株式会社ジークス",
+      "title": "くまもと健康支援研究所「元気が出る大学／学校」自治体×参加者双方から収益を得る仕組み",
+      "excerpt": "自治体委託＋高齢者会員料金のハイブリッドモデルにより、政策依存を避けた持続的な健康支援サービス設計。",
+      "source": "経済産業省報告書",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "福祉・高齢者支援",
+      "mechanismTags": [
+        "ハイブリッド収益モデル"
+      ],
+      "url": "https://www.meti.go.jp/policy/mono_info_service/healthcare/downloadfiles/bisnessmodel.pdf#page=18"
+    },
+    {
+      "id": "6cac5882de7d1d56",
+      "category": "ekkyou",
+      "title": "TimeTree、ユースケース紹介でカレンダー作成率2倍、利用促進のUX工夫",
+      "excerpt": "共有カレンダーTimeTreeがユースケース紹介ページを導入、利用者のカレンダー作成率を2倍に高めたUX設計。",
+      "source": "アプリマーケティング研究所",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "小売・ファッション",
+      "industryTag": "教育・コミュニティ",
       "mechanismTags": [
-        "接客フロー対応UI"
+        "ユースケース提示",
+        "内部導線強化"
       ],
-      "url": "https://www.zyyx.jp/works/13926000/"
+      "url": "https://markelabo.com/n/n283cd001bb0d"
     },
     {
-      "id": "ef7c4c6489b6c9a3",
-      "category": "ekkyou",
-      "title": "スモールビジネス向けCXM支援で現場展開と現場CX改善の仕組み構築",
-      "excerpt": "来店客体験を定義し店舗にフィードバック、会議体や現場ツールでCX浸透を仕組み化",
-      "source": "インテージ",
+      "id": "8bbc3c1ea93df860",
+      "category": "teiten",
+      "title": "CAMPFIRE：スパイク分析×共感でUXを磨き支援を伸ばす",
+      "excerpt": "クラウドファンディングCAMPFIREが“スパイク分析”でユーザー行動を深掘りし、共感を軸に支援体験を最適化。",
+      "source": "アプリマーケティング研究所",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "小売・サービス",
+      "industryTag": "クラウドファンディング",
       "mechanismTags": [
-        "CXモニタリング",
-        "現場展開仕組み"
+        "行動分析",
+        "共感設計"
       ],
-      "url": "https://www.intage.co.jp/lp/service/cxm/"
+      "url": "https://markelabo.com/n/n719f40c68e5b"
     }
   ]
 }
