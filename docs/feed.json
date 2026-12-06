@@ -1,64 +1,50 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
-      "id": "0ced71e8cb5d9d15",
+      "id": "a01345c0c951ad10",
       "category": "honmei",
-      "title": "タイヤフッド：UX改善でCVR1.3倍、タイヤ購入体験を再設計",
-      "excerpt": "タイヤ購入と取付予約を一括化し、“思考・手間・時間”のコストを省く設計で、UX改善のみで成約率1.3倍を達成。",
-      "source": "エクスペリエンス・デザイン・パートナー",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "自動車・小売",
-      "mechanismTags": [
-        "ワンストップ体験",
-        "コスト削減設計"
-      ],
-      "url": "https://www.bebit.co.jp/xd/case/article/carfrontier/"
-    },
-    {
-      "id": "42d8428b9bddcab4",
-      "category": "ekkyou",
-      "title": "くまもと健康支援研究所「元気が出る大学／学校」自治体×参加者双方から収益を得る仕組み",
-      "excerpt": "自治体委託＋高齢者会員料金のハイブリッドモデルにより、政策依存を避けた持続的な健康支援サービス設計。",
-      "source": "経済産業省報告書",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "福祉・高齢者支援",
-      "mechanismTags": [
-        "ハイブリッド収益モデル"
-      ],
-      "url": "https://www.meti.go.jp/policy/mono_info_service/healthcare/downloadfiles/bisnessmodel.pdf#page=18"
-    },
-    {
-      "id": "6cac5882de7d1d56",
-      "category": "ekkyou",
-      "title": "TimeTree、ユースケース紹介でカレンダー作成率2倍、利用促進のUX工夫",
-      "excerpt": "共有カレンダーTimeTreeがユースケース紹介ページを導入、利用者のカレンダー作成率を2倍に高めたUX設計。",
-      "source": "アプリマーケティング研究所",
+      "title": "Virgin Media O2、デジタル基盤再構築でUK通信業の顧客体験を刷新",
+      "excerpt": "合併に伴うレガシー問題をAccentureとともに刷新し、AIとデータを用いて非効率を排してCXをビジネスモデルの中核に据えた。",
+      "source": "Accenture",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "教育・コミュニティ",
+      "industryTag": "通信",
       "mechanismTags": [
-        "ユースケース提示",
-        "内部導線強化"
+        "デジタル基盤刷新",
+        "AIデータ活用"
       ],
-      "url": "https://markelabo.com/n/n283cd001bb0d"
+      "url": "https://www.accenture.cn/en/case-studies/communications-media/vmo2"
     },
     {
-      "id": "8bbc3c1ea93df860",
-      "category": "teiten",
-      "title": "CAMPFIRE：スパイク分析×共感でUXを磨き支援を伸ばす",
-      "excerpt": "クラウドファンディングCAMPFIREが“スパイク分析”でユーザー行動を深掘りし、共感を軸に支援体験を最適化。",
-      "source": "アプリマーケティング研究所",
+      "id": "55a579dd5a0022fd",
+      "category": "ekkyou",
+      "title": "ホテルチェーンがチェックイン時間短縮で満足度67％向上",
+      "excerpt": "チェックイン処理時間が短いほど顧客満足が高いと分析し、スタッフへのインセンティブと日次レポートで仕組み化し顧客評価を67%改善。",
+      "source": "PwC via Computerworld",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "クラウドファンディング",
+      "estimatedMinutes": 4,
+      "industryTag": "ホテル・観光",
       "mechanismTags": [
-        "行動分析",
-        "共感設計"
+        "行動経済による体験設計",
+        "インセンティブ運用"
       ],
-      "url": "https://markelabo.com/n/n719f40c68e5b"
+      "url": "https://www.pwc.com/cl/es/publicaciones/assets/pwc-10minutes-customer-impact.pdf#page=4"
+    },
+    {
+      "id": "6b693f2af6488e3b",
+      "category": "ekkyou",
+      "title": "スイス高級小売、プロセスマイニングでCX改善とインストア演出",
+      "excerpt": "プロセスマイニングで業務効率を洗い出し、学識あるスタッフ配置・内装設計・スイーツ提供などで高級体験を具現化。",
+      "source": "SAGE Journals",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "小売・高級",
+      "mechanismTags": [
+        "プロセスマイニング",
+        "店舗演出"
+      ],
+      "url": "https://journals.sagepub.com/doi/10.1177/20438869241261399"
     }
   ]
 }

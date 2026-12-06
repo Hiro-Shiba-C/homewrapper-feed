@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://onboarding.co.jp/case/20250409",
-    "https://sonicmoov.com/works/decencia",
-    "https://www.i-studio.co.jp/whale/dx-ux/",
     "https://www.akindo-sushiro.co.jp/digiro/",
     "https://appmarketinglabo.net",
     "https://www.shimadzu.co.jp/products/tec_news/srv80_12/report05.html",
@@ -299,12 +296,12 @@
     "https://www.bebit.co.jp/xd/case/article/carfrontier/",
     "https://www.meti.go.jp/policy/mono_info_service/healthcare/downloadfiles/bisnessmodel.pdf#page=18",
     "https://markelabo.com/n/n283cd001bb0d",
-    "https://markelabo.com/n/n719f40c68e5b"
+    "https://markelabo.com/n/n719f40c68e5b",
+    "https://www.accenture.cn/en/case-studies/communications-media/vmo2",
+    "https://www.pwc.com/cl/es/publicaciones/assets/pwc-10minutes-customer-impact.pdf#page=4",
+    "https://journals.sagepub.com/doi/10.1177/20438869241261399"
   ],
   "titles": [
-    "DECENCIAによる部門横断型UXワークショップで顧客体験視点に転換",
-    "UX起点でDXを一気通貫に──長瀬産業のWeb刷新と営業連携による顧客体験改革",
-    "スシローの「デジロー」で回転寿司体験にDXとエンタメ融合",
     "ポップ設置で利用件数1.2倍に──「スムーズ」店舗でのUXリサーチ起点のグロース施策",
     "血管撮影システムTrinias (Opera)における操作ストレス軽減UX設計",
     "超音波診断装置“SONIMAGE MX1”における体験中心のインハウスUX設計",
@@ -601,6 +598,9 @@
     "タイヤフッド：UX改善でCVR1.3倍、タイヤ購入体験を再設計",
     "くまもと健康支援研究所「元気が出る大学／学校」自治体×参加者双方から収益を得る仕組み",
     "TimeTree、ユースケース紹介でカレンダー作成率2倍、利用促進のUX工夫",
-    "CAMPFIRE：スパイク分析×共感でUXを磨き支援を伸ばす"
+    "CAMPFIRE：スパイク分析×共感でUXを磨き支援を伸ばす",
+    "Virgin Media O2、デジタル基盤再構築でUK通信業の顧客体験を刷新",
+    "ホテルチェーンがチェックイン時間短縮で満足度67％向上",
+    "スイス高級小売、プロセスマイニングでCX改善とインストア演出"
   ]
 }
