@@ -1,50 +1,80 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
-      "id": "a01345c0c951ad10",
+      "id": "5fdae13f83d87ae7",
+      "category": "ekkyou",
+      "title": "ウェイティングボードで待ち時間の不安を軽減した札幌病院のローコード設計",
+      "excerpt": "ローコードで待合情報をタイムリーに提供し、不安を軽減、改善プロセスも柔軟な仕組み。",
+      "source": "YouTube Claris公式チャンネル",
+      "format": "video",
+      "estimatedMinutes": 10,
+      "industryTag": "医療・福祉",
+      "mechanismTags": [
+        "リアルタイム表示",
+        "ローコード開発"
+      ],
+      "url": "https://www.youtube.com/watch?v=zYW27AUg4vY"
+    },
+    {
+      "id": "b86091965ccd94ec",
       "category": "honmei",
-      "title": "Virgin Media O2、デジタル基盤再構築でUK通信業の顧客体験を刷新",
-      "excerpt": "合併に伴うレガシー問題をAccentureとともに刷新し、AIとデータを用いて非効率を排してCXをビジネスモデルの中核に据えた。",
-      "source": "Accenture",
+      "title": "中部国際医療センターの通院負荷軽減とオンライン診療連携事例",
+      "excerpt": "院内混雑を回避し、プッシュ通知とオンライン診療で来院負荷と不安を大幅に削減。",
+      "source": "Fujitsu 導入事例",
       "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "通信",
+      "estimatedMinutes": 6,
+      "industryTag": "医療・福祉",
       "mechanismTags": [
-        "デジタル基盤刷新",
-        "AIデータ活用"
+        "リマインド通知",
+        "オンライン診療"
       ],
-      "url": "https://www.accenture.cn/en/case-studies/communications-media/vmo2"
+      "url": "https://www.fujitsu.com/jp/documents/solutions/industry/healthcare/casestudies/jmeds/202402concierge/202402concierge_casestudy-1.pdf"
     },
     {
-      "id": "55a579dd5a0022fd",
-      "category": "ekkyou",
-      "title": "ホテルチェーンがチェックイン時間短縮で満足度67％向上",
-      "excerpt": "チェックイン処理時間が短いほど顧客満足が高いと分析し、スタッフへのインセンティブと日次レポートで仕組み化し顧客評価を67%改善。",
-      "source": "PwC via Computerworld",
+      "id": "aeb7eb377658acd0",
+      "category": "honmei",
+      "title": "行政デジタルでの遠隔チェックインによる病院待ち時間改善実証実験",
+      "excerpt": "駅からの移動と来院状況をGPSで可視化し、待ち時間と混雑を同時に改善した仕組み。",
+      "source": "国土交通省 スマートシティ報告",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "ホテル・観光",
+      "estimatedMinutes": 6,
+      "industryTag": "行政・医療",
       "mechanismTags": [
-        "行動経済による体験設計",
-        "インセンティブ運用"
+        "遠隔チェックイン",
+        "混雑可視化"
       ],
-      "url": "https://www.pwc.com/cl/es/publicaciones/assets/pwc-10minutes-customer-impact.pdf#page=4"
+      "url": "https://www.mlit.go.jp/toshi/tosiko/content/001475504.pdf"
     },
     {
-      "id": "6b693f2af6488e3b",
-      "category": "ekkyou",
-      "title": "スイス高級小売、プロセスマイニングでCX改善とインストア演出",
-      "excerpt": "プロセスマイニングで業務効率を洗い出し、学識あるスタッフ配置・内装設計・スイーツ提供などで高級体験を具現化。",
-      "source": "SAGE Journals",
+      "id": "fc724e3e603803ee",
+      "category": "honmei",
+      "title": "長岡赤十字病院のWeb予約導入による予約業務効率化事例",
+      "excerpt": "紹介予約受付にオンライン予約を導入し、処理時間18%削減、ミス低減と地域連携強化を実現。",
+      "source": "厚生労働省 ICT活用事例",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "小売・高級",
+      "industryTag": "医療・福祉",
       "mechanismTags": [
-        "プロセスマイニング",
-        "店舗演出"
+        "オンライン予約",
+        "業務効率化"
       ],
-      "url": "https://journals.sagepub.com/doi/10.1177/20438869241261399"
+      "url": "https://iryou-kinmukankyou.mhlw.go.jp/pdf/information/report_index/03/%E3%80%90%E8%A9%B3%E7%B4%B0%E7%89%88%E3%80%91ICT%E6%B4%BB%E7%94%A8%E3%81%AB%E3%82%88%E3%82%8B%E5%8B%A4%E5%8B%99%E7%92%B0%E5%A2%83%E6%94%B9%E5%96%84%E3%81%AE%E5%8F%96%E7%B5%84%E4%BA%8B%E4%BE%8B%E7%B4%B9%E4%BB%8B.pdf"
+    },
+    {
+      "id": "c8b5d282859be42a",
+      "category": "teiten",
+      "title": "UXリサーチ軸で店舗ポップ設置により利用件数1.2倍に–「スムーズ」成長事例",
+      "excerpt": "加盟店に視認性高いポップを設置するUXリサーチ施策で、利用件数が1.2倍に成長。",
+      "source": "アプリマーケティング研究所",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "アプリ／マーケティング",
+      "mechanismTags": [
+        "店舗UX改善",
+        "UXリサーチ"
+      ],
+      "url": "https://markelabo.com/n/nac24058d661"
     }
   ]
 }
