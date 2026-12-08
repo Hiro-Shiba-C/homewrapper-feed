@@ -1,80 +1,19 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
     {
-      "id": "5fdae13f83d87ae7",
+      "id": "61c63dd69ecb4808",
       "category": "ekkyou",
-      "title": "ウェイティングボードで待ち時間の不安を軽減した札幌病院のローコード設計",
-      "excerpt": "ローコードで待合情報をタイムリーに提供し、不安を軽減、改善プロセスも柔軟な仕組み。",
-      "source": "YouTube Claris公式チャンネル",
-      "format": "video",
-      "estimatedMinutes": 10,
-      "industryTag": "医療・福祉",
-      "mechanismTags": [
-        "リアルタイム表示",
-        "ローコード開発"
-      ],
-      "url": "https://www.youtube.com/watch?v=zYW27AUg4vY"
-    },
-    {
-      "id": "b86091965ccd94ec",
-      "category": "honmei",
-      "title": "中部国際医療センターの通院負荷軽減とオンライン診療連携事例",
-      "excerpt": "院内混雑を回避し、プッシュ通知とオンライン診療で来院負荷と不安を大幅に削減。",
-      "source": "Fujitsu 導入事例",
+      "title": "病院予約とデマンドバス連携による帰りの待ち時間短縮MaaS実証",
+      "excerpt": "予約と配車連携で待ち時間短縮達成。だがUI課題も浮き彫りになり、今後の体験設計強化に示唆",
+      "source": "国交省 実証実験報告書",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "医療・福祉",
+      "industryTag": "交通・医療",
       "mechanismTags": [
-        "リマインド通知",
-        "オンライン診療"
+        "予約配車連携"
       ],
-      "url": "https://www.fujitsu.com/jp/documents/solutions/industry/healthcare/casestudies/jmeds/202402concierge/202402concierge_casestudy-1.pdf"
-    },
-    {
-      "id": "aeb7eb377658acd0",
-      "category": "honmei",
-      "title": "行政デジタルでの遠隔チェックインによる病院待ち時間改善実証実験",
-      "excerpt": "駅からの移動と来院状況をGPSで可視化し、待ち時間と混雑を同時に改善した仕組み。",
-      "source": "国土交通省 スマートシティ報告",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "行政・医療",
-      "mechanismTags": [
-        "遠隔チェックイン",
-        "混雑可視化"
-      ],
-      "url": "https://www.mlit.go.jp/toshi/tosiko/content/001475504.pdf"
-    },
-    {
-      "id": "fc724e3e603803ee",
-      "category": "honmei",
-      "title": "長岡赤十字病院のWeb予約導入による予約業務効率化事例",
-      "excerpt": "紹介予約受付にオンライン予約を導入し、処理時間18%削減、ミス低減と地域連携強化を実現。",
-      "source": "厚生労働省 ICT活用事例",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "医療・福祉",
-      "mechanismTags": [
-        "オンライン予約",
-        "業務効率化"
-      ],
-      "url": "https://iryou-kinmukankyou.mhlw.go.jp/pdf/information/report_index/03/%E3%80%90%E8%A9%B3%E7%B4%B0%E7%89%88%E3%80%91ICT%E6%B4%BB%E7%94%A8%E3%81%AB%E3%82%88%E3%82%8B%E5%8B%A4%E5%8B%99%E7%92%B0%E5%A2%83%E6%94%B9%E5%96%84%E3%81%AE%E5%8F%96%E7%B5%84%E4%BA%8B%E4%BE%8B%E7%B4%B9%E4%BB%8B.pdf"
-    },
-    {
-      "id": "c8b5d282859be42a",
-      "category": "teiten",
-      "title": "UXリサーチ軸で店舗ポップ設置により利用件数1.2倍に–「スムーズ」成長事例",
-      "excerpt": "加盟店に視認性高いポップを設置するUXリサーチ施策で、利用件数が1.2倍に成長。",
-      "source": "アプリマーケティング研究所",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "アプリ／マーケティング",
-      "mechanismTags": [
-        "店舗UX改善",
-        "UXリサーチ"
-      ],
-      "url": "https://markelabo.com/n/nac24058d661"
+      "url": "https://www.mlit.go.jp/commmmons/tech_report/003/commmmons_tech_report_003_ver01.pdf#page=37"
     }
   ]
 }
