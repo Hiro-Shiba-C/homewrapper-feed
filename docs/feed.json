@@ -1,19 +1,80 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
     {
-      "id": "61c63dd69ecb4808",
-      "category": "ekkyou",
-      "title": "病院予約とデマンドバス連携による帰りの待ち時間短縮MaaS実証",
-      "excerpt": "予約と配車連携で待ち時間短縮達成。だがUI課題も浮き彫りになり、今後の体験設計強化に示唆",
-      "source": "国交省 実証実験報告書",
+      "id": "6ac8bff05a2c92f8",
+      "category": "honmei",
+      "title": "資生堂ジャパン、データドリブンでEC体験を刷新し成果を大幅改善",
+      "excerpt": "クセや直感に頼らず、行動データ分析を基にEC導線を改善し、購買率やクリック率を大幅向上",
+      "source": "Contentsquare カスタマー事例",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "交通・医療",
+      "industryTag": "小売・化粧品",
       "mechanismTags": [
-        "予約配車連携"
+        "ジャーニー分析",
+        "行動データ活用"
       ],
-      "url": "https://www.mlit.go.jp/commmmons/tech_report/003/commmmons_tech_report_003_ver01.pdf#page=37"
+      "url": "https://contentsquare.com/customers/shiseido-japan/"
+    },
+    {
+      "id": "343765f0befd5c51",
+      "category": "honmei",
+      "title": "ブックオフオンライン、ヒートマップ×ABテストで売上2.28億円向上",
+      "excerpt": "ヒートマップ継続活用による“チリツモ改善”で主導線遷移率2倍、年間売上2.28億円を達成",
+      "source": "事例ナビ（Userlocal）",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "小売・EC",
+      "mechanismTags": [
+        "ヒートマップ活用",
+        "継続的ABテスト"
+      ],
+      "url": "https://vizlabo.com/cases/ui-userlocal-jp-document-casestudy-bookoff"
+    },
+    {
+      "id": "9ca4e08803e97ac0",
+      "category": "ekkyou",
+      "title": "高齢者ケア施設向けプラットフォーム、アラート疲れを劇的改善",
+      "excerpt": "ケア職員の通知対応を効率化し、応答時間67％減・重大見逃し率1.8％に改善したモバイルUX",
+      "source": "QBurst 事例",
+      "format": "article",
+      "estimatedMinutes": 7,
+      "industryTag": "医療・福祉",
+      "mechanismTags": [
+        "アラート優先整理",
+        "ワークフロー統合"
+      ],
+      "url": "https://www.qburst.com/en-gb/resources/case-studies/healthcare-platform-transforming-elderly-care-through-design/"
+    },
+    {
+      "id": "09a372160b82ef40",
+      "category": "ekkyou",
+      "title": "World Courierの医療物流カスタマーポータルをアクセシブルに刷新",
+      "excerpt": "医療物流ポータルをUI監査とアクセシビリティ対応で再設計し、操作性・信頼性を向上",
+      "source": "Muriel Pierre‑Louis デザイン事例",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "物流・医療",
+      "mechanismTags": [
+        "UI監査",
+        "アクセシビリティ強化"
+      ],
+      "url": "https://www.murielplouis.com/logistics-platform-ui-update-case-study"
+    },
+    {
+      "id": "a8620f87b86573c3",
+      "category": "ekkyou",
+      "title": "テキサス無駄輸送を減らした医療物流向けUX設計",
+      "excerpt": "血液・ワクチン輸送で温度監視・リアルタイム追跡を実装し、廃棄率97％減・年間100万ドル超節約",
+      "source": "Pineapple Design 事例",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "医療・物流",
+      "mechanismTags": [
+        "温度モニタリング",
+        "リアルタイム追跡"
+      ],
+      "url": "https://www.pineapple.design/casestudy/healthcare"
     }
   ]
 }
