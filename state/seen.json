@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.jstage.jst.go.jp/article/marketing/41/3/41_2022.010/_article/-char/en",
-    "https://appmarketinglabo.net/list/ (該当記事：2025.6.9 売上66億円に成長した「北欧、暮らしの道具店」のアプリ… ）",
-    "https://www.eysc.jp/recruit/capabilities/cxt/case/",
-    "https://www.nttcoms.com/service/nps/case/",
-    "https://business.adobe.com/jp/resources/podcasts/marketers-talk-04.html",
-    "https://it.impress.co.jp/subcategory/t000023/c100004",
     "https://onboarding.co.jp/case",
     "https://appmarketinglabo.net/（サブスク施策まとめのURL）",
     "https://www.evelynkim.io/work/doordash-1",
@@ -299,15 +293,15 @@
     "https://vizlabo.com/cases/ui-userlocal-jp-document-casestudy-bookoff",
     "https://www.qburst.com/en-gb/resources/case-studies/healthcare-platform-transforming-elderly-care-through-design/",
     "https://www.murielplouis.com/logistics-platform-ui-update-case-study",
-    "https://www.pineapple.design/casestudy/healthcare"
+    "https://www.pineapple.design/casestudy/healthcare",
+    "https://troberts.me/case-studies/rebuilding-digital-banking-for-scale-high-growth-acquisition/",
+    "https://transcom.com/case-studies/retail-leader-awesome-CX",
+    "https://tonic3.com/case-studies/modernizing-loyalty-how-tonic3-drives-high-volume-adoption-for-pizza-hut",
+    "https://podcasts.apple.com/iq/podcast/ep-269-gill-fisher-and-stefan-fuczek-which-customer/id805009446?i=1000805454687",
+    "https://podcasts.apple.com/us/podcast/pulse/id1738143491",
+    "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf"
   ],
   "titles": [
-    "売上66億円「北欧、暮らしの道具店」のUXリサーチが支える顧客理解",
-    "EYストラテジー：自治体広報・運用プロセス設計による市民体験向上支援",
-    "NPS導入でスポーツや医療現場のCX改善を組織横断的に推進",
-    "JR東日本びゅうツーリズム＆セールスにおけるパーソナライズ化で実現する顧客体験",
-    "ホテルにおける手のひら認証導入による顧客体験創出",
-    "Onboarding活用による旅行予約サイトのUX改善（ベルトラ）",
     "サブスク継続率を上げる施策まとめ（アプリマーケティング研究所）",
     "DoorDashのマーシャン・ホスピタリティ・ブループリント構築事例",
     "AMGメルセデス：48時間かかっていたサービス予約をリアルタイム化したUX設計",
@@ -601,6 +595,12 @@
     "ブックオフオンライン、ヒートマップ×ABテストで売上2.28億円向上",
     "高齢者ケア施設向けプラットフォーム、アラート疲れを劇的改善",
     "World Courierの医療物流カスタマーポータルをアクセシブルに刷新",
-    "テキサス無駄輸送を減らした医療物流向けUX設計"
+    "テキサス無駄輸送を減らした医療物流向けUX設計",
+    "Webster Bank、ユーザー志向の口座開設体験で6.7Mドルの収益創出と顧客誘導率600%向上",
+    "小売大手、小売CXで16年間90%のCSATを維持し収益化に成功",
+    "Pizza Hut、迅速プロトタイピングでロイヤリティ加入フローを40%短縮",
+    "Booking.com、顧客生涯価値を基にサービス改善の投資優先度を再定義",
+    "Craneレンタル業界、デジタルトランスフォーメーションで顧客離脱率を40→5%に削減",
+    "Youtility、消費者信頼を得る比較プラットフォームを支える公正な報酬モデル"
   ]
 }

@@ -1,80 +1,94 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
     {
-      "id": "6ac8bff05a2c92f8",
+      "id": "f4501fef573afffc",
       "category": "honmei",
-      "title": "資生堂ジャパン、データドリブンでEC体験を刷新し成果を大幅改善",
-      "excerpt": "クセや直感に頼らず、行動データ分析を基にEC導線を改善し、購買率やクリック率を大幅向上",
-      "source": "Contentsquare カスタマー事例",
+      "title": "Webster Bank、ユーザー志向の口座開設体験で6.7Mドルの収益創出と顧客誘導率600%向上",
+      "excerpt": "レガシー金融システムをユーザー意図に基づく設計に刷新し、口座開設フローを改善して収益と申し込み開始率を大幅向上させた事例。",
+      "source": "Tim Roberts Design Leader ブログ",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "小売・化粧品",
+      "industryTag": "金融",
       "mechanismTags": [
-        "ジャーニー分析",
-        "行動データ活用"
+        "デザインシステム導入",
+        "ユーザー意図ルーティング"
       ],
-      "url": "https://contentsquare.com/customers/shiseido-japan/"
+      "url": "https://troberts.me/case-studies/rebuilding-digital-banking-for-scale-high-growth-acquisition/"
     },
     {
-      "id": "343765f0befd5c51",
+      "id": "40d7e14707e64c81",
       "category": "honmei",
-      "title": "ブックオフオンライン、ヒートマップ×ABテストで売上2.28億円向上",
-      "excerpt": "ヒートマップ継続活用による“チリツモ改善”で主導線遷移率2倍、年間売上2.28億円を達成",
-      "source": "事例ナビ（Userlocal）",
+      "title": "小売大手、小売CXで16年間90%のCSATを維持し収益化に成功",
+      "excerpt": "会員制＋D2Cモデルで、高ボリュームの問い合わせに応じつつCXを収益エンジンに変換した長期的成功例。",
+      "source": "Transcom ケーススタディ",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "小売・EC",
+      "industryTag": "小売",
       "mechanismTags": [
-        "ヒートマップ活用",
-        "継続的ABテスト"
+        "CXシステム運用",
+        "会員モデル"
       ],
-      "url": "https://vizlabo.com/cases/ui-userlocal-jp-document-casestudy-bookoff"
+      "url": "https://transcom.com/case-studies/retail-leader-awesome-CX"
     },
     {
-      "id": "9ca4e08803e97ac0",
-      "category": "ekkyou",
-      "title": "高齢者ケア施設向けプラットフォーム、アラート疲れを劇的改善",
-      "excerpt": "ケア職員の通知対応を効率化し、応答時間67％減・重大見逃し率1.8％に改善したモバイルUX",
-      "source": "QBurst 事例",
+      "id": "0572c712edd0f276",
+      "category": "honmei",
+      "title": "Pizza Hut、迅速プロトタイピングでロイヤリティ加入フローを40%短縮",
+      "excerpt": "チェックアウト時の加入フローを高精度プロトタイピングで改善し、時間短縮とユーザー好感度向上を両立。",
+      "source": "Tonic3 ケーススタディ",
       "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "医療・福祉",
+      "estimatedMinutes": 4,
+      "industryTag": "飲食",
       "mechanismTags": [
-        "アラート優先整理",
-        "ワークフロー統合"
+        "高速プロトタイピング",
+        "UXリサーチ融合"
       ],
-      "url": "https://www.qburst.com/en-gb/resources/case-studies/healthcare-platform-transforming-elderly-care-through-design/"
+      "url": "https://tonic3.com/case-studies/modernizing-loyalty-how-tonic3-drives-high-volume-adoption-for-pizza-hut"
     },
     {
-      "id": "09a372160b82ef40",
+      "id": "dce278eaaa292f5b",
       "category": "ekkyou",
-      "title": "World Courierの医療物流カスタマーポータルをアクセシブルに刷新",
-      "excerpt": "医療物流ポータルをUI監査とアクセシビリティ対応で再設計し、操作性・信頼性を向上",
-      "source": "Muriel Pierre‑Louis デザイン事例",
+      "title": "Booking.com、顧客生涯価値を基にサービス改善の投資優先度を再定義",
+      "excerpt": "サービス接触数ではなく顧客生涯価値（LTV）から投資判断し、価値ある体験改善に集中する仕組みを紹介。",
+      "source": "Customer Confidential ポッドキャスト",
+      "format": "podcast",
+      "estimatedMinutes": 40,
+      "industryTag": "旅行・観光",
+      "mechanismTags": [
+        "LTV重視投資優先化"
+      ],
+      "url": "https://podcasts.apple.com/iq/podcast/ep-269-gill-fisher-and-stefan-fuczek-which-customer/id805009446?i=1000805454687"
+    },
+    {
+      "id": "ca08b8d46c084cea",
+      "category": "ekkyou",
+      "title": "Craneレンタル業界、デジタルトランスフォーメーションで顧客離脱率を40→5%に削減",
+      "excerpt": "重機レンタル業界でデジタル導入により顧客離脱を劇的に減らした事例を、EPICフレームワークと共に紹介。",
+      "source": "Pulse ポッドキャスト",
+      "format": "podcast",
+      "estimatedMinutes": 52,
+      "industryTag": "物流・レンタル",
+      "mechanismTags": [
+        "EPICフレームワーク",
+        "離脱率改善"
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/pulse/id1738143491"
+    },
+    {
+      "id": "d67835bdd0ef2963",
+      "category": "ekkyou",
+      "title": "Youtility、消費者信頼を得る比較プラットフォームを支える公正な報酬モデル",
+      "excerpt": "銀行アプリ内で中立的な料金比較を提供し、信頼性高いUXを設計した金融と公共性の融合事例。",
+      "source": "Inclusive Design Firms Guide PDF",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "物流・医療",
+      "industryTag": "金融・公共サービス",
       "mechanismTags": [
-        "UI監査",
-        "アクセシビリティ強化"
+        "公平比較モデル",
+        "参加型デザイン"
       ],
-      "url": "https://www.murielplouis.com/logistics-platform-ui-update-case-study"
-    },
-    {
-      "id": "a8620f87b86573c3",
-      "category": "ekkyou",
-      "title": "テキサス無駄輸送を減らした医療物流向けUX設計",
-      "excerpt": "血液・ワクチン輸送で温度監視・リアルタイム追跡を実装し、廃棄率97％減・年間100万ドル超節約",
-      "source": "Pineapple Design 事例",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "医療・物流",
-      "mechanismTags": [
-        "温度モニタリング",
-        "リアルタイム追跡"
-      ],
-      "url": "https://www.pineapple.design/casestudy/healthcare"
+      "url": "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf"
     }
   ]
 }
