@@ -1,12 +1,5 @@
 {
   "urls": [
-    "https://onboarding.co.jp/case",
-    "https://appmarketinglabo.net/（サブスク施策まとめのURL）",
-    "https://www.evelynkim.io/work/doordash-1",
-    "https://marko-m.com/case_study_amg_mercedes",
-    "https://iridge.jp/blog/202305/33745/",
-    "https://www.mariatsioma.com/projects/unified-services-platform",
-    "https://amitshaw.co.in/work/client-portal",
     "https://appmarketinglabo.net/ (該当記事：Hingeのグロース施策レポート)",
     "https://balance.bz/magazine/category/system/gamecontentcasestudies/",
     "https://appmarketinglabo.net/mitene-growth/",
@@ -299,16 +292,16 @@
     "https://tonic3.com/case-studies/modernizing-loyalty-how-tonic3-drives-high-volume-adoption-for-pizza-hut",
     "https://podcasts.apple.com/iq/podcast/ep-269-gill-fisher-and-stefan-fuczek-which-customer/id805009446?i=1000805454687",
     "https://podcasts.apple.com/us/podcast/pulse/id1738143491",
-    "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf"
+    "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf",
+    "https://www.tmforum.org/wp-content/uploads/2021/09/CX_Airtel-and-Amdocs-case-study_FINAL.pdf",
+    "https://contentsquare.com/ja-ja/customers/shiseido-japan/",
+    "https://www.medallia.com/wp-content/uploads/pdf/resources/7-Eleven_Case_Study.pdf",
+    "https://www.mav.asn.au/mavlab/futures/mavlab-innovation-library/2026/customer-experience-governance-model",
+    "https://artory.co.jp/casestudy/244",
+    "https://www.capgemini.com/au-en/news/client-stories/process-mining-optimizes-the-automotive-customer-experience/",
+    "https://markelabo.com"
   ],
   "titles": [
-    "サブスク継続率を上げる施策まとめ（アプリマーケティング研究所）",
-    "DoorDashのマーシャン・ホスピタリティ・ブループリント構築事例",
-    "AMGメルセデス：48時間かかっていたサービス予約をリアルタイム化したUX設計",
-    "CentX：名古屋鉄道が地域の“おでかけ体験”にUXリサーチを活用したプラットフォーム設計",
-    "ホテル向け商業サービス統合プラットフォーム構築事例",
-    "監査クライアント向けポータルUX再設計で視認性と信頼性改善",
-    "Hinge：ローンチ集中戦略＋真剣な出会いへのUX設計で世界1,500万人が利用",
     "BALANCeによるWebゲームで待ち時間ストレスをエンタメ化した事例",
     "ユーザーの“今”に刺さる共有体験設計——「家族アルバム みてね」のUX改善と成長",
     "言葉で信頼と行動を促す——「Paidy」のUXライティング改善事例",
@@ -601,6 +594,13 @@
     "Pizza Hut、迅速プロトタイピングでロイヤリティ加入フローを40%短縮",
     "Booking.com、顧客生涯価値を基にサービス改善の投資優先度を再定義",
     "Craneレンタル業界、デジタルトランスフォーメーションで顧客離脱率を40→5%に削減",
-    "Youtility、消費者信頼を得る比較プラットフォームを支える公正な報酬モデル"
+    "Youtility、消費者信頼を得る比較プラットフォームを支える公正な報酬モデル",
+    "Airtel、AIと顧客フラストレーション指標でCXを再構築",
+    "資生堂、ジャーニー分析に基づくマイページ導線改善でカート投入率大幅向上",
+    "7‑Eleven、ServiceNow連携で顧客フィードバック即時対応体制を確立",
+    "Whittlesea市、CXガバナンスモデルで行政サービスを顧客起点に再設計",
+    "香料BtoB、BtoCUX導入で“触れたくなる”体験に刷新",
+    "Capgemini×BMW、プロセスマイニングで自動車の苦情対応体験を改善",
+    "TikTokでチャネル発掘—アプリ「NewMatch」のZ世代向け成長戦略"
   ]
 }
