@@ -1,13 +1,5 @@
 {
   "urls": [
-    "https://appmarketinglabo.net/ (該当記事：Hingeのグロース施策レポート)",
-    "https://balance.bz/magazine/category/system/gamecontentcasestudies/",
-    "https://appmarketinglabo.net/mitene-growth/",
-    "https://appmarketinglabo.net/paidy-ux/",
-    "https://appmarketinglabo.net/repro-pushtips/",
-    "https://appmarketinglabo.net/moneyforward-marketing/",
-    "https://www.mckinsey.com/jp/our-insights/next-best-experience-how-ai-can-power-every-customer-interaction",
-    "https://myturn.jp/case.html",
     "https://www.salesforce.com/jp/service/customer-service-incident-management/what-is-customer-satisfaction/",
     "https://www.post.japanpost.jp/bizpost/case/case23.html",
     "https://www.post.japanpost.jp/bizpost/case/case18.html",
@@ -299,17 +291,17 @@
     "https://www.mav.asn.au/mavlab/futures/mavlab-innovation-library/2026/customer-experience-governance-model",
     "https://artory.co.jp/casestudy/244",
     "https://www.capgemini.com/au-en/news/client-stories/process-mining-optimizes-the-automotive-customer-experience/",
-    "https://markelabo.com"
+    "https://markelabo.com",
+    "https://transcom.com/es/case-studies/ai-agent-training-logistics-CX-success",
+    "https://www.descartes.com/resources/knowledge-center/how-us-foods-plans-delivery-routes-while-increasing-customer-service",
+    "https://digitalscientists.com/case-studies/mckesson-3pl/",
+    "https://clresearch.com/articles/descartes-transforming-the-customer-experience/",
+    "https://www.growkudos.com/publications/10.1145%252F3629606.3629607/reader",
+    "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf#page=38",
+    "https://appmarketinglabo.net/list/ (2025.9.15のスペースマーケット記事)",
+    "https://appmarketinglabo.net/list/ (2025.5.7のスクー記事)"
   ],
   "titles": [
-    "BALANCeによるWebゲームで待ち時間ストレスをエンタメ化した事例",
-    "ユーザーの“今”に刺さる共有体験設計——「家族アルバム みてね」のUX改善と成長",
-    "言葉で信頼と行動を促す——「Paidy」のUXライティング改善事例",
-    "モバイル通知で感情に寄り添う体験設計——モバオクの完了画面メッセージ改善",
-    "連携UX改善とユーザー交流による信頼構築——マネーフォワード MEのUI改善とイベント運営",
-    "AIによる“ネクスト・ベスト・エクスペリエンス”で顧客体験を先回りする仕組み",
-    "MyTurn順番待ちシステムによる会場回遊性と接客負担の改善",
-    "京葉ガス：顧客軸で可視化したサービス提案と“オール京葉ガス”化による体験最適化",
     "トレカ・レトロゲームECで配送選択肢がUX満足を高めた事例",
     "WMS導入で2倍売上を実現したEC物流効率化事例",
     "待ち時間は設計できる｜病院・店舗の待ちUXを観察",
@@ -601,6 +593,14 @@
     "Whittlesea市、CXガバナンスモデルで行政サービスを顧客起点に再設計",
     "香料BtoB、BtoCUX導入で“触れたくなる”体験に刷新",
     "Capgemini×BMW、プロセスマイニングで自動車の苦情対応体験を改善",
-    "TikTokでチャネル発掘—アプリ「NewMatch」のZ世代向け成長戦略"
+    "TikTokでチャネル発掘—アプリ「NewMatch」のZ世代向け成長戦略",
+    "TranscomによるAI模擬訓練でグローバル物流企業の顧客体験を1ヶ月で劇的向上",
+    "U.S. Foodsの配送現場でモバイルとバーコード活用によりCXを革新",
+    "McKesson 3PL、SAPポータル刷新で取引関係をトランザクショナルからコンサルティブへ",
+    "P.C. Richard、訪問修理の仕組み改善で初回修理完了率を9pt向上",
+    "中国物流企業のリアルタイムCX管理システム導入による顧客満足向上",
+    "Youtility、中立的比較事業モデルで信頼と利用促進を実現",
+    "「スペースマーケット」予約タイムラグ削減で予約率向上の成長施策",
+    "「スクー」の学習体験向上施策とマネタイズ成功談"
   ]
 }

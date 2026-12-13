@@ -1,110 +1,125 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "id": "ab8e54b1b236ac6b",
+      "id": "842bb3607ed762a1",
       "category": "honmei",
-      "title": "Airtel、AIと顧客フラストレーション指標でCXを再構築",
-      "excerpt": "AI駆動の自動化と独自のCustomer Frustration Indexでコール量60%減、注文中断90%減の成果",
-      "source": "TM Forum case study",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "通信",
-      "mechanismTags": [
-        "AI自動化",
-        "体験指標の可視化"
-      ],
-      "url": "https://www.tmforum.org/wp-content/uploads/2021/09/CX_Airtel-and-Amdocs-case-study_FINAL.pdf"
-    },
-    {
-      "id": "b8f2a1549536f7c7",
-      "category": "honmei",
-      "title": "資生堂、ジャーニー分析に基づくマイページ導線改善でカート投入率大幅向上",
-      "excerpt": "購入履歴から直接カートへ遷移する導線を設計し、カート投入率を4.7%→16.6%に改善",
-      "source": "Contentsquare 顧客事例",
+      "title": "TranscomによるAI模擬訓練でグローバル物流企業の顧客体験を1ヶ月で劇的向上",
+      "excerpt": "AIを用いたロールプレイ訓練により、研修中のオペレーターの習熟を加速し、新人体験と顧客体験を短期間で改善。",
+      "source": "Transcom case study",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "化粧品／EC",
+      "industryTag": "物流",
       "mechanismTags": [
-        "ジャーニー分析",
-        "導線短縮"
+        "AIトレーニング",
+        "新人研修効率化"
       ],
-      "url": "https://contentsquare.com/ja-ja/customers/shiseido-japan/"
+      "url": "https://transcom.com/es/case-studies/ai-agent-training-logistics-CX-success"
     },
     {
-      "id": "d579f578f4fc5bdc",
+      "id": "826972067f3767fb",
       "category": "honmei",
-      "title": "7‑Eleven、ServiceNow連携で顧客フィードバック即時対応体制を確立",
-      "excerpt": "アプリ＋ServiceNowで問い合わせとフィードバックをリアルタイム連携し、対応優先度を自動設定",
-      "source": "Medallia CX事例",
+      "title": "U.S. Foodsの配送現場でモバイルとバーコード活用によりCXを革新",
+      "excerpt": "紙依存の配送業務をモバイル化し、バーコードで正確性と効率を高め、顧客からの問い合わせと誤配送を削減。",
+      "source": "Descartes case study",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "食品流通",
+      "mechanismTags": [
+        "モバイル化",
+        "電子POD"
+      ],
+      "url": "https://www.descartes.com/resources/knowledge-center/how-us-foods-plans-delivery-routes-while-increasing-customer-service"
+    },
+    {
+      "id": "e1fe6faf3d4047b1",
+      "category": "honmei",
+      "title": "McKesson 3PL、SAPポータル刷新で取引関係をトランザクショナルからコンサルティブへ",
+      "excerpt": "旧SAPクライアントポータルをUXリサーチに基づき再設計し、ダッシュボードや可視化で関係性の深い体験へ転換。",
+      "source": "Digital Scientists case study",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "小売（コンビニ）",
+      "industryTag": "医療物流",
       "mechanismTags": [
-        "リアルタイム連携",
-        "フィードバック自動化"
+        "ポータル再設計",
+        "ユーザーリサーチ"
       ],
-      "url": "https://www.medallia.com/wp-content/uploads/pdf/resources/7-Eleven_Case_Study.pdf"
+      "url": "https://digitalscientists.com/case-studies/mckesson-3pl/"
     },
     {
-      "id": "2bf321b2997e4d9a",
+      "id": "e8ee73be58344f7a",
       "category": "ekkyou",
-      "title": "Whittlesea市、CXガバナンスモデルで行政サービスを顧客起点に再設計",
-      "excerpt": "部門横断のCXガバナンスとリアルタイムダッシュボードでセルフサービス利用427%増と満足率79%維持",
-      "source": "MAVイノベーション事例",
+      "title": "P.C. Richard、訪問修理の仕組み改善で初回修理完了率を9pt向上",
+      "excerpt": "事前ルート提示と部品調達の仕組みにより、訪問修理の初回完了率を向上させ顧客やコストに貢献。",
+      "source": "ChainLink Research article",
       "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "行政",
+      "estimatedMinutes": 3,
+      "industryTag": "家電修理",
       "mechanismTags": [
-        "CXガバナンス",
-        "ダッシュボード"
+        "ルート計画",
+        "部品事前準備"
       ],
-      "url": "https://www.mav.asn.au/mavlab/futures/mavlab-innovation-library/2026/customer-experience-governance-model"
+      "url": "https://clresearch.com/articles/descartes-transforming-the-customer-experience/"
     },
     {
-      "id": "ca6d2a5779e34716",
+      "id": "0a1ef529ccdbdbc0",
       "category": "ekkyou",
-      "title": "香料BtoB、BtoCUX導入で“触れたくなる”体験に刷新",
-      "excerpt": "香料という見えない価値を、発見とサンプル請求まで楽しく体験できるUIでBtoBUXを改革",
-      "source": "アートリー事例紹介",
+      "title": "中国物流企業のリアルタイムCX管理システム導入による顧客満足向上",
+      "excerpt": "配送プロセス中に顧客フィードバックと運用データを統合しリアルタイムで分析、改善を即時に実施。",
+      "source": "ACM conference paper summary",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "製造業／BtoB",
+      "industryTag": "物流",
       "mechanismTags": [
-        "体験設計",
-        "親しみやすいUI"
+        "フィードバック集約",
+        "リアルタイム監視"
       ],
-      "url": "https://artory.co.jp/casestudy/244"
+      "url": "https://www.growkudos.com/publications/10.1145%252F3629606.3629607/reader"
     },
     {
-      "id": "170224b1545ae16e",
+      "id": "c3d62d9943d3bca0",
       "category": "ekkyou",
-      "title": "Capgemini×BMW、プロセスマイニングで自動車の苦情対応体験を改善",
-      "excerpt": "クレーム管理にプロセスマイニング導入で対応速度と満足向上、苦情53%減、SLA内対応93.5%以上",
-      "source": "Capgemini オーストラリア事例",
+      "title": "Youtility、中立的比較事業モデルで信頼と利用促進を実現",
+      "excerpt": "比較サイトで固定手数料型の収益構造を採用し、公平性を担保することで信頼を得て利用体験を向上。",
+      "source": "Inclusive Design Firms Guide",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "自動車サービス",
+      "estimatedMinutes": 4,
+      "industryTag": "金融・比較プラットフォーム",
       "mechanismTags": [
-        "プロセスマイニング",
-        "分析改善"
+        "透明な収益構造",
+        "信頼構築"
       ],
-      "url": "https://www.capgemini.com/au-en/news/client-stories/process-mining-optimizes-the-automotive-customer-experience/"
+      "url": "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf#page=38"
     },
     {
-      "id": "bf4851bfd7e3e401",
+      "id": "901d43b1da8295cb",
       "category": "teiten",
-      "title": "TikTokでチャネル発掘—アプリ「NewMatch」のZ世代向け成長戦略",
-      "excerpt": "ショート動画をオウンドメディア化し、自然な接触でZ世代のDL増・認知促進へ",
+      "title": "「スペースマーケット」予約タイムラグ削減で予約率向上の成長施策",
+      "excerpt": "予約完了までの時間を短縮する施策と複数タグ導入が、年間GMV 55億円超の予約率改善に貢献した事例。",
       "source": "アプリマーケティング研究所",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "マッチングアプリ",
+      "industryTag": "アプリマーケティング",
       "mechanismTags": [
-        "ショート動画",
-        "認知チャネル化"
+        "予約体験設計",
+        "タグ設計"
       ],
-      "url": "https://markelabo.com"
+      "url": "https://appmarketinglabo.net/list/ (2025.9.15のスペースマーケット記事)"
+    },
+    {
+      "id": "b89f8831893e3211",
+      "category": "teiten",
+      "title": "「スクー」の学習体験向上施策とマネタイズ成功談",
+      "excerpt": "ユーザーの学習体験を高める複数施策と、「お客様の声」に従ったマネタイズ展開により売上28億円と会員120万人を達成。",
+      "source": "アプリマーケティング研究所",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "アプリマーケティング",
+      "mechanismTags": [
+        "利用体験向上",
+        "声を使ったマネタイズ"
+      ],
+      "url": "https://appmarketinglabo.net/list/ (2025.5.7のスクー記事)"
     }
   ]
 }
