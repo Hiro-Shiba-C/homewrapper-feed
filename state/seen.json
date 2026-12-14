@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://www.salesforce.com/jp/service/customer-service-incident-management/what-is-customer-satisfaction/",
-    "https://www.post.japanpost.jp/bizpost/case/case23.html",
-    "https://www.post.japanpost.jp/bizpost/case/case18.html",
     "https://note.com/process_kazuki/n/nd4bedc0c5840",
     "https://callcenter-japan.com/article/6297/1/",
     "https://www.njc.co.jp/dx/casestudies/njc-kansashitsu.html",
@@ -299,12 +296,12 @@
     "https://www.growkudos.com/publications/10.1145%252F3629606.3629607/reader",
     "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf#page=38",
     "https://appmarketinglabo.net/list/ (2025.9.15のスペースマーケット記事)",
-    "https://appmarketinglabo.net/list/ (2025.5.7のスクー記事)"
+    "https://appmarketinglabo.net/list/ (2025.5.7のスクー記事)",
+    "https://journal.privietlab.org/index.php/JEBL/article/view/1892",
+    "https://www.mext.go.jp/content/20260705-mxt_syogai01-000046146_3.pdf#page=49",
+    "https://ncdc.co.jp/cases/9363/"
   ],
   "titles": [
-    "トレカ・レトロゲームECで配送選択肢がUX満足を高めた事例",
-    "WMS導入で2倍売上を実現したEC物流効率化事例",
-    "待ち時間は設計できる｜病院・店舗の待ちUXを観察",
     "auじぶん銀行：エフォートレス体験を支えるインハウス化とCX改善",
     "業務監査ツールをUX再設計し、作業時間を1/3に削減した事例",
     "JR東日本：待ち時間や混乱を和らげる行政・鉄道接続のCX設計",
@@ -601,6 +598,9 @@
     "中国物流企業のリアルタイムCX管理システム導入による顧客満足向上",
     "Youtility、中立的比較事業モデルで信頼と利用促進を実現",
     "「スペースマーケット」予約タイムラグ削減で予約率向上の成長施策",
-    "「スクー」の学習体験向上施策とマネタイズ成功談"
+    "「スクー」の学習体験向上施策とマネタイズ成功談",
+    "スターバックス、デジタルで7Pマーケティングを再構築—効率と人間味の両立を図る仕組み",
+    "医療現場で電子カルテの入力時間を半減、ミス40%減を実現したUX改善プロセス",
+    "工作機械の操作画面を一般UIに合わせて改善し、使い勝手向上と安心感を実現"
   ]
 }

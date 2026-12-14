@@ -1,125 +1,50 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
-      "id": "842bb3607ed762a1",
+      "id": "62b904048fc36c6a",
       "category": "honmei",
-      "title": "TranscomによるAI模擬訓練でグローバル物流企業の顧客体験を1ヶ月で劇的向上",
-      "excerpt": "AIを用いたロールプレイ訓練により、研修中のオペレーターの習熟を加速し、新人体験と顧客体験を短期間で改善。",
-      "source": "Transcom case study",
+      "title": "スターバックス、デジタルで7Pマーケティングを再構築—効率と人間味の両立を図る仕組み",
+      "excerpt": "国際市場において7Pをデジタル化し、ロイヤルティ・データ・運営・現地拠点を連携させ、効率と人間味のバランスを取る仕組みを提示。",
+      "source": "学術論文（Starbucks international markets case study）",
+      "format": "article",
+      "estimatedMinutes": 7,
+      "industryTag": "小売・カフェ",
+      "mechanismTags": [
+        "OMOオペレーション統合",
+        "7Pサービスモデル"
+      ],
+      "url": "https://journal.privietlab.org/index.php/JEBL/article/view/1892"
+    },
+    {
+      "id": "ddfaac94af6f9287",
+      "category": "ekkyou",
+      "title": "医療現場で電子カルテの入力時間を半減、ミス40%減を実現したUX改善プロセス",
+      "excerpt": "看護師の電子カルテ入力の課題発見→画面再設計→試用→効果測定の4段階プロセスで時間30分→15分に短縮、ミス40%減。",
+      "source": "文部科学省成果報告書",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "物流",
+      "industryTag": "医療・福祉",
       "mechanismTags": [
-        "AIトレーニング",
-        "新人研修効率化"
+        "UI再設計",
+        "現場テスト＆効果測定"
       ],
-      "url": "https://transcom.com/es/case-studies/ai-agent-training-logistics-CX-success"
+      "url": "https://www.mext.go.jp/content/20260705-mxt_syogai01-000046146_3.pdf#page=49"
     },
     {
-      "id": "826972067f3767fb",
-      "category": "honmei",
-      "title": "U.S. Foodsの配送現場でモバイルとバーコード活用によりCXを革新",
-      "excerpt": "紙依存の配送業務をモバイル化し、バーコードで正確性と効率を高め、顧客からの問い合わせと誤配送を削減。",
-      "source": "Descartes case study",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "食品流通",
-      "mechanismTags": [
-        "モバイル化",
-        "電子POD"
-      ],
-      "url": "https://www.descartes.com/resources/knowledge-center/how-us-foods-plans-delivery-routes-while-increasing-customer-service"
-    },
-    {
-      "id": "e1fe6faf3d4047b1",
-      "category": "honmei",
-      "title": "McKesson 3PL、SAPポータル刷新で取引関係をトランザクショナルからコンサルティブへ",
-      "excerpt": "旧SAPクライアントポータルをUXリサーチに基づき再設計し、ダッシュボードや可視化で関係性の深い体験へ転換。",
-      "source": "Digital Scientists case study",
+      "id": "5e2432a9d11866e1",
+      "category": "ekkyou",
+      "title": "工作機械の操作画面を一般UIに合わせて改善し、使い勝手向上と安心感を実現",
+      "excerpt": "制御機特有の操作画面を一般UIセオリーに則り改善、プロトタイプで課題検証し、不要遷移削減と操作性向上を達成。",
+      "source": "NCDC 導入事例",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "医療物流",
+      "industryTag": "製造業",
       "mechanismTags": [
-        "ポータル再設計",
-        "ユーザーリサーチ"
+        "ユーザーテストプロトタイプ",
+        "UIセオリー適用"
       ],
-      "url": "https://digitalscientists.com/case-studies/mckesson-3pl/"
-    },
-    {
-      "id": "e8ee73be58344f7a",
-      "category": "ekkyou",
-      "title": "P.C. Richard、訪問修理の仕組み改善で初回修理完了率を9pt向上",
-      "excerpt": "事前ルート提示と部品調達の仕組みにより、訪問修理の初回完了率を向上させ顧客やコストに貢献。",
-      "source": "ChainLink Research article",
-      "format": "article",
-      "estimatedMinutes": 3,
-      "industryTag": "家電修理",
-      "mechanismTags": [
-        "ルート計画",
-        "部品事前準備"
-      ],
-      "url": "https://clresearch.com/articles/descartes-transforming-the-customer-experience/"
-    },
-    {
-      "id": "0a1ef529ccdbdbc0",
-      "category": "ekkyou",
-      "title": "中国物流企業のリアルタイムCX管理システム導入による顧客満足向上",
-      "excerpt": "配送プロセス中に顧客フィードバックと運用データを統合しリアルタイムで分析、改善を即時に実施。",
-      "source": "ACM conference paper summary",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "物流",
-      "mechanismTags": [
-        "フィードバック集約",
-        "リアルタイム監視"
-      ],
-      "url": "https://www.growkudos.com/publications/10.1145%252F3629606.3629607/reader"
-    },
-    {
-      "id": "c3d62d9943d3bca0",
-      "category": "ekkyou",
-      "title": "Youtility、中立的比較事業モデルで信頼と利用促進を実現",
-      "excerpt": "比較サイトで固定手数料型の収益構造を採用し、公平性を担保することで信頼を得て利用体験を向上。",
-      "source": "Inclusive Design Firms Guide",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "金融・比較プラットフォーム",
-      "mechanismTags": [
-        "透明な収益構造",
-        "信頼構築"
-      ],
-      "url": "https://barrowcadbury.org.uk/wp-content/uploads/2024/02/Inclusive-Design-Firms-Guide-Final.pdf#page=38"
-    },
-    {
-      "id": "901d43b1da8295cb",
-      "category": "teiten",
-      "title": "「スペースマーケット」予約タイムラグ削減で予約率向上の成長施策",
-      "excerpt": "予約完了までの時間を短縮する施策と複数タグ導入が、年間GMV 55億円超の予約率改善に貢献した事例。",
-      "source": "アプリマーケティング研究所",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "アプリマーケティング",
-      "mechanismTags": [
-        "予約体験設計",
-        "タグ設計"
-      ],
-      "url": "https://appmarketinglabo.net/list/ (2025.9.15のスペースマーケット記事)"
-    },
-    {
-      "id": "b89f8831893e3211",
-      "category": "teiten",
-      "title": "「スクー」の学習体験向上施策とマネタイズ成功談",
-      "excerpt": "ユーザーの学習体験を高める複数施策と、「お客様の声」に従ったマネタイズ展開により売上28億円と会員120万人を達成。",
-      "source": "アプリマーケティング研究所",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "アプリマーケティング",
-      "mechanismTags": [
-        "利用体験向上",
-        "声を使ったマネタイズ"
-      ],
-      "url": "https://appmarketinglabo.net/list/ (2025.5.7のスクー記事)"
+      "url": "https://ncdc.co.jp/cases/9363/"
     }
   ]
 }
