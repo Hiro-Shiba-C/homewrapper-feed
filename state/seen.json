@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://note.com/process_kazuki/n/nd4bedc0c5840",
-    "https://callcenter-japan.com/article/6297/1/",
-    "https://www.njc.co.jp/dx/casestudies/njc-kansashitsu.html",
-    "https://webtan.impress.co.jp/articles/…/e‑Gov‑UX‑行政",
-    "https://appmarketinglabo.net/yondemy-growth/",
     "https://growthdata.co.jp/case/case001/",
     "https://www.pref.co.jp/work",
     "https://www.aqworks.com/ja/work",
@@ -299,14 +294,14 @@
     "https://appmarketinglabo.net/list/ (2025.5.7のスクー記事)",
     "https://journal.privietlab.org/index.php/JEBL/article/view/1892",
     "https://www.mext.go.jp/content/20260705-mxt_syogai01-000046146_3.pdf#page=49",
-    "https://ncdc.co.jp/cases/9363/"
+    "https://ncdc.co.jp/cases/9363/",
+    "https://www.mhlw.go.jp/content/10800000/001689160.pdf#page=58",
+    "https://css.nttdata.com/event/ngf/vol42/",
+    "https://www.mext.go.jp/content/20260715-mxt_syogai01-000046361_2.pdf#page=21",
+    "https://www2.jpx.co.jp/disc/90050/140120220929538465.pdf#page=12",
+    "https://appmarketinglabo.net/"
   ],
   "titles": [
-    "auじぶん銀行：エフォートレス体験を支えるインハウス化とCX改善",
-    "業務監査ツールをUX再設計し、作業時間を1/3に削減した事例",
-    "JR東日本：待ち時間や混乱を和らげる行政・鉄道接続のCX設計",
-    "ヨンデミー：子どもの読書習慣化をじゃんけんUIで継続率向上",
-    "グローバルアパレルのオムニチャネル顧客体験再設計事例",
     "ジョブトランジット：LINE内で完結するキャリア支援体験",
     "次世代ファミリーコンシェルジュサービスのUX設計",
     "顧客理解を組織の共通言語に。日本KFCとメンバーズが挑んだCX変革の1年半",
@@ -601,6 +596,11 @@
     "「スクー」の学習体験向上施策とマネタイズ成功談",
     "スターバックス、デジタルで7Pマーケティングを再構築—効率と人間味の両立を図る仕組み",
     "医療現場で電子カルテの入力時間を半減、ミス40%減を実現したUX改善プロセス",
-    "工作機械の操作画面を一般UIに合わせて改善し、使い勝手向上と安心感を実現"
+    "工作機械の操作画面を一般UIに合わせて改善し、使い勝手向上と安心感を実現",
+    "電子予診・バイタル自動入力などで待ち時間を11分以上短縮した医療現場のDX事例",
+    "NTTデータによる旅行業界での顧客体験のデザイン設計事例",
+    "リアル店舗とECを統合しオムニチャネル体験を実現したUX改善事例",
+    "リアル＋デジタル融合でCXを深化させる証券業界のプラットフォーム戦略",
+    "「ラクサス」のクレーマー対応方針が月額価格実現に寄与したコミュニティ設計"
   ]
 }

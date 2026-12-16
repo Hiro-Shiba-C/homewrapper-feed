@@ -1,50 +1,78 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "items": [
     {
-      "id": "62b904048fc36c6a",
+      "id": "e5fa1a036a6a6ca6",
       "category": "honmei",
-      "title": "スターバックス、デジタルで7Pマーケティングを再構築—効率と人間味の両立を図る仕組み",
-      "excerpt": "国際市場において7Pをデジタル化し、ロイヤルティ・データ・運営・現地拠点を連携させ、効率と人間味のバランスを取る仕組みを提示。",
-      "source": "学術論文（Starbucks international markets case study）",
-      "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "小売・カフェ",
-      "mechanismTags": [
-        "OMOオペレーション統合",
-        "7Pサービスモデル"
-      ],
-      "url": "https://journal.privietlab.org/index.php/JEBL/article/view/1892"
-    },
-    {
-      "id": "ddfaac94af6f9287",
-      "category": "ekkyou",
-      "title": "医療現場で電子カルテの入力時間を半減、ミス40%減を実現したUX改善プロセス",
-      "excerpt": "看護師の電子カルテ入力の課題発見→画面再設計→試用→効果測定の4段階プロセスで時間30分→15分に短縮、ミス40%減。",
-      "source": "文部科学省成果報告書",
+      "title": "電子予診・バイタル自動入力などで待ち時間を11分以上短縮した医療現場のDX事例",
+      "excerpt": "電子予診やバイタル自動入力、動画説明などの仕組みによって患者待ち時間や看護負荷を具体的に削減した医療現場の取り組み。",
+      "source": "厚生労働省",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "医療・福祉",
+      "industryTag": "医療",
       "mechanismTags": [
-        "UI再設計",
-        "現場テスト＆効果測定"
+        "電子予診",
+        "バイタル自動入力"
       ],
-      "url": "https://www.mext.go.jp/content/20260705-mxt_syogai01-000046146_3.pdf#page=49"
+      "url": "https://www.mhlw.go.jp/content/10800000/001689160.pdf#page=58"
     },
     {
-      "id": "5e2432a9d11866e1",
-      "category": "ekkyou",
-      "title": "工作機械の操作画面を一般UIに合わせて改善し、使い勝手向上と安心感を実現",
-      "excerpt": "制御機特有の操作画面を一般UIセオリーに則り改善、プロトタイプで課題検証し、不要遷移削減と操作性向上を達成。",
-      "source": "NCDC 導入事例",
+      "id": "68b16d3a62df616c",
+      "category": "honmei",
+      "title": "NTTデータによる旅行業界での顧客体験のデザイン設計事例",
+      "excerpt": "旅行好機にLINEで癒し旅を提案するなど、顧客心情に寄り添ったタイミングでパーソナライズ通知する仕組みを構築した事例。",
+      "source": "NTTデータ",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "製造業",
+      "estimatedMinutes": 4,
+      "industryTag": "旅行サービス",
       "mechanismTags": [
-        "ユーザーテストプロトタイプ",
-        "UIセオリー適用"
+        "パーソナライズ通知"
       ],
-      "url": "https://ncdc.co.jp/cases/9363/"
+      "url": "https://css.nttdata.com/event/ngf/vol42/"
+    },
+    {
+      "id": "55f8482edb616dc2",
+      "category": "honmei",
+      "title": "リアル店舗とECを統合しオムニチャネル体験を実現したUX改善事例",
+      "excerpt": "店舗とECが分断された体験をアプリ統合による共通ポイントなどでつなぎ、クロスユース客の購入額を向上させた施策。",
+      "source": "文部科学省教材",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "小売",
+      "mechanismTags": [
+        "オムニチャネル",
+        "アプリ統合"
+      ],
+      "url": "https://www.mext.go.jp/content/20260715-mxt_syogai01-000046361_2.pdf#page=21"
+    },
+    {
+      "id": "fe576e56f251f7fd",
+      "category": "ekkyou",
+      "title": "リアル＋デジタル融合でCXを深化させる証券業界のプラットフォーム戦略",
+      "excerpt": "リアル接点とデジタル接点を統合し、行動ベースで顧客理解を深める仕組みを構築した証券業界のデジタル戦略。",
+      "source": "日本取引所グループ",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "金融",
+      "mechanismTags": [
+        "デジタル共通基盤",
+        "行動ベース分析"
+      ],
+      "url": "https://www2.jpx.co.jp/disc/90050/140120220929538465.pdf#page=12"
+    },
+    {
+      "id": "5ec987824b9cdcff",
+      "category": "teiten",
+      "title": "「ラクサス」のクレーマー対応方針が月額価格実現に寄与したコミュニティ設計",
+      "excerpt": "レンタルサービス「ラクサス」がクレーマー1%には対応しない判断基準により、月額9,800円という価格設計とコミュニティの質を両立させた事例。",
+      "source": "アプリマーケティング研究所",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "シェアリング",
+      "mechanismTags": [
+        "クレーマー対応方針"
+      ],
+      "url": "https://appmarketinglabo.net/"
     }
   ]
 }
