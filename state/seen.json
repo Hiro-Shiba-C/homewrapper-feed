@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://growthdata.co.jp/case/case001/",
-    "https://www.pref.co.jp/work",
-    "https://www.aqworks.com/ja/work",
-    "https://www.members.co.jp/results/case108",
-    "https://www.lycbiz.com/jp/case-study/line-mini-app/house/?o=IM0021purpose////////purpose///",
     "https://www.dentsudigital.co.jp/knowledge-charge/cases/0417-japanpost",
     "https://www.ntt.com/business/services/xmanaged/lp/itsmf/202311-nttcom.html",
     "https://www.bebit‑tech.com/en/success‑cases/bookoff",
@@ -299,14 +294,14 @@
     "https://css.nttdata.com/event/ngf/vol42/",
     "https://www.mext.go.jp/content/20260715-mxt_syogai01-000046361_2.pdf#page=21",
     "https://www2.jpx.co.jp/disc/90050/140120220929538465.pdf#page=12",
-    "https://appmarketinglabo.net/"
+    "https://appmarketinglabo.net/",
+    "https://www.ddomingos.com/projects/citizens-commercial",
+    "https://www.marketade.com/case-study/self-service-ux-research",
+    "https://worxwide.com/work/ux-research-services-order-value-optimization-case-study/",
+    "https://www.jstage.jst.go.jp/article/kaihatsukogaku/40/1/40_85/",
+    "https://appmarketinglabo.net/duolingo-growth2024/"
   ],
   "titles": [
-    "ジョブトランジット：LINE内で完結するキャリア支援体験",
-    "次世代ファミリーコンシェルジュサービスのUX設計",
-    "顧客理解を組織の共通言語に。日本KFCとメンバーズが挑んだCX変革の1年半",
-    "LINEミニアプリ起点の「ゆるやかなCRM」設計",
-    "かんぽ生命：CX重視のカスタマーセンター構築と従業員体験の循環設計",
     "NTTドコモビジネス：デザイン思考と手の内化でポータルCXを刷新",
     "BOOKOFF：顧客ジャーニー可視化によるOMO統合でCV率131%向上",
     "渋谷区：検索中心UIで行政サイトUXを迷わず即達成",
@@ -601,6 +596,11 @@
     "NTTデータによる旅行業界での顧客体験のデザイン設計事例",
     "リアル店舗とECを統合しオムニチャネル体験を実現したUX改善事例",
     "リアル＋デジタル融合でCXを深化させる証券業界のプラットフォーム戦略",
-    "「ラクサス」のクレーマー対応方針が月額価格実現に寄与したコミュニティ設計"
+    "「ラクサス」のクレーマー対応方針が月額価格実現に寄与したコミュニティ設計",
+    "Citizens Bank：商業銀行でUXプラクティスをゼロから構築した事例",
+    "Holistic UXリサーチでセルフサービスポータル障壁を解消したFortune 500企業事例",
+    "デジタル注文プラットフォームで注文単価を12%向上させた飲料業界事例",
+    "DMOによるユニークベニュー（Unique Venue）開発による観光体験づくり",
+    "Duolingoが「Delight」チームで継続率向上に向けた体験設計施策"
   ]
 }

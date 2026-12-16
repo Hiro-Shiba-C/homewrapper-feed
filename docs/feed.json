@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "id": "e5fa1a036a6a6ca6",
+      "id": "4b8f68337630ca85",
       "category": "honmei",
-      "title": "電子予診・バイタル自動入力などで待ち時間を11分以上短縮した医療現場のDX事例",
-      "excerpt": "電子予診やバイタル自動入力、動画説明などの仕組みによって患者待ち時間や看護負荷を具体的に削減した医療現場の取り組み。",
-      "source": "厚生労働省",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "医療",
-      "mechanismTags": [
-        "電子予診",
-        "バイタル自動入力"
-      ],
-      "url": "https://www.mhlw.go.jp/content/10800000/001689160.pdf#page=58"
-    },
-    {
-      "id": "68b16d3a62df616c",
-      "category": "honmei",
-      "title": "NTTデータによる旅行業界での顧客体験のデザイン設計事例",
-      "excerpt": "旅行好機にLINEで癒し旅を提案するなど、顧客心情に寄り添ったタイミングでパーソナライズ通知する仕組みを構築した事例。",
-      "source": "NTTデータ",
+      "title": "Citizens Bank：商業銀行でUXプラクティスをゼロから構築した事例",
+      "excerpt": "商業銀行においてUXチームを立ち上げ、オンボーディング時間短縮・利用者フロー簡略化など具体的仕組みで顧客体験を改善。",
+      "source": "Darren Domingos portfolio",
       "format": "article",
       "estimatedMinutes": 4,
-      "industryTag": "旅行サービス",
-      "mechanismTags": [
-        "パーソナライズ通知"
-      ],
-      "url": "https://css.nttdata.com/event/ngf/vol42/"
-    },
-    {
-      "id": "55f8482edb616dc2",
-      "category": "honmei",
-      "title": "リアル店舗とECを統合しオムニチャネル体験を実現したUX改善事例",
-      "excerpt": "店舗とECが分断された体験をアプリ統合による共通ポイントなどでつなぎ、クロスユース客の購入額を向上させた施策。",
-      "source": "文部科学省教材",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "小売",
-      "mechanismTags": [
-        "オムニチャネル",
-        "アプリ統合"
-      ],
-      "url": "https://www.mext.go.jp/content/20260715-mxt_syogai01-000046361_2.pdf#page=21"
-    },
-    {
-      "id": "fe576e56f251f7fd",
-      "category": "ekkyou",
-      "title": "リアル＋デジタル融合でCXを深化させる証券業界のプラットフォーム戦略",
-      "excerpt": "リアル接点とデジタル接点を統合し、行動ベースで顧客理解を深める仕組みを構築した証券業界のデジタル戦略。",
-      "source": "日本取引所グループ",
-      "format": "article",
-      "estimatedMinutes": 5,
       "industryTag": "金融",
       "mechanismTags": [
-        "デジタル共通基盤",
-        "行動ベース分析"
+        "組織構築",
+        "オンボーディング再設計"
       ],
-      "url": "https://www2.jpx.co.jp/disc/90050/140120220929538465.pdf#page=12"
+      "url": "https://www.ddomingos.com/projects/citizens-commercial"
     },
     {
-      "id": "5ec987824b9cdcff",
-      "category": "teiten",
-      "title": "「ラクサス」のクレーマー対応方針が月額価格実現に寄与したコミュニティ設計",
-      "excerpt": "レンタルサービス「ラクサス」がクレーマー1%には対応しない判断基準により、月額9,800円という価格設計とコミュニティの質を両立させた事例。",
-      "source": "アプリマーケティング研究所",
+      "id": "d8b26542dabde10a",
+      "category": "honmei",
+      "title": "Holistic UXリサーチでセルフサービスポータル障壁を解消したFortune 500企業事例",
+      "excerpt": "オンライン利用への移行が進まないサービスに対し、混合調査＋迅速テストでセルフサービス利用率を向上させた具体的仕組み。",
+      "source": "Marketade case study",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "セルフサービス（一般消費財）",
+      "mechanismTags": [
+        "混合調査と迅速検証"
+      ],
+      "url": "https://www.marketade.com/case-study/self-service-ux-research"
+    },
+    {
+      "id": "c6be9e9b950820e7",
+      "category": "ekkyou",
+      "title": "デジタル注文プラットフォームで注文単価を12%向上させた飲料業界事例",
+      "excerpt": "インドでの飲料向け注文プラットフォームで、現場観察に基づくペルソナ設計により注文額向上につなげた構造設計。",
+      "source": "WorxWide case study",
       "format": "article",
       "estimatedMinutes": 4,
-      "industryTag": "シェアリング",
+      "industryTag": "飲料／流通",
       "mechanismTags": [
-        "クレーマー対応方針"
+        "フィールドリサーチ基づくUX設計"
       ],
-      "url": "https://appmarketinglabo.net/"
+      "url": "https://worxwide.com/work/ux-research-services-order-value-optimization-case-study/"
+    },
+    {
+      "id": "883ab92845393a76",
+      "category": "ekkyou",
+      "title": "DMOによるユニークベニュー（Unique Venue）開発による観光体験づくり",
+      "excerpt": "DMO東京六本木が地域資源をユニークベニュー化し、地域観光・MICE誘致と体験価値提供を両立させた仕組み。",
+      "source": "開発工学 journal",
+      "format": "article",
+      "estimatedMinutes": 7,
+      "industryTag": "観光・地域",
+      "mechanismTags": [
+        "施設資源化プロセス",
+        "サービスストーリーテリング"
+      ],
+      "url": "https://www.jstage.jst.go.jp/article/kaihatsukogaku/40/1/40_85/"
+    },
+    {
+      "id": "fa2401ab498806de",
+      "category": "teiten",
+      "title": "Duolingoが「Delight」チームで継続率向上に向けた体験設計施策",
+      "excerpt": "“喜びを感じる瞬間”を増やすDelightチームの取り組みにより、目標宣言や演出によって継続率改善を実現した事例。",
+      "source": "アプリマーケティング研究所",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "教育・語学（アプリ）",
+      "mechanismTags": [
+        "体験仕立て",
+        "ABテスト"
+      ],
+      "url": "https://appmarketinglabo.net/duolingo-growth2024/"
     }
   ]
 }
