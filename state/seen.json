@@ -1,9 +1,5 @@
 {
   "urls": [
-    "https://www.dentsudigital.co.jp/knowledge-charge/cases/0417-japanpost",
-    "https://www.ntt.com/business/services/xmanaged/lp/itsmf/202311-nttcom.html",
-    "https://www.bebit‑tech.com/en/success‑cases/bookoff",
-    "https://www.i‑studio.co.jp/whale/dx‑ux/",
     "https://www.ntt.com/business/services/rink/knowledge/archive_49.html",
     "https://www.konicaminolta.com/jp-ja/design/stories/diagnostic-ultrasound-system.html",
     "https://www.wantedly.com/users/197714441/post_articles/1019232",
@@ -299,13 +295,13 @@
     "https://www.marketade.com/case-study/self-service-ux-research",
     "https://worxwide.com/work/ux-research-services-order-value-optimization-case-study/",
     "https://www.jstage.jst.go.jp/article/kaihatsukogaku/40/1/40_85/",
-    "https://appmarketinglabo.net/duolingo-growth2024/"
+    "https://appmarketinglabo.net/duolingo-growth2024/",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000099.pdf#page=39",
+    "https://white-logistics-movement.mlit.go.jp/wp-content/themes/white-logistics/docs/improve-20260316_003.pdf#page=13",
+    "https://stockcrew.co.jp/insights/article_column_logistics_cx_2026-07-14",
+    "https://openhub.ntt.com/project/14609.html"
   ],
   "titles": [
-    "NTTドコモビジネス：デザイン思考と手の内化でポータルCXを刷新",
-    "BOOKOFF：顧客ジャーニー可視化によるOMO統合でCV率131%向上",
-    "渋谷区：検索中心UIで行政サイトUXを迷わず即達成",
-    "下着ECで返品減を実現するサイズ提案仕組み",
     "医療向け超音波機器SONIMAGE UX1シリーズの体験設計",
     "医療予約アプリ、SwiftUI導入でUX改善速度2倍",
     "ハウス食品：LINEミニアプリで“ゆるやかなCRM”",
@@ -601,6 +597,10 @@
     "Holistic UXリサーチでセルフサービスポータル障壁を解消したFortune 500企業事例",
     "デジタル注文プラットフォームで注文単価を12%向上させた飲料業界事例",
     "DMOによるユニークベニュー（Unique Venue）開発による観光体験づくり",
-    "Duolingoが「Delight」チームで継続率向上に向けた体験設計施策"
+    "Duolingoが「Delight」チームで継続率向上に向けた体験設計施策",
+    "b8taで体験×データ提供の新モデル—リアル店頭で発見・行動データを収集",
+    "当日配送の選択型導入で36%が翌日配送へ行動変容—物流CX設計事例",
+    "物流をCXとして再定義—梱包・通知・追跡など物理接点の体験設計",
+    "NTTが百貨店向けにリモート接客実験—自宅からスタイリストと対話し購入"
   ]
 }

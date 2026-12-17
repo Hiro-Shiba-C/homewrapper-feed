@@ -1,78 +1,65 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "id": "4b8f68337630ca85",
+      "id": "4d6cc719164b8628",
       "category": "honmei",
-      "title": "Citizens Bank：商業銀行でUXプラクティスをゼロから構築した事例",
-      "excerpt": "商業銀行においてUXチームを立ち上げ、オンボーディング時間短縮・利用者フロー簡略化など具体的仕組みで顧客体験を改善。",
-      "source": "Darren Domingos portfolio",
+      "title": "b8taで体験×データ提供の新モデル—リアル店頭で発見・行動データを収集",
+      "excerpt": "b8taがリアル店舗での体験場所提供と顧客行動データ収集を両立させ、メーカーに販売実績や行動データ提供の仕組みを構築。",
+      "source": "経済産業省（事例報告）",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "金融",
+      "estimatedMinutes": 6,
+      "industryTag": "小売／体験店舗",
       "mechanismTags": [
-        "組織構築",
-        "オンボーディング再設計"
+        "実店舗データ活用",
+        "体験型店舗モデル"
       ],
-      "url": "https://www.ddomingos.com/projects/citizens-commercial"
+      "url": "https://www.meti.go.jp/meti_lib/report/2022FY/000099.pdf#page=39"
     },
     {
-      "id": "d8b26542dabde10a",
-      "category": "honmei",
-      "title": "Holistic UXリサーチでセルフサービスポータル障壁を解消したFortune 500企業事例",
-      "excerpt": "オンライン利用への移行が進まないサービスに対し、混合調査＋迅速テストでセルフサービス利用率を向上させた具体的仕組み。",
-      "source": "Marketade case study",
+      "id": "199282363e82679a",
+      "category": "ekkyou",
+      "title": "当日配送の選択型導入で36%が翌日配送へ行動変容—物流CX設計事例",
+      "excerpt": "物流危機への対応として「当日か翌日を選べる配送」を導入し、36%が翌日配送を選び配送ピークを緩和、労働時間1時間短縮。",
+      "source": "国土交通省「ホワイト物流推進」",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "セルフサービス（一般消費財）",
+      "industryTag": "物流",
       "mechanismTags": [
-        "混合調査と迅速検証"
+        "配送選択制",
+        "行動変容促進"
       ],
-      "url": "https://www.marketade.com/case-study/self-service-ux-research"
+      "url": "https://white-logistics-movement.mlit.go.jp/wp-content/themes/white-logistics/docs/improve-20260316_003.pdf#page=13"
     },
     {
-      "id": "c6be9e9b950820e7",
+      "id": "078399a0a66e2530",
       "category": "ekkyou",
-      "title": "デジタル注文プラットフォームで注文単価を12%向上させた飲料業界事例",
-      "excerpt": "インドでの飲料向け注文プラットフォームで、現場観察に基づくペルソナ設計により注文額向上につなげた構造設計。",
-      "source": "WorxWide case study",
+      "title": "物流をCXとして再定義—梱包・通知・追跡など物理接点の体験設計",
+      "excerpt": "注文後の通知、追跡、開封体験など物流の各接点をCX視点で捉え直し、リピートを生む設計へ転換した具体的思考。",
+      "source": "STOCKCREW（EC・物流インサイト）",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "飲料／流通",
+      "estimatedMinutes": 6,
+      "industryTag": "EC／物流",
       "mechanismTags": [
-        "フィールドリサーチ基づくUX設計"
+        "物流CX設計",
+        "体験設計"
       ],
-      "url": "https://worxwide.com/work/ux-research-services-order-value-optimization-case-study/"
+      "url": "https://stockcrew.co.jp/insights/article_column_logistics_cx_2026-07-14"
     },
     {
-      "id": "883ab92845393a76",
+      "id": "334c6a236fb68639",
       "category": "ekkyou",
-      "title": "DMOによるユニークベニュー（Unique Venue）開発による観光体験づくり",
-      "excerpt": "DMO東京六本木が地域資源をユニークベニュー化し、地域観光・MICE誘致と体験価値提供を両立させた仕組み。",
-      "source": "開発工学 journal",
-      "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "観光・地域",
-      "mechanismTags": [
-        "施設資源化プロセス",
-        "サービスストーリーテリング"
-      ],
-      "url": "https://www.jstage.jst.go.jp/article/kaihatsukogaku/40/1/40_85/"
-    },
-    {
-      "id": "fa2401ab498806de",
-      "category": "teiten",
-      "title": "Duolingoが「Delight」チームで継続率向上に向けた体験設計施策",
-      "excerpt": "“喜びを感じる瞬間”を増やすDelightチームの取り組みにより、目標宣言や演出によって継続率改善を実現した事例。",
-      "source": "アプリマーケティング研究所",
+      "title": "NTTが百貨店向けにリモート接客実験—自宅からスタイリストと対話し購入",
+      "excerpt": "富裕層客宅からストアスタイリストをモニターで呼び出し、リモート接客と決済を実験。デジタルが距離を越える接客設計。",
+      "source": "NTT Open HUB（共創プロジェクト）",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "教育・語学（アプリ）",
+      "industryTag": "小売／百貨店",
       "mechanismTags": [
-        "体験仕立て",
-        "ABテスト"
+        "リモート接客",
+        "ビデオ接続"
       ],
-      "url": "https://appmarketinglabo.net/duolingo-growth2024/"
+      "url": "https://openhub.ntt.com/project/14609.html"
     }
   ]
 }
