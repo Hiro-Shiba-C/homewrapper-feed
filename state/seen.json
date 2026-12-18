@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.ntt.com/business/services/rink/knowledge/archive_49.html",
-    "https://www.konicaminolta.com/jp-ja/design/stories/diagnostic-ultrasound-system.html",
-    "https://www.wantedly.com/users/197714441/post_articles/1019232",
-    "https://www.lycbiz.com/jp/case-study/line-mini-app/house",
-    "https://appmarketinglabo.net/（該当記事）",
     "https://business.adobe.com/jp/blog/the-latest/dx-astellas-utilizing-adobe-experience-cloud",
     "https://appmarketinglabo.net/cocogourmet-growth/",
     "https://ascii.jp/elem/000/004/399/4399561/",
@@ -299,14 +294,14 @@
     "https://www.meti.go.jp/meti_lib/report/2022FY/000099.pdf#page=39",
     "https://white-logistics-movement.mlit.go.jp/wp-content/themes/white-logistics/docs/improve-20260316_003.pdf#page=13",
     "https://stockcrew.co.jp/insights/article_column_logistics_cx_2026-07-14",
-    "https://openhub.ntt.com/project/14609.html"
+    "https://openhub.ntt.com/project/14609.html",
+    "https://www.i3design.jp/news/3978/",
+    "https://studio-goro.com/works/persol-interview",
+    "https://appmarketinglabo.net/mikan-growth/",
+    "https://service.shiftinc.jp/case/tobu/",
+    "https://bulan.co/portfolio/nttdata-pipitlinq/"
   ],
   "titles": [
-    "医療向け超音波機器SONIMAGE UX1シリーズの体験設計",
-    "医療予約アプリ、SwiftUI導入でUX改善速度2倍",
-    "ハウス食品：LINEミニアプリで“ゆるやかなCRM”",
-    "SUZURIアプリでアイテム新規作成者数がデイリー2倍に",
-    "Adobe Experience Cloud で医療サイトをパーソナライズ──アステラス製薬のUX最適化事例",
     "キッチン用品ブランドがポップアップ販売でLTV向上：「対面」と「少量購買」の体験設計",
     "ANA X：Onboarding導入による“エフォートレス”な旅行予約 UX設計",
     "結婚相談所：婚活メタバースで参加ハードルを下げる設計",
@@ -601,6 +596,11 @@
     "b8taで体験×データ提供の新モデル—リアル店頭で発見・行動データを収集",
     "当日配送の選択型導入で36%が翌日配送へ行動変容—物流CX設計事例",
     "物流をCXとして再定義—梱包・通知・追跡など物理接点の体験設計",
-    "NTTが百貨店向けにリモート接客実験—自宅からスタイリストと対話し購入"
+    "NTTが百貨店向けにリモート接客実験—自宅からスタイリストと対話し購入",
+    "HeartOneポータルアプリでグループ横断の顧客体験を一元化",
+    "プロテアUIUX改修で人力業務を可視化・整理しUX向上",
+    "mikanアプリ、高校生選手権とヘビーユーザー分析で継続率40%改善",
+    "東武鉄道アプリ、UXエキスパートレビュー＋ユーザーテストで認知障壁低減",
+    "NTTデータ pipitLINQ、書類電子化で行政‑金融現場の手間と不安を削減"
   ]
 }

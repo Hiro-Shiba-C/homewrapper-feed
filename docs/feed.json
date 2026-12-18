@@ -1,65 +1,77 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "id": "4d6cc719164b8628",
+      "id": "f314a9e24c3fc3f0",
       "category": "honmei",
-      "title": "b8taで体験×データ提供の新モデル—リアル店頭で発見・行動データを収集",
-      "excerpt": "b8taがリアル店舗での体験場所提供と顧客行動データ収集を両立させ、メーカーに販売実績や行動データ提供の仕組みを構築。",
-      "source": "経済産業省（事例報告）",
+      "title": "HeartOneポータルアプリでグループ横断の顧客体験を一元化",
+      "excerpt": "大和ハウスグループ内のサービス接点をポータル化し、セキュリティ重視＆運用設計を含め一気通貫のUX提供を実現。",
+      "source": "i3DESIGN／ニュース",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "小売／体験店舗",
+      "industryTag": "金融",
       "mechanismTags": [
-        "実店舗データ活用",
-        "体験型店舗モデル"
+        "統合ポータル設計"
       ],
-      "url": "https://www.meti.go.jp/meti_lib/report/2022FY/000099.pdf#page=39"
+      "url": "https://www.i3design.jp/news/3978/"
     },
     {
-      "id": "199282363e82679a",
-      "category": "ekkyou",
-      "title": "当日配送の選択型導入で36%が翌日配送へ行動変容—物流CX設計事例",
-      "excerpt": "物流危機への対応として「当日か翌日を選べる配送」を導入し、36%が翌日配送を選び配送ピークを緩和、労働時間1時間短縮。",
-      "source": "国土交通省「ホワイト物流推進」",
+      "id": "699bfb7eae930b1e",
+      "category": "honmei",
+      "title": "プロテアUIUX改修で人力業務を可視化・整理しUX向上",
+      "excerpt": "担当者の頭の中にあった業務フローを可視化し、要件整理からUX設計・開発まで一貫支援してサービス全体の体験を改善。",
+      "source": "studio‑goro／事例紹介",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "物流",
+      "industryTag": "人材・教育",
       "mechanismTags": [
-        "配送選択制",
-        "行動変容促進"
+        "業務フローの可視化"
       ],
-      "url": "https://white-logistics-movement.mlit.go.jp/wp-content/themes/white-logistics/docs/improve-20260316_003.pdf#page=13"
+      "url": "https://studio-goro.com/works/persol-interview"
     },
     {
-      "id": "078399a0a66e2530",
+      "id": "56b1058deff31771",
       "category": "ekkyou",
-      "title": "物流をCXとして再定義—梱包・通知・追跡など物理接点の体験設計",
-      "excerpt": "注文後の通知、追跡、開封体験など物流の各接点をCX視点で捉え直し、リピートを生む設計へ転換した具体的思考。",
-      "source": "STOCKCREW（EC・物流インサイト）",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "EC／物流",
-      "mechanismTags": [
-        "物流CX設計",
-        "体験設計"
-      ],
-      "url": "https://stockcrew.co.jp/insights/article_column_logistics_cx_2026-07-14"
-    },
-    {
-      "id": "334c6a236fb68639",
-      "category": "ekkyou",
-      "title": "NTTが百貨店向けにリモート接客実験—自宅からスタイリストと対話し購入",
-      "excerpt": "富裕層客宅からストアスタイリストをモニターで呼び出し、リモート接客と決済を実験。デジタルが距離を越える接客設計。",
-      "source": "NTT Open HUB（共創プロジェクト）",
+      "title": "mikanアプリ、高校生選手権とヘビーユーザー分析で継続率40%改善",
+      "excerpt": "教室間で口コミが起こる選手権設計＋リマインダー＆目標設定によるプッシュ許諾率向上で継続率が大幅改善。",
+      "source": "アプリマーケティング研究所",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "小売／百貨店",
+      "industryTag": "教育",
       "mechanismTags": [
-        "リモート接客",
-        "ビデオ接続"
+        "ゲーミフィケーション",
+        "リマインダー"
       ],
-      "url": "https://openhub.ntt.com/project/14609.html"
+      "url": "https://appmarketinglabo.net/mikan-growth/"
+    },
+    {
+      "id": "510d9bb332a909fd",
+      "category": "ekkyou",
+      "title": "東武鉄道アプリ、UXエキスパートレビュー＋ユーザーテストで認知障壁低減",
+      "excerpt": "専門家レビューとセグメント別ユーザーテストで課題仮説と認知のギャップを解消し、鉄道アプリの利用促進へ。",
+      "source": "SHIFT／導入事例",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "交通",
+      "mechanismTags": [
+        "UXレビュー",
+        "ユーザーテスト"
+      ],
+      "url": "https://service.shiftinc.jp/case/tobu/"
+    },
+    {
+      "id": "6ed47b8fcbd17ab6",
+      "category": "ekkyou",
+      "title": "NTTデータ pipitLINQ、書類電子化で行政‑金融現場の手間と不安を削減",
+      "excerpt": "行政と金融の煩雑な書類業務を統一UI/UXで電子化し、学習コスト低減と迅速化による安心・公平な手続き体験を実現。",
+      "source": "ブランコ／ポートフォリオ",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "行政・金融",
+      "mechanismTags": [
+        "電子化UI設計"
+      ],
+      "url": "https://bulan.co/portfolio/nttdata-pipitlinq/"
     }
   ]
 }
