@@ -2,76 +2,49 @@
   "date": "2026-12-19",
   "items": [
     {
-      "id": "f314a9e24c3fc3f0",
+      "id": "5231956bb6a87e9b",
       "category": "honmei",
-      "title": "HeartOneポータルアプリでグループ横断の顧客体験を一元化",
-      "excerpt": "大和ハウスグループ内のサービス接点をポータル化し、セキュリティ重視＆運用設計を含め一気通貫のUX提供を実現。",
-      "source": "i3DESIGN／ニュース",
+      "title": "KDDIの「auSTAR」ロイヤリティ戦略によるファン化モデル",
+      "excerpt": "KDDI「auSTAR」のロイヤリティプログラムをUX戦略とKPI設計を統合した成長モデルとして設計・実装した事例",
+      "source": "ARCHECO 実績紹介",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "通信サービス",
+      "mechanismTags": [
+        "ロイヤリティ戦略",
+        "体験モデル設計"
+      ],
+      "url": "https://www.archeco.co.jp/works/client_works/kddi_austar"
+    },
+    {
+      "id": "3ea0fc0cf91b233a",
+      "category": "honmei",
+      "title": "富士通の診療所向け電子カルテ　企画段階からデザイナー参加でUX設計",
+      "excerpt": "電子カルテの企画初期からUXデザイナーが参画し、現場教育負荷を抑えた使いやすいUXを実現した事例",
+      "source": "富士通のデザイン（公式）",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "金融",
+      "industryTag": "医療・福祉",
       "mechanismTags": [
-        "統合ポータル設計"
+        "初期段階UX設計",
+        "現場教育コスト削減"
       ],
-      "url": "https://www.i3design.jp/news/3978/"
+      "url": "https://note.com/fujitsu_design/n/n3212972fca92"
     },
     {
-      "id": "699bfb7eae930b1e",
-      "category": "honmei",
-      "title": "プロテアUIUX改修で人力業務を可視化・整理しUX向上",
-      "excerpt": "担当者の頭の中にあった業務フローを可視化し、要件整理からUX設計・開発まで一貫支援してサービス全体の体験を改善。",
-      "source": "studio‑goro／事例紹介",
+      "id": "52c990618d8cf1db",
+      "category": "ekkyou",
+      "title": "介護現場でPHR活用UX実証―多職種間連携と入力負荷設計",
+      "excerpt": "小規模多機能介護施設でPHR情報共有UXの実証を行い、連携設計と入力負荷配慮の体験設計モデルを構築",
+      "source": "経産省 実証事例",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "人材・教育",
+      "industryTag": "福祉・介護",
       "mechanismTags": [
-        "業務フローの可視化"
+        "情報共有UX設計",
+        "入力負荷配慮"
       ],
-      "url": "https://studio-goro.com/works/persol-interview"
-    },
-    {
-      "id": "56b1058deff31771",
-      "category": "ekkyou",
-      "title": "mikanアプリ、高校生選手権とヘビーユーザー分析で継続率40%改善",
-      "excerpt": "教室間で口コミが起こる選手権設計＋リマインダー＆目標設定によるプッシュ許諾率向上で継続率が大幅改善。",
-      "source": "アプリマーケティング研究所",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "教育",
-      "mechanismTags": [
-        "ゲーミフィケーション",
-        "リマインダー"
-      ],
-      "url": "https://appmarketinglabo.net/mikan-growth/"
-    },
-    {
-      "id": "510d9bb332a909fd",
-      "category": "ekkyou",
-      "title": "東武鉄道アプリ、UXエキスパートレビュー＋ユーザーテストで認知障壁低減",
-      "excerpt": "専門家レビューとセグメント別ユーザーテストで課題仮説と認知のギャップを解消し、鉄道アプリの利用促進へ。",
-      "source": "SHIFT／導入事例",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "交通",
-      "mechanismTags": [
-        "UXレビュー",
-        "ユーザーテスト"
-      ],
-      "url": "https://service.shiftinc.jp/case/tobu/"
-    },
-    {
-      "id": "6ed47b8fcbd17ab6",
-      "category": "ekkyou",
-      "title": "NTTデータ pipitLINQ、書類電子化で行政‑金融現場の手間と不安を削減",
-      "excerpt": "行政と金融の煩雑な書類業務を統一UI/UXで電子化し、学習コスト低減と迅速化による安心・公平な手続き体験を実現。",
-      "source": "ブランコ／ポートフォリオ",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "行政・金融",
-      "mechanismTags": [
-        "電子化UI設計"
-      ],
-      "url": "https://bulan.co/portfolio/nttdata-pipitlinq/"
+      "url": "https://www.meti.go.jp/policy/mono_info_service/healthcare/R7tasyokusyu.pdf#page=41"
     }
   ]
 }

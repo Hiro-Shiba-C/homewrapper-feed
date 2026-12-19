@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://business.adobe.com/jp/blog/the-latest/dx-astellas-utilizing-adobe-experience-cloud",
-    "https://appmarketinglabo.net/cocogourmet-growth/",
-    "https://ascii.jp/elem/000/004/399/4399561/",
     "https://artory.co.jp/casestudy/customer-experience/",
     "https://marketing.smg.com/krispy-kreme-japan-sweetens-the-customer-experience-and-improves-business-outcomes",
     "https://en.wikipedia.org/wiki/Tomodachiga_Yatteru_Cafe",
@@ -299,12 +296,12 @@
     "https://studio-goro.com/works/persol-interview",
     "https://appmarketinglabo.net/mikan-growth/",
     "https://service.shiftinc.jp/case/tobu/",
-    "https://bulan.co/portfolio/nttdata-pipitlinq/"
+    "https://bulan.co/portfolio/nttdata-pipitlinq/",
+    "https://www.archeco.co.jp/works/client_works/kddi_austar",
+    "https://note.com/fujitsu_design/n/n3212972fca92",
+    "https://www.meti.go.jp/policy/mono_info_service/healthcare/R7tasyokusyu.pdf#page=41"
   ],
   "titles": [
-    "キッチン用品ブランドがポップアップ販売でLTV向上：「対面」と「少量購買」の体験設計",
-    "ANA X：Onboarding導入による“エフォートレス”な旅行予約 UX設計",
-    "結婚相談所：婚活メタバースで参加ハードルを下げる設計",
     "Krispy Kreme日本：CX重視に転換して店舗満足度・ロイヤルティ向上",
     "友達がやってるカフェ：演劇経験者スタッフによる応答型接客",
     "トラックの荷待ち時間を97％「待機なし」に。バース予約システム導入による物流効率化",
@@ -601,6 +598,9 @@
     "プロテアUIUX改修で人力業務を可視化・整理しUX向上",
     "mikanアプリ、高校生選手権とヘビーユーザー分析で継続率40%改善",
     "東武鉄道アプリ、UXエキスパートレビュー＋ユーザーテストで認知障壁低減",
-    "NTTデータ pipitLINQ、書類電子化で行政‑金融現場の手間と不安を削減"
+    "NTTデータ pipitLINQ、書類電子化で行政‑金融現場の手間と不安を削減",
+    "KDDIの「auSTAR」ロイヤリティ戦略によるファン化モデル",
+    "富士通の診療所向け電子カルテ　企画段階からデザイナー参加でUX設計",
+    "介護現場でPHR活用UX実証―多職種間連携と入力負荷設計"
   ]
 }
