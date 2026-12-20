@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://artory.co.jp/casestudy/customer-experience/",
-    "https://marketing.smg.com/krispy-kreme-japan-sweetens-the-customer-experience-and-improves-business-outcomes",
-    "https://en.wikipedia.org/wiki/Tomodachiga_Yatteru_Cafe",
     "https://www.sbs-toshibalogistics.co.jp/sbstlog/solution/case_013/",
     "https://www.mindsetconsulting.com/portfolio/freight-transportation-company/",
     "https://www.ntt.com/bizon/d/00745.html",
@@ -299,12 +296,12 @@
     "https://bulan.co/portfolio/nttdata-pipitlinq/",
     "https://www.archeco.co.jp/works/client_works/kddi_austar",
     "https://note.com/fujitsu_design/n/n3212972fca92",
-    "https://www.meti.go.jp/policy/mono_info_service/healthcare/R7tasyokusyu.pdf#page=41"
+    "https://www.meti.go.jp/policy/mono_info_service/healthcare/R7tasyokusyu.pdf#page=41",
+    "https://www.sigmaxyz.com/sx/en/case/case40.html",
+    "https://www.nec-nexs.com/solution/case/fujimihp.html",
+    "https://prtimes.jp/main/html/rd/p/000000006.000038979.html"
   ],
   "titles": [
-    "Krispy Kreme日本：CX重視に転換して店舗満足度・ロイヤルティ向上",
-    "友達がやってるカフェ：演劇経験者スタッフによる応答型接客",
-    "トラックの荷待ち時間を97％「待機なし」に。バース予約システム導入による物流効率化",
     "SAP統合で顧客ビューを一元化。ドライバー待ち時間を50％短縮した鉄道事例",
     "GPSで到着予測を共有。荷待ち30分超をゼロにした配送業務のデジタル改革",
     "AIと予約で荷待ちほぼゼロ。北海道ロジサービスの業務改善事例",
@@ -601,6 +598,9 @@
     "NTTデータ pipitLINQ、書類電子化で行政‑金融現場の手間と不安を削減",
     "KDDIの「auSTAR」ロイヤリティ戦略によるファン化モデル",
     "富士通の診療所向け電子カルテ　企画段階からデザイナー参加でUX設計",
-    "介護現場でPHR活用UX実証―多職種間連携と入力負荷設計"
+    "介護現場でPHR活用UX実証―多職種間連携と入力負荷設計",
+    "H2Oグループ「Machi‑Ken」コミュニティ型サービスによる顧客接点拡大",
+    "富士見高原病院、LINEで実現する“待ち方改革”",
+    "通院支援アプリ「ツーイン」で待ち人数表示・業務効率化"
   ]
 }
