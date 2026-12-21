@@ -1,50 +1,95 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "items": [
     {
-      "id": "69bc8eb93449fe4f",
+      "id": "a63df65ff3450f8d",
       "category": "honmei",
-      "title": "H2Oグループ「Machi‑Ken」コミュニティ型サービスによる顧客接点拡大",
-      "excerpt": "百貨店・スーパーグループが店頭と連携した地域コミュニティアプリを展開し、2025年9月時点で10万人メンバーを獲得。",
-      "source": "SIGMAXYZ プロジェクトケーススタディ",
-      "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "小売・地域",
-      "mechanismTags": [
-        "コミュニティ型顧客接点",
-        "デジタルと現地融合"
-      ],
-      "url": "https://www.sigmaxyz.com/sx/en/case/case40.html"
-    },
-    {
-      "id": "7fc1a1daac928d8f",
-      "category": "ekkyou",
-      "title": "富士見高原病院、LINEで実現する“待ち方改革”",
-      "excerpt": "高齢者も使えるLINE呼び出しにより、待合混雑回避・問い合わせ減・患者の自由待機を実現した外来UX。",
-      "source": "NECネクサソリューションズ 導入事例",
+      "title": "povo2.0で実現したKDDIのデジタル・モバイル事業と高速イノベーション",
+      "excerpt": "KDDI子会社がCirclesと8ヵ月でpovo2.0を立ち上げ、敏捷な運用と技術基盤で高NPSと収益多様化を達成。",
+      "source": "Circles & KDDI デジタルケーススタディ",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "医療",
+      "industryTag": "通信",
       "mechanismTags": [
-        "LINE呼び出し",
-        "リアルタイム番号照会"
+        "アジャイル運用",
+        "デジタルビジネスモデル"
       ],
-      "url": "https://www.nec-nexs.com/solution/case/fujimihp.html"
+      "url": "https://circles.co/case-study/povo2-user-engagement-customer-satisfaction"
     },
     {
-      "id": "d4fe806320519fa2",
+      "id": "14f57ad2613f71bf",
+      "category": "honmei",
+      "title": "ノジマとグローバルロジックの共創による店舗DXで接客力と顧客満足向上",
+      "excerpt": "電機小売のノジマが店舗でPoCを重ねて顧客対応DXを導入し、現場の判断を早めて購買体験を向上。",
+      "source": "Hitachi Global（日立）",
+      "format": "article",
+      "estimatedMinutes": 7,
+      "industryTag": "小売",
+      "mechanismTags": [
+        "PoCとアジャイル開発",
+        "現場主導の意思決定"
+      ],
+      "url": "https://www.hitachi.com/en/products/digital/highlights/20230628-glj-nojima/"
+    },
+    {
+      "id": "7ed0dfbda9dbf467",
+      "category": "honmei",
+      "title": "松屋銀座がクリック＆コレクト導入しラグジュアリー顧客体験を再定義",
+      "excerpt": "松屋銀座がヘッドレスECやPWA、クリック＆コレクトで非接触・高付加価値な店舗体験を提供。",
+      "source": "Aligent ケーススタディ",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "小売",
+      "mechanismTags": [
+        "クリック＆コレクト",
+        "ヘッドレスEC"
+      ],
+      "url": "https://www.aligent.com.au/our-work/matsuya-ginza"
+    },
+    {
+      "id": "c7a6618a102b08b6",
       "category": "ekkyou",
-      "title": "通院支援アプリ「ツーイン」で待ち人数表示・業務効率化",
-      "excerpt": "前橋赤十字病院で導入。待ち人数の表示やリマインド通知で待ち時間を最適化、患者とスタッフ双方の負担軽減に貢献。",
-      "source": "PR TIMES（医用工学研究所）",
+      "title": "JR東日本「Tokyo Nudge」で通勤客の行動をゲーム化しCXと売上を両立",
+      "excerpt": "行動コンテキストに応じたクーポン配布で通勤需給を平準化し、店舗来訪と購買増を誘導。",
+      "source": "Axon Vibe ケーススタディ",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "医療",
+      "industryTag": "交通",
       "mechanismTags": [
-        "待ち人数見える化",
-        "リマインド通知"
+        "パーソナライズ行動インセンティブ",
+        "リアルタイム通知"
       ],
-      "url": "https://prtimes.jp/main/html/rd/p/000000006.000038979.html"
+      "url": "https://axonvibe.com/success-stories/east-japan-railway-company-jr-east"
+    },
+    {
+      "id": "5dffcf630b18b702",
+      "category": "ekkyou",
+      "title": "I GOGO（ICHIGO）が日本文化を購買以上の“体験”として越境提供",
+      "excerpt": "定期便で日本の食品文化を届け、オンライン／旅行／再購買のサイクルで文化体験を設計。",
+      "source": "Cool Japan PPP Platform",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "観光・越境EC",
+      "mechanismTags": [
+        "サブスクリプション体験",
+        "文化体験設計"
+      ],
+      "url": "https://cjpf.go.jp/en/modelcase/35ichigo-2/"
+    },
+    {
+      "id": "7e4cdff41cf9d6b6",
+      "category": "ekkyou",
+      "title": "On（スイス）が東京旗艦店で決済を統合し、OMO型UXを最適化",
+      "excerpt": "オンライン・店舗の決済をAdyenで統合し、チェックアウトレス店舗とデータ一元化で回遊快適化。",
+      "source": "Adyen ケーススタディ",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "小売（スポーツ）",
+      "mechanismTags": [
+        "ユニファイドコマース",
+        "チェックアウトレス"
+      ],
+      "url": "https://www.adyen.com/en_GB/knowledge-hub/on-running-multi-channel"
     }
   ]
 }

@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.sbs-toshibalogistics.co.jp/sbstlog/solution/case_013/",
-    "https://www.mindsetconsulting.com/portfolio/freight-transportation-company/",
-    "https://www.ntt.com/bizon/d/00745.html",
-    "https://www.jpr.co.jp/case/case_37/",
-    "https://www.docomap.jp/notice/118",
-    "https://www.generalww.com/jp/gbt/products/hospision/case-studies/aichi-med-u_ac_jp/index.html",
     "https://www.shogeisha.com/column/web_sns_cx/",
     "https://www.baypos.net/en/customers/pmk",
     "https://www.shijigroup.com/customers/designing-digital-first-dining-operational-impact-of-integrated-f-b-technologies-at-hotel-nikko-style-niseko-hanazono",
@@ -299,15 +293,15 @@
     "https://www.meti.go.jp/policy/mono_info_service/healthcare/R7tasyokusyu.pdf#page=41",
     "https://www.sigmaxyz.com/sx/en/case/case40.html",
     "https://www.nec-nexs.com/solution/case/fujimihp.html",
-    "https://prtimes.jp/main/html/rd/p/000000006.000038979.html"
+    "https://prtimes.jp/main/html/rd/p/000000006.000038979.html",
+    "https://circles.co/case-study/povo2-user-engagement-customer-satisfaction",
+    "https://www.hitachi.com/en/products/digital/highlights/20230628-glj-nojima/",
+    "https://www.aligent.com.au/our-work/matsuya-ginza",
+    "https://axonvibe.com/success-stories/east-japan-railway-company-jr-east",
+    "https://cjpf.go.jp/en/modelcase/35ichigo-2/",
+    "https://www.adyen.com/en_GB/knowledge-hub/on-running-multi-channel"
   ],
   "titles": [
-    "SAP統合で顧客ビューを一元化。ドライバー待ち時間を50％短縮した鉄道事例",
-    "GPSで到着予測を共有。荷待ち30分超をゼロにした配送業務のデジタル改革",
-    "AIと予約で荷待ちほぼゼロ。北海道ロジサービスの業務改善事例",
-    "サントリーロジスティクスで待機時間削減。「回転寿司的」受付方式の物流改善",
-    "病院：NAVITによる呼び出し可視化で待ち時間の不安を軽減",
-    "地方中小：SNS投稿提示で実店舗体験を強化し来店を誘導",
     "BayPOS導入で座席から着食まで30％時間短縮、月60時間の労働削減",
     "ホテルのデジタルファーストダイニングで混雑と待ち時間を軽減",
     "本と珈琲梟書茶房、新受付システムで待ち時間を可視化・多言語対応",
@@ -601,6 +595,12 @@
     "介護現場でPHR活用UX実証―多職種間連携と入力負荷設計",
     "H2Oグループ「Machi‑Ken」コミュニティ型サービスによる顧客接点拡大",
     "富士見高原病院、LINEで実現する“待ち方改革”",
-    "通院支援アプリ「ツーイン」で待ち人数表示・業務効率化"
+    "通院支援アプリ「ツーイン」で待ち人数表示・業務効率化",
+    "povo2.0で実現したKDDIのデジタル・モバイル事業と高速イノベーション",
+    "ノジマとグローバルロジックの共創による店舗DXで接客力と顧客満足向上",
+    "松屋銀座がクリック＆コレクト導入しラグジュアリー顧客体験を再定義",
+    "JR東日本「Tokyo Nudge」で通勤客の行動をゲーム化しCXと売上を両立",
+    "I GOGO（ICHIGO）が日本文化を購買以上の“体験”として越境提供",
+    "On（スイス）が東京旗艦店で決済を統合し、OMO型UXを最適化"
   ]
 }
