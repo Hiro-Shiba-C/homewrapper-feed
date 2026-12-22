@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.shogeisha.com/column/web_sns_cx/",
-    "https://www.baypos.net/en/customers/pmk",
-    "https://www.shijigroup.com/customers/designing-digital-first-dining-operational-impact-of-integrated-f-b-technologies-at-hotel-nikko-style-niseko-hanazono",
-    "https://airregi.jp/wait/case/fukuroshosabo/",
-    "https://en.wikipedia.org/wiki/Interactive_kiosk",
-    "https://appmarketinglabo.net/list/ (該当記事)",
     "https://www.braze.com/ja/customers/istyle-case-study",
     "https://martechlab.gaprise.jp/archives/contentsquare/dxclub-qsai/",
     "https://marketing-casestudy.com/casestudy/738/",
@@ -299,15 +293,15 @@
     "https://www.aligent.com.au/our-work/matsuya-ginza",
     "https://axonvibe.com/success-stories/east-japan-railway-company-jr-east",
     "https://cjpf.go.jp/en/modelcase/35ichigo-2/",
-    "https://www.adyen.com/en_GB/knowledge-hub/on-running-multi-channel"
+    "https://www.adyen.com/en_GB/knowledge-hub/on-running-multi-channel",
+    "https://obot-ai.com/column/6293/",
+    "https://kinoshita.studio/case-kodoco.html",
+    "https://sonicmoov.com/works/decencia",
+    "https://www.aqworks.com/ja/work",
+    "https://markelabo.com/n/n7cdeabd0198f",
+    "https://markelabo.com/n/n90b7898231e8?hl=en"
   ],
   "titles": [
-    "BayPOS導入で座席から着食まで30％時間短縮、月60時間の労働削減",
-    "ホテルのデジタルファーストダイニングで混雑と待ち時間を軽減",
-    "本と珈琲梟書茶房、新受付システムで待ち時間を可視化・多言語対応",
-    "行政キオスクでチェックイン待ちを削減、ホテル業界の応用も",
-    "売上66億円「北欧、暮らしの道具店」アプリUXリサーチのポイント",
-    "Brazeを活用し＠cosmeのアプリKPIを劇的改善した事例",
     "キューサイ、ContentsquareでEC UXの“イライラ行動”を可視化し改善",
     "無印良品：インスタ→店頭O2O施策でファン化を促進",
     "New Relic事例：U.S.M.Hが実店舗向け買い物DXを推進",
@@ -601,6 +595,12 @@
     "松屋銀座がクリック＆コレクト導入しラグジュアリー顧客体験を再定義",
     "JR東日本「Tokyo Nudge」で通勤客の行動をゲーム化しCXと売上を両立",
     "I GOGO（ICHIGO）が日本文化を購買以上の“体験”として越境提供",
-    "On（スイス）が東京旗艦店で決済を統合し、OMO型UXを最適化"
+    "On（スイス）が東京旗艦店で決済を統合し、OMO型UXを最適化",
+    "ニトリのバーチャルショールームで離脱なくシームレス購買体験を実現",
+    "木下スタジオ「KODOCO」、選択疲れを文脈設計で消し子連れ外出体験を革新",
+    "DECENCIA、UXワークショップで公式ECを“判断支援の場”へ再定義",
+    "AQ、Airbnbリサーチと協働しファミリーコンシェルジュ体験を設計",
+    "紹介報酬の成果ポイントを「登録→有料化」に変え、有料顧客3倍に—AIサービス「Viktor」のグロース施策",
+    "AI検索ユニーク訪問者のCVRが高い理由を決算資料で分析した所感"
   ]
 }

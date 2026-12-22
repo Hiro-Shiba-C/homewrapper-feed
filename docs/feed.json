@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "id": "a63df65ff3450f8d",
+      "id": "da67c296148aeaf1",
       "category": "honmei",
-      "title": "povo2.0で実現したKDDIのデジタル・モバイル事業と高速イノベーション",
-      "excerpt": "KDDI子会社がCirclesと8ヵ月でpovo2.0を立ち上げ、敏捷な運用と技術基盤で高NPSと収益多様化を達成。",
-      "source": "Circles & KDDI デジタルケーススタディ",
+      "title": "ニトリのバーチャルショールームで離脱なくシームレス購買体験を実現",
+      "excerpt": "実店舗を3Dモデル化しECと直結、離脱なく選べる／買える仮想購買体験を実現",
+      "source": "株式会社 ObotAI コラム",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "小売・家具",
+      "mechanismTags": [
+        "バーチャル体験統合",
+        "Eコマース連携"
+      ],
+      "url": "https://obot-ai.com/column/6293/"
+    },
+    {
+      "id": "8d2bfb8cb44ff518",
+      "category": "honmei",
+      "title": "木下スタジオ「KODOCO」、選択疲れを文脈設計で消し子連れ外出体験を革新",
+      "excerpt": "200件の選択肢から1件へ、“選択の文脈翻訳”で意思決定疲れを解消するUX設計を実装",
+      "source": "木下スタジオ ケーススタディ",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "通信",
+      "industryTag": "地域・子育て支援",
       "mechanismTags": [
-        "アジャイル運用",
-        "デジタルビジネスモデル"
+        "文脈設計",
+        "選択肢最適化"
       ],
-      "url": "https://circles.co/case-study/povo2-user-engagement-customer-satisfaction"
+      "url": "https://kinoshita.studio/case-kodoco.html"
     },
     {
-      "id": "14f57ad2613f71bf",
-      "category": "honmei",
-      "title": "ノジマとグローバルロジックの共創による店舗DXで接客力と顧客満足向上",
-      "excerpt": "電機小売のノジマが店舗でPoCを重ねて顧客対応DXを導入し、現場の判断を早めて購買体験を向上。",
-      "source": "Hitachi Global（日立）",
+      "id": "30732931043db913",
+      "category": "ekkyou",
+      "title": "DECENCIA、UXワークショップで公式ECを“判断支援の場”へ再定義",
+      "excerpt": "ECサイトを注文場でなく、安心して続けるための判断支援接点と位置づけ直す体験再設計",
+      "source": "Sonicmoov 事例紹介",
       "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "小売",
+      "estimatedMinutes": 5,
+      "industryTag": "化粧品・福利",
       "mechanismTags": [
-        "PoCとアジャイル開発",
-        "現場主導の意思決定"
+        "ワークショップ型UX再定義",
+        "判断支援設計"
       ],
-      "url": "https://www.hitachi.com/en/products/digital/highlights/20230628-glj-nojima/"
+      "url": "https://sonicmoov.com/works/decencia"
     },
     {
-      "id": "7ed0dfbda9dbf467",
-      "category": "honmei",
-      "title": "松屋銀座がクリック＆コレクト導入しラグジュアリー顧客体験を再定義",
-      "excerpt": "松屋銀座がヘッドレスECやPWA、クリック＆コレクトで非接触・高付加価値な店舗体験を提供。",
-      "source": "Aligent ケーススタディ",
+      "id": "41d28bc4ee6a8452",
+      "category": "ekkyou",
+      "title": "AQ、Airbnbリサーチと協働しファミリーコンシェルジュ体験を設計",
+      "excerpt": "Airbnbと協働し、忙しい家族を支える会員向けコンシェルジュ体験を地域×生活×アートで設計",
+      "source": "AQ株式会社 事例紹介",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "旅行・コンシェルジュ",
+      "mechanismTags": [
+        "共創リサーチ",
+        "会員体験設計"
+      ],
+      "url": "https://www.aqworks.com/ja/work"
+    },
+    {
+      "id": "35a43497889bc5b5",
+      "category": "teiten",
+      "title": "紹介報酬の成果ポイントを「登録→有料化」に変え、有料顧客3倍に—AIサービス「Viktor」のグロース施策",
+      "excerpt": "紹介報酬の評価指標を「登録→有料化」に切り替え7ヶ月で有料顧客が3倍に成長した取り組み解説",
+      "source": "アプリマーケティング研究所",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "小売",
+      "industryTag": "アプリマーケティング",
       "mechanismTags": [
-        "クリック＆コレクト",
-        "ヘッドレスEC"
+        "指標再設計",
+        "グロース施策"
       ],
-      "url": "https://www.aligent.com.au/our-work/matsuya-ginza"
+      "url": "https://markelabo.com/n/n7cdeabd0198f"
     },
     {
-      "id": "c7a6618a102b08b6",
-      "category": "ekkyou",
-      "title": "JR東日本「Tokyo Nudge」で通勤客の行動をゲーム化しCXと売上を両立",
-      "excerpt": "行動コンテキストに応じたクーポン配布で通勤需給を平準化し、店舗来訪と購買増を誘導。",
-      "source": "Axon Vibe ケーススタディ",
+      "id": "d1453da385ab1450",
+      "category": "teiten",
+      "title": "AI検索ユニーク訪問者のCVRが高い理由を決算資料で分析した所感",
+      "excerpt": "AI経由で訪問するユーザーの質や行動の違いを決算資料から分析・考察しCVR特性を明らかに",
+      "source": "アプリマーケティング研究所",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "交通",
+      "industryTag": "アプリマーケティング",
       "mechanismTags": [
-        "パーソナライズ行動インセンティブ",
-        "リアルタイム通知"
+        "アクセス品質分析",
+        "CVR洞察"
       ],
-      "url": "https://axonvibe.com/success-stories/east-japan-railway-company-jr-east"
-    },
-    {
-      "id": "5dffcf630b18b702",
-      "category": "ekkyou",
-      "title": "I GOGO（ICHIGO）が日本文化を購買以上の“体験”として越境提供",
-      "excerpt": "定期便で日本の食品文化を届け、オンライン／旅行／再購買のサイクルで文化体験を設計。",
-      "source": "Cool Japan PPP Platform",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "観光・越境EC",
-      "mechanismTags": [
-        "サブスクリプション体験",
-        "文化体験設計"
-      ],
-      "url": "https://cjpf.go.jp/en/modelcase/35ichigo-2/"
-    },
-    {
-      "id": "7e4cdff41cf9d6b6",
-      "category": "ekkyou",
-      "title": "On（スイス）が東京旗艦店で決済を統合し、OMO型UXを最適化",
-      "excerpt": "オンライン・店舗の決済をAdyenで統合し、チェックアウトレス店舗とデータ一元化で回遊快適化。",
-      "source": "Adyen ケーススタディ",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "小売（スポーツ）",
-      "mechanismTags": [
-        "ユニファイドコマース",
-        "チェックアウトレス"
-      ],
-      "url": "https://www.adyen.com/en_GB/knowledge-hub/on-running-multi-channel"
+      "url": "https://markelabo.com/n/n90b7898231e8?hl=en"
     }
   ]
 }
