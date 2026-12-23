@@ -1,95 +1,65 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
-      "id": "da67c296148aeaf1",
+      "id": "cc84788f66b5df5f",
       "category": "honmei",
-      "title": "ニトリのバーチャルショールームで離脱なくシームレス購買体験を実現",
-      "excerpt": "実店舗を3Dモデル化しECと直結、離脱なく選べる／買える仮想購買体験を実現",
-      "source": "株式会社 ObotAI コラム",
+      "title": "TSUTAYA、Adobe Experience Cloudで1to1マーケティングを実現",
+      "excerpt": "顧客一人ひとりに好感度の高い情報提供をし、データ駆動でCX設計・改善を推進する仕組み",
+      "source": "Adobe（成功事例）",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "小売・家具",
+      "estimatedMinutes": 7,
+      "industryTag": "エンタメ・小売",
       "mechanismTags": [
-        "バーチャル体験統合",
-        "Eコマース連携"
+        "パーソナライズ",
+        "データドリブン文化"
       ],
-      "url": "https://obot-ai.com/column/6293/"
+      "url": "https://business.adobe.com/content/dam/dx/jp/ja/resources/reports/pdfs/002938_successstory_tsutaya_jp.pdf"
     },
     {
-      "id": "8d2bfb8cb44ff518",
-      "category": "honmei",
-      "title": "木下スタジオ「KODOCO」、選択疲れを文脈設計で消し子連れ外出体験を革新",
-      "excerpt": "200件の選択肢から1件へ、“選択の文脈翻訳”で意思決定疲れを解消するUX設計を実装",
-      "source": "木下スタジオ ケーススタディ",
+      "id": "8eca6806da1f5807",
+      "category": "ekkyou",
+      "title": "ソフトバンク×MeeTruck：ペーパーレス配車で物流現場のスイッチングコスト削減",
+      "excerpt": "紙・電話・FAXからWebアプリへ移行し、現場観察と提案に基づくUX設計で物流担当者の体験を改善",
+      "source": "Sun*（事例ページ）",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "物流",
+      "mechanismTags": [
+        "ペーパーレス化",
+        "現場観察"
+      ],
+      "url": "https://sun-asterisk.com/service/development/works/meetruck/"
+    },
+    {
+      "id": "f9e61980a400085d",
+      "category": "ekkyou",
+      "title": "Valtes物流DX：現場起点の配送アプリ刷新で経験とスピードを両立",
+      "excerpt": "音声入力含むUI再設計＋マイクロサービス／QA体制で配送現場と顧客の両方体験を高めた仕組み",
+      "source": "Valtes Innovations",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "地域・子育て支援",
+      "industryTag": "物流",
       "mechanismTags": [
-        "文脈設計",
-        "選択肢最適化"
+        "UI再設計",
+        "マイクロサービス"
       ],
-      "url": "https://kinoshita.studio/case-kodoco.html"
+      "url": "https://www.valtes-innovations.co.jp/case-study/logistics-dx-connect/"
     },
     {
-      "id": "30732931043db913",
+      "id": "f8d585810d107b02",
       "category": "ekkyou",
-      "title": "DECENCIA、UXワークショップで公式ECを“判断支援の場”へ再定義",
-      "excerpt": "ECサイトを注文場でなく、安心して続けるための判断支援接点と位置づけ直す体験再設計",
-      "source": "Sonicmoov 事例紹介",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "化粧品・福利",
-      "mechanismTags": [
-        "ワークショップ型UX再定義",
-        "判断支援設計"
-      ],
-      "url": "https://sonicmoov.com/works/decencia"
-    },
-    {
-      "id": "41d28bc4ee6a8452",
-      "category": "ekkyou",
-      "title": "AQ、Airbnbリサーチと協働しファミリーコンシェルジュ体験を設計",
-      "excerpt": "Airbnbと協働し、忙しい家族を支える会員向けコンシェルジュ体験を地域×生活×アートで設計",
-      "source": "AQ株式会社 事例紹介",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "旅行・コンシェルジュ",
-      "mechanismTags": [
-        "共創リサーチ",
-        "会員体験設計"
-      ],
-      "url": "https://www.aqworks.com/ja/work"
-    },
-    {
-      "id": "35a43497889bc5b5",
-      "category": "teiten",
-      "title": "紹介報酬の成果ポイントを「登録→有料化」に変え、有料顧客3倍に—AIサービス「Viktor」のグロース施策",
-      "excerpt": "紹介報酬の評価指標を「登録→有料化」に切り替え7ヶ月で有料顧客が3倍に成長した取り組み解説",
-      "source": "アプリマーケティング研究所",
+      "title": "星野リゾート「魅力会議」から生まれる地域体験プログラム",
+      "excerpt": "地域資源×スタッフのアイデアで年間400体験プログラム、地域と共創し旅の体験を設計する仕組み",
+      "source": "日本サービス大賞（事例資料）",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "アプリマーケティング",
+      "industryTag": "観光・宿泊",
       "mechanismTags": [
-        "指標再設計",
-        "グロース施策"
+        "共創プログラム",
+        "地域連携"
       ],
-      "url": "https://markelabo.com/n/n7cdeabd0198f"
-    },
-    {
-      "id": "d1453da385ab1450",
-      "category": "teiten",
-      "title": "AI検索ユニーク訪問者のCVRが高い理由を決算資料で分析した所感",
-      "excerpt": "AI経由で訪問するユーザーの質や行動の違いを決算資料から分析・考察しCVR特性を明らかに",
-      "source": "アプリマーケティング研究所",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "アプリマーケティング",
-      "mechanismTags": [
-        "アクセス品質分析",
-        "CVR洞察"
-      ],
-      "url": "https://markelabo.com/n/n90b7898231e8?hl=en"
+      "url": "https://service-award.jp/common/dl/video_chairman.pdf#page=20"
     }
   ]
 }
