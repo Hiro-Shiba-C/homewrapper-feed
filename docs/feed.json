@@ -1,65 +1,50 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "id": "cc84788f66b5df5f",
+      "id": "e12b2b8bdc80b800",
       "category": "honmei",
-      "title": "TSUTAYA、Adobe Experience Cloudで1to1マーケティングを実現",
-      "excerpt": "顧客一人ひとりに好感度の高い情報提供をし、データ駆動でCX設計・改善を推進する仕組み",
-      "source": "Adobe（成功事例）",
+      "title": "auオンラインショップUX刷新で注文完了率改善の共創支援",
+      "excerpt": "au／UQオンラインショップの注文フロー改善を目的に“伴走型”UXデザインプロジェクトを実施。MiroやFigmaで可視化・プロトタイプ・ユーザビリティテストを共創し、完了率改善とガイドライン整備の仕組みが明示されている。",
+      "source": "メンバーズ（支援事例）",
       "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "エンタメ・小売",
+      "estimatedMinutes": 6,
+      "industryTag": "通信",
       "mechanismTags": [
-        "パーソナライズ",
-        "データドリブン文化"
+        "共創型UX改善",
+        "ツール活用設計"
       ],
-      "url": "https://business.adobe.com/content/dam/dx/jp/ja/resources/reports/pdfs/002938_successstory_tsutaya_jp.pdf"
+      "url": "https://www.members.co.jp/results/case74"
     },
     {
-      "id": "8eca6806da1f5807",
+      "id": "1eb3549e286592c6",
       "category": "ekkyou",
-      "title": "ソフトバンク×MeeTruck：ペーパーレス配車で物流現場のスイッチングコスト削減",
-      "excerpt": "紙・電話・FAXからWebアプリへ移行し、現場観察と提案に基づくUX設計で物流担当者の体験を改善",
-      "source": "Sun*（事例ページ）",
+      "title": "ポケさぽで入院案内をLINE化し、説明時間10分を2分に短縮した横浜新緑総合病院",
+      "excerpt": "入院案内を冊子からLINE配信に切り替え、説明時間を大幅短縮。登録率8割、待ち時間活用も可能になる運用設計が具体的にわかる事例。",
+      "source": "opere.jp（導入事例）",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "医療",
+      "mechanismTags": [
+        "LINE案内導入",
+        "待ち時間活用"
+      ],
+      "url": "https://www.opere.jp/post/case_yokohama-shinmidori-general-hospital"
+    },
+    {
+      "id": "85bb8a5743d1fef6",
+      "category": "ekkyou",
+      "title": "Shake Shackのデジタル注文台導入による待ち時間・混乱の排除設計",
+      "excerpt": "屋外店舗でセルフオンライン注文導入、観察とリサーチを通じて注文～受取導線を整え、待ち時間削減とブランド一貫UX実現の仕組みが見える事例。",
+      "source": "モンスターラボ（サービスデザイン解説）",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "物流",
+      "industryTag": "飲食",
       "mechanismTags": [
-        "ペーパーレス化",
-        "現場観察"
+        "セルフ注文導入",
+        "待ち時間設計"
       ],
-      "url": "https://sun-asterisk.com/service/development/works/meetruck/"
-    },
-    {
-      "id": "f9e61980a400085d",
-      "category": "ekkyou",
-      "title": "Valtes物流DX：現場起点の配送アプリ刷新で経験とスピードを両立",
-      "excerpt": "音声入力含むUI再設計＋マイクロサービス／QA体制で配送現場と顧客の両方体験を高めた仕組み",
-      "source": "Valtes Innovations",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "物流",
-      "mechanismTags": [
-        "UI再設計",
-        "マイクロサービス"
-      ],
-      "url": "https://www.valtes-innovations.co.jp/case-study/logistics-dx-connect/"
-    },
-    {
-      "id": "f8d585810d107b02",
-      "category": "ekkyou",
-      "title": "星野リゾート「魅力会議」から生まれる地域体験プログラム",
-      "excerpt": "地域資源×スタッフのアイデアで年間400体験プログラム、地域と共創し旅の体験を設計する仕組み",
-      "source": "日本サービス大賞（事例資料）",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "観光・宿泊",
-      "mechanismTags": [
-        "共創プログラム",
-        "地域連携"
-      ],
-      "url": "https://service-award.jp/common/dl/video_chairman.pdf#page=20"
+      "url": "https://monstar-lab.com/dx/about/about-servicedesign/"
     }
   ]
 }
