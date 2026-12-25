@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "id": "e12b2b8bdc80b800",
+      "id": "1faed370e94d40a3",
       "category": "honmei",
-      "title": "auオンラインショップUX刷新で注文完了率改善の共創支援",
-      "excerpt": "au／UQオンラインショップの注文フロー改善を目的に“伴走型”UXデザインプロジェクトを実施。MiroやFigmaで可視化・プロトタイプ・ユーザビリティテストを共創し、完了率改善とガイドライン整備の仕組みが明示されている。",
-      "source": "メンバーズ（支援事例）",
+      "title": "阪急阪神ホールディングス、全社横断データ統合によるOne‑to‑Oneマーケティングによって顧客一人ひとりに最適化された体験を実現",
+      "excerpt": "鉄道・商業施設・ホテルなど多事業に跨るデータを統合し、ライフサイクルに応じた提案で利用頻度と満足度を向上",
+      "source": "INCUDATA（事例・実践ガイド）",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "通信",
+      "industryTag": "交通・不動産・エンタメ",
       "mechanismTags": [
-        "共創型UX改善",
-        "ツール活用設計"
+        "クロスチャネル戦略",
+        "データ統合"
       ],
-      "url": "https://www.members.co.jp/results/case74"
+      "url": "https://www.incudata.co.jp/casestudy/HHHD.html"
     },
     {
-      "id": "1eb3549e286592c6",
+      "id": "cc3f36a8e75d5918",
       "category": "ekkyou",
-      "title": "ポケさぽで入院案内をLINE化し、説明時間10分を2分に短縮した横浜新緑総合病院",
-      "excerpt": "入院案内を冊子からLINE配信に切り替え、説明時間を大幅短縮。登録率8割、待ち時間活用も可能になる運用設計が具体的にわかる事例。",
-      "source": "opere.jp（導入事例）",
+      "title": "無印良品のO2O戦略：Instagramとの連携で好みの“部屋体験”を想起させ、ファン化を促進",
+      "excerpt": "SNSで共感される生活シーンを公式サイトへ誘導し、統一感ある体験でファン化を実現するO2O設計",
+      "source": "リテールブランド コレクシアマーケティングケーススタディ",
       "format": "article",
       "estimatedMinutes": 4,
-      "industryTag": "医療",
+      "industryTag": "小売（インテリア）",
       "mechanismTags": [
-        "LINE案内導入",
-        "待ち時間活用"
+        "O2O施策",
+        "感情喚起"
       ],
-      "url": "https://www.opere.jp/post/case_yokohama-shinmidori-general-hospital"
+      "url": "https://marketing-casestudy.com/casestudy/738/"
     },
     {
-      "id": "85bb8a5743d1fef6",
-      "category": "ekkyou",
-      "title": "Shake Shackのデジタル注文台導入による待ち時間・混乱の排除設計",
-      "excerpt": "屋外店舗でセルフオンライン注文導入、観察とリサーチを通じて注文～受取導線を整え、待ち時間削減とブランド一貫UX実現の仕組みが見える事例。",
-      "source": "モンスターラボ（サービスデザイン解説）",
+      "id": "dea8d8b82e93b0f0",
+      "category": "teiten",
+      "title": "TikTok×招待制とUI簡素化で継続率1.3倍、SNSアプリ「Jiffcy」成長の鍵",
+      "excerpt": "招待制で治安を保ちつつ、コア機能に絞ったUIで継続率が向上したアプリ成長を語る具体的事例",
+      "source": "アプリマーケティング研究所",
       "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "飲食",
+      "estimatedMinutes": 6,
+      "industryTag": "アプリ",
       "mechanismTags": [
-        "セルフ注文導入",
-        "待ち時間設計"
+        "招待制設計",
+        "UIの機能絞り込み"
       ],
-      "url": "https://monstar-lab.com/dx/about/about-servicedesign/"
+      "url": "https://appmarketinglabo.net/jiffcy-growth/"
     }
   ]
 }

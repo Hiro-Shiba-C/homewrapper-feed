@@ -1,8 +1,5 @@
 {
   "urls": [
-    "https://www.atpress.ne.jp/news/1488497",
-    "https://www.jio.com/jcms/business/resources/case-study/a-global-leader-transforms-customer-experience-with-jioeva/",
-    "https://www.casestudies.com/company/clickpost/case-study/how-caratlane-perfected-their-omni-channel-customer-experience-with-clickpost",
     "https://www.commbox.io/customers/ups-asc-case-study/",
     "https://www.nipponexpress.com/knowledge/case/integrated-customer-service-and-logistics-operations/",
     "https://time.com/7345258/reformation-ceo-hali-borenstein-interview/",
@@ -299,12 +296,12 @@
     "https://service-award.jp/common/dl/video_chairman.pdf#page=20",
     "https://www.members.co.jp/results/case74",
     "https://www.opere.jp/post/case_yokohama-shinmidori-general-hospital",
-    "https://monstar-lab.com/dx/about/about-servicedesign/"
+    "https://monstar-lab.com/dx/about/about-servicedesign/",
+    "https://www.incudata.co.jp/casestudy/HHHD.html",
+    "https://marketing-casestudy.com/casestudy/738/",
+    "https://appmarketinglabo.net/jiffcy-growth/"
   ],
   "titles": [
-    "JioEVAが物流体験を刷新：10～15％のEDD精度向上とAHT削減を実現",
-    "ClickPostでCaratLaneがオムニチャネル物流を自動化し配送体験を革新",
-    "UPS ASCがCommBoxでWhatsAppを活用、顧客応答を即時業務反映へ",
     "NXが自動車アフターサービスでCSと物流を統合、応答～配送を一本化",
     "Reformationが構築した“デジタル＋店舗”で実現する特別な試着体験",
     "スーパーマーケットチェーンにおける人中心の顧客体験改革事例",
@@ -601,6 +598,9 @@
     "星野リゾート「魅力会議」から生まれる地域体験プログラム",
     "auオンラインショップUX刷新で注文完了率改善の共創支援",
     "ポケさぽで入院案内をLINE化し、説明時間10分を2分に短縮した横浜新緑総合病院",
-    "Shake Shackのデジタル注文台導入による待ち時間・混乱の排除設計"
+    "Shake Shackのデジタル注文台導入による待ち時間・混乱の排除設計",
+    "阪急阪神ホールディングス、全社横断データ統合によるOne‑to‑Oneマーケティングによって顧客一人ひとりに最適化された体験を実現",
+    "無印良品のO2O戦略：Instagramとの連携で好みの“部屋体験”を想起させ、ファン化を促進",
+    "TikTok×招待制とUI簡素化で継続率1.3倍、SNSアプリ「Jiffcy」成長の鍵"
   ]
 }
