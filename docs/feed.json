@@ -1,50 +1,80 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "id": "1faed370e94d40a3",
+      "id": "211cf51725826cc7",
       "category": "honmei",
-      "title": "阪急阪神ホールディングス、全社横断データ統合によるOne‑to‑Oneマーケティングによって顧客一人ひとりに最適化された体験を実現",
-      "excerpt": "鉄道・商業施設・ホテルなど多事業に跨るデータを統合し、ライフサイクルに応じた提案で利用頻度と満足度を向上",
-      "source": "INCUDATA（事例・実践ガイド）",
+      "title": "カスタマイズした顧客体験でブランドロイヤリティを向上—日本航空×NRIデジタル",
+      "excerpt": "顧客データ解析に基づき会員一人ひとりに最適プランを提示する「CLASS EXPLORER」仕組みで特別な体験を提供",
+      "source": "NRI Digital CASE",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "交通・不動産・エンタメ",
+      "estimatedMinutes": 5,
+      "industryTag": "運輸・旅行",
       "mechanismTags": [
-        "クロスチャネル戦略",
-        "データ統合"
+        "顧客データ解析",
+        "パーソナライズ提案"
       ],
-      "url": "https://www.incudata.co.jp/casestudy/HHHD.html"
+      "url": "https://www.nri-digital.jp/cases/20210122-4410/"
     },
     {
-      "id": "cc3f36a8e75d5918",
+      "id": "44555de95761c7ed",
+      "category": "honmei",
+      "title": "CRM刷新による応対品質・業務標準化で顧客体験を向上—LIXIL",
+      "excerpt": "CRM導入で問い合わせ履歴を資産化し、迅速かつ精緻な対応と「LIXILだから買いたい」体験をつくる仕組み",
+      "source": "バーチャレクス・コンサルティング",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "住宅・建材",
+      "mechanismTags": [
+        "CRM導入",
+        "問い合わせ資産化"
+      ],
+      "url": "https://www.virtualex.co.jp/case/lixil.html"
+    },
+    {
+      "id": "cbfd8fdd6df6fc7d",
+      "category": "honmei",
+      "title": "顧客対応の標準化と仕組み化で感動体験を実現—日比谷花壇",
+      "excerpt": "コンタクトセンター運営やバックエンドまで仕組み化し、どのチャネルでも一貫したホスピタリティを提供",
+      "source": "日立システムズ導入事例",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "小売・サービス",
+      "mechanismTags": [
+        "業務プロセス見える化",
+        "標準化"
+      ],
+      "url": "https://www.hitachi-systems.com/case/distribution/1601/"
+    },
+    {
+      "id": "ce0912c6f9e015b3",
       "category": "ekkyou",
-      "title": "無印良品のO2O戦略：Instagramとの連携で好みの“部屋体験”を想起させ、ファン化を促進",
-      "excerpt": "SNSで共感される生活シーンを公式サイトへ誘導し、統一感ある体験でファン化を実現するO2O設計",
-      "source": "リテールブランド コレクシアマーケティングケーススタディ",
+      "title": "治験現場の煩雑さを解消するUI／UX設計—NTTデータ「IDEN」",
+      "excerpt": "治験データ収集を支援するIDENで、情報設計の見直しとヒアリングで医師・コーディネーターの操作体験を改善",
+      "source": "bulanco portfolio",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "小売（インテリア）",
+      "estimatedMinutes": 5,
+      "industryTag": "医療",
       "mechanismTags": [
-        "O2O施策",
-        "感情喚起"
+        "情報設計見直し",
+        "ユーザー調査"
       ],
-      "url": "https://marketing-casestudy.com/casestudy/738/"
+      "url": "https://bulanco-spa.sndbx.work/portfolio/interactive-data-entry-navigation/"
     },
     {
-      "id": "dea8d8b82e93b0f0",
-      "category": "teiten",
-      "title": "TikTok×招待制とUI簡素化で継続率1.3倍、SNSアプリ「Jiffcy」成長の鍵",
-      "excerpt": "招待制で治安を保ちつつ、コア機能に絞ったUIで継続率が向上したアプリ成長を語る具体的事例",
-      "source": "アプリマーケティング研究所",
+      "id": "4a645e8a5ebae8eb",
+      "category": "ekkyou",
+      "title": "医療機器UX革新—島津製作所 UX革新グループの取り組み",
+      "excerpt": "3Dプリンタ試作品で操作ハンドルを評価し、現場観察でユーザーの動作適応まで設計に反映した事例",
+      "source": "技術評論社 gihyo.jp",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "アプリ",
+      "estimatedMinutes": 7,
+      "industryTag": "医療機器",
       "mechanismTags": [
-        "招待制設計",
-        "UIの機能絞り込み"
+        "試作品評価",
+        "現場共創"
       ],
-      "url": "https://appmarketinglabo.net/jiffcy-growth/"
+      "url": "https://gihyo.jp/article/2025/11/hcd-net-2025"
     }
   ]
 }

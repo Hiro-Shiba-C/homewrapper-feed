@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.commbox.io/customers/ups-asc-case-study/",
-    "https://www.nipponexpress.com/knowledge/case/integrated-customer-service-and-logistics-operations/",
-    "https://time.com/7345258/reformation-ceo-hali-borenstein-interview/",
-    "https://www.smallmightygroup.com/case-study/retail-service-culture-transformation-case-study/",
-    "https://www.axios.com/sponsored/ai-is-reshaping-how-we-shop-heres-how-brands-can-keep-up",
     "https://www.softwire.com/work/from-service-proposition-to-premium-prototype-in-six-short-weeks",
     "https://sintec.com/case-study/customer-centricity-driving-growth-in-convenience-retail/",
     "https://www.accenture.com/en/case-studies/banking/minna-bank",
@@ -299,14 +294,14 @@
     "https://monstar-lab.com/dx/about/about-servicedesign/",
     "https://www.incudata.co.jp/casestudy/HHHD.html",
     "https://marketing-casestudy.com/casestudy/738/",
-    "https://appmarketinglabo.net/jiffcy-growth/"
+    "https://appmarketinglabo.net/jiffcy-growth/",
+    "https://www.nri-digital.jp/cases/20210122-4410/",
+    "https://www.virtualex.co.jp/case/lixil.html",
+    "https://www.hitachi-systems.com/case/distribution/1601/",
+    "https://bulanco-spa.sndbx.work/portfolio/interactive-data-entry-navigation/",
+    "https://gihyo.jp/article/2025/11/hcd-net-2025"
   ],
   "titles": [
-    "NXが自動車アフターサービスでCSと物流を統合、応答～配送を一本化",
-    "Reformationが構築した“デジタル＋店舗”で実現する特別な試着体験",
-    "スーパーマーケットチェーンにおける人中心の顧客体験改革事例",
-    "SAPが提唱する“エージェント型コマース”とUXの未来",
-    "メディア企業がプレミアム音声体験を6週間でプロトタイプ化した事例",
     "コンビニ小売で実体験からCX改善し売上に直結した事例",
     "Minna Bank：日本初のデジタルネイティブ銀行によるエンドツーエンド体験設計",
     "くらしのマーケット：メッセージ対応＋アプリ誘導で出張サービスUXを劇的改善",
@@ -601,6 +596,11 @@
     "Shake Shackのデジタル注文台導入による待ち時間・混乱の排除設計",
     "阪急阪神ホールディングス、全社横断データ統合によるOne‑to‑Oneマーケティングによって顧客一人ひとりに最適化された体験を実現",
     "無印良品のO2O戦略：Instagramとの連携で好みの“部屋体験”を想起させ、ファン化を促進",
-    "TikTok×招待制とUI簡素化で継続率1.3倍、SNSアプリ「Jiffcy」成長の鍵"
+    "TikTok×招待制とUI簡素化で継続率1.3倍、SNSアプリ「Jiffcy」成長の鍵",
+    "カスタマイズした顧客体験でブランドロイヤリティを向上—日本航空×NRIデジタル",
+    "CRM刷新による応対品質・業務標準化で顧客体験を向上—LIXIL",
+    "顧客対応の標準化と仕組み化で感動体験を実現—日比谷花壇",
+    "治験現場の煩雑さを解消するUI／UX設計—NTTデータ「IDEN」",
+    "医療機器UX革新—島津製作所 UX革新グループの取り組み"
   ]
 }
