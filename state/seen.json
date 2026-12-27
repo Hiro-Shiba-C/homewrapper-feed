@@ -1,7 +1,5 @@
 {
   "urls": [
-    "https://www.softwire.com/work/from-service-proposition-to-premium-prototype-in-six-short-weeks",
-    "https://sintec.com/case-study/customer-centricity-driving-growth-in-convenience-retail/",
     "https://www.accenture.com/en/case-studies/banking/minna-bank",
     "https://appmarketinglabo.net/curama-growth/",
     "https://webtan.impress.co.jp/articles?article_category%5B2755%5D=2755&article_type%5B2743%5D=2743",
@@ -299,11 +297,11 @@
     "https://www.virtualex.co.jp/case/lixil.html",
     "https://www.hitachi-systems.com/case/distribution/1601/",
     "https://bulanco-spa.sndbx.work/portfolio/interactive-data-entry-navigation/",
-    "https://gihyo.jp/article/2025/11/hcd-net-2025"
+    "https://gihyo.jp/article/2025/11/hcd-net-2025",
+    "https://www.bebit-tech.com/en/success-cases/bookoff",
+    "https://emcc-info.net/medical_emc/pdf/25_medical_dx2_0.pdf#page=38"
   ],
   "titles": [
-    "コンビニ小売で実体験からCX改善し売上に直結した事例",
-    "Minna Bank：日本初のデジタルネイティブ銀行によるエンドツーエンド体験設計",
     "くらしのマーケット：メッセージ対応＋アプリ誘導で出張サービスUXを劇的改善",
     "e‑Gov リニューアル：国民と行政をつなぐUXデザイン設計",
     "星野リゾート、従業員裁量とフラット組織でCX向上",
@@ -601,6 +599,8 @@
     "CRM刷新による応対品質・業務標準化で顧客体験を向上—LIXIL",
     "顧客対応の標準化と仕組み化で感動体験を実現—日比谷花壇",
     "治験現場の煩雑さを解消するUI／UX設計—NTTデータ「IDEN」",
-    "医療機器UX革新—島津製作所 UX革新グループの取り組み"
+    "医療機器UX革新—島津製作所 UX革新グループの取り組み",
+    "BOOKOFF、“UX Growth Ops”でオンラインとオフライン融合しフォームCVR 131%改善事例",
+    "下田眼科、RFIDで診察工程の待ち人数を可視化し顧客満足と生産性を向上"
   ]
 }
