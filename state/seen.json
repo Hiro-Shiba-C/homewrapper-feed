@@ -1,11 +1,5 @@
 {
   "urls": [
-    "https://www.accenture.com/en/case-studies/banking/minna-bank",
-    "https://appmarketinglabo.net/curama-growth/",
-    "https://webtan.impress.co.jp/articles?article_category%5B2755%5D=2755&article_type%5B2743%5D=2743",
-    "https://crexgroup.com/ja/marketing/crm-sales/cx-improvement-case-studies/",
-    "https://www.ctc-g.co.jp/bestengine/article/2021/0511b_01.html",
-    "https://appmarketinglabo.net/clear-marketing/",
     "https://www.concentinc.jp/works/jre_designseminar_202503/",
     "https://contentsquare.com/ja-ja/customers/golf-digest-online/",
     "https://appmarketinglabo.net/（2025.9.22 SUZURI 成長施策 記事）",
@@ -299,15 +293,15 @@
     "https://bulanco-spa.sndbx.work/portfolio/interactive-data-entry-navigation/",
     "https://gihyo.jp/article/2025/11/hcd-net-2025",
     "https://www.bebit-tech.com/en/success-cases/bookoff",
-    "https://emcc-info.net/medical_emc/pdf/25_medical_dx2_0.pdf#page=38"
+    "https://emcc-info.net/medical_emc/pdf/25_medical_dx2_0.pdf#page=38",
+    "https://www.netstars.co.jp/blog/9185/",
+    "https://www.businessinsider.jp/article/233233/",
+    "https://toyokeizai.net/articles/-/321526",
+    "https://corp.shinryo.jp/ec_images/webcatalogmebis35.pdf#page=8",
+    "https://ytkhamaoka.sakura.ne.jp/pages/GRAD_14/4akao.pdf#page=12",
+    "https://appmarketinglabo.net/list/ (該当記事)"
   ],
   "titles": [
-    "くらしのマーケット：メッセージ対応＋アプリ誘導で出張サービスUXを劇的改善",
-    "e‑Gov リニューアル：国民と行政をつなぐUXデザイン設計",
-    "星野リゾート、従業員裁量とフラット組織でCX向上",
-    "ANA CX基盤：デジタルとリアルを統合したストリーミングエンジン",
-    "広告費ゼロでグローバル展開：ノート投稿アプリ「Clear」の現地インターン施策",
-    "JR東日本：カスタマージャーニーマップマネジメントで組織的にCXを高める",
     "Contentsquare × ゴルフダイジェスト・オンライン：UX改善サイクルを高速化",
     "ハードルを下げたらアイテムの新規作成者数がデイリーで2倍に—「SUZURI」の成長施策",
     "「続ける理由」を訴求したら広告経由の継続率が約2倍に—コスメアプリLIPS",
@@ -601,6 +595,12 @@
     "治験現場の煩雑さを解消するUI／UX設計—NTTデータ「IDEN」",
     "医療機器UX革新—島津製作所 UX革新グループの取り組み",
     "BOOKOFF、“UX Growth Ops”でオンラインとオフライン融合しフォームCVR 131%改善事例",
-    "下田眼科、RFIDで診察工程の待ち人数を可視化し顧客満足と生産性を向上"
+    "下田眼科、RFIDで診察工程の待ち人数を可視化し顧客満足と生産性を向上",
+    "学食の列が消えた“並ばない設計”：新潟医療福祉大学学食セルフオーダー事例",
+    "通信業界のデジタル店舗で安心と選択を両立させた体験設計",
+    "三井住友カードのCX推進が生んだ“電話いらず”の顧客体験",
+    "クリニック待ち時間ゼロへ“まちみる”の軽量デザイン",
+    "病院の待ち時間を55％短縮した電子カルテ連動掲示型可視化",
+    "売上66億円の「北欧、暮らしの道具店」アプリを支えるUXリサーチのコツ"
   ]
 }
