@@ -1,95 +1,80 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "15baf078ee42c108",
+      "id": "ea2461c0b5e136c1",
       "category": "honmei",
-      "title": "学食の列が消えた“並ばない設計”：新潟医療福祉大学学食セルフオーダー事例",
-      "excerpt": "QRコード＋モバイルオーダー導入により最大30分待ちが5分に。導入初期の工夫や周知運用まで具体的に紹介。",
-      "source": "NETSTARS BLOG",
+      "title": "SK‑II「Skin Destiny Concierge」アプリで美容カウンセラーの管理業務を40分短縮、顧客体験向上",
+      "excerpt": "美容カウンセラー用アプリが顧客対応と事務作業を統合し、多忙な業務を削減、対話に集中できる仕組みを構築。",
+      "source": "Project: SK‑II Skin Destiny Concierge",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "教育・大学食堂",
+      "industryTag": "化粧品",
       "mechanismTags": [
-        "セルフオーダー導入",
-        "待ち時間短縮"
+        "業務デジタル統合",
+        "顧客対応効率化"
       ],
-      "url": "https://www.netstars.co.jp/blog/9185/"
+      "url": "https://congbakpao.com/project-sk-ii-skin-destiny-concierge"
     },
     {
-      "id": "afc558fb9001e8d7",
+      "id": "c9eb0ec633eb7b79",
       "category": "honmei",
-      "title": "通信業界のデジタル店舗で安心と選択を両立させた体験設計",
-      "excerpt": "ワークショップでプロトタイプ検証を重ね、タブレットとスタッフの融合で“安心感”と“自主判断”のある契約体験を実現。",
-      "source": "Business Insider Japan",
+      "title": "キューサイ、Contentsquare活用でECジャーニー分析→UI改善し誤タップ10分の1に",
+      "excerpt": "ECサイトの動線分析とセッションリプレイでUI課題を特定し、誤タップ減少とCVR向上に成功したCX改善事例。",
+      "source": "MarTechLab（マーテックラボ）",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "通信",
+      "industryTag": "eコマース",
       "mechanismTags": [
-        "プロトタイプによる共創",
-        "デジタル店舗構築"
+        "行動分析によるUI改善",
+        "データ駆動改善"
       ],
-      "url": "https://www.businessinsider.jp/article/233233/"
+      "url": "https://martechlab.gaprise.jp/archives/contentsquare/dxclub-qsai/"
     },
     {
-      "id": "cb832cff69e3df10",
-      "category": "honmei",
-      "title": "三井住友カードのCX推進が生んだ“電話いらず”の顧客体験",
-      "excerpt": "カスタマージャーニーに沿ったMA活用で申込転換率向上、電話応対削減やコスト効率化を実現した仕組みが具体的に分かる。",
-      "source": "東洋経済オンライン",
-      "format": "article",
-      "estimatedMinutes": 7,
-      "industryTag": "金融",
-      "mechanismTags": [
-        "マーケティングオートメーション",
-        "チャネル横断CX設計"
-      ],
-      "url": "https://toyokeizai.net/articles/-/321526"
-    },
-    {
-      "id": "e4fa2175cc008629",
+      "id": "486823fdf3710096",
       "category": "ekkyou",
-      "title": "クリニック待ち時間ゼロへ“まちみる”の軽量デザイン",
-      "excerpt": "アプリ不要・個人情報不要で待ち状況を可視化し、軽量設計で医療現場の混雑軽減と安心を支える仕組み。",
-      "source": "シンリョウ PDF",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "医療",
-      "mechanismTags": [
-        "待ち時間可視化",
-        "ライト設計"
-      ],
-      "url": "https://corp.shinryo.jp/ec_images/webcatalogmebis35.pdf#page=8"
-    },
-    {
-      "id": "5c65000b8c264cc3",
-      "category": "ekkyou",
-      "title": "病院の待ち時間を55％短縮した電子カルテ連動掲示型可視化",
-      "excerpt": "電子カルテと掲示板で待ち時間を可視化。患者が目安を知れ、病院全体で待ち時間が55％も削減された。",
-      "source": "修論資料",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "医療",
-      "mechanismTags": [
-        "待ち時間可視化",
-        "情報共有"
-      ],
-      "url": "https://ytkhamaoka.sakura.ne.jp/pages/GRAD_14/4akao.pdf#page=12"
-    },
-    {
-      "id": "a4d80be447252071",
-      "category": "teiten",
-      "title": "売上66億円の「北欧、暮らしの道具店」アプリを支えるUXリサーチのコツ",
-      "excerpt": "数十億円売上のアプリで、データだけでは得られない“顧客理解”を支えるUXリサーチが事業成長に直結した事例。",
+      "title": "暮らしのマーケット、アプリ誘導ステップでリピートと単価改善",
+      "excerpt": "予約後にアプリダウンロードをステップ表示で促し、リピート率とエンゲージメントを高めたマーケットプレイス設計。",
       "source": "アプリマーケティング研究所",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "Eコマース",
+      "estimatedMinutes": 5,
+      "industryTag": "サービス（生活支援）",
       "mechanismTags": [
-        "UXリサーチ深化",
-        "顧客理解"
+        "ステップ誘導設計",
+        "リピート導線強化"
       ],
-      "url": "https://appmarketinglabo.net/list/ (該当記事)"
+      "url": "https://appmarketinglabo.net/curama-growth/"
+    },
+    {
+      "id": "3a81eea26adef6cf",
+      "category": "ekkyou",
+      "title": "mikan、利用シーン想起型リマインダーで継続率向上",
+      "excerpt": "「通勤」「昼休み」など生活シーンを意識したリマインダー設定で学習継続率を大きく改善したUX設計。",
+      "source": "アプリマーケティング研究所",
+      "format": "article",
+      "estimatedMinutes": 4,
+      "industryTag": "教育・語学",
+      "mechanismTags": [
+        "習慣想起型通知",
+        "継続体験設計"
+      ],
+      "url": "https://appmarketinglabo.net/mikan-kaizen/"
+    },
+    {
+      "id": "b361b88d55e0075d",
+      "category": "ekkyou",
+      "title": "TOKYOGASのmyTOKYOGAS、ペーパーレス検針票UX設計",
+      "excerpt": "オンラインインタビューと複数契約種別の表示検証を重ね、紙媒体からペーパーレスへの移行をUX中心に進めた取り組み。",
+      "source": "Cocoda",
+      "format": "article",
+      "estimatedMinutes": 5,
+      "industryTag": "公共・インフラ",
+      "mechanismTags": [
+        "ペーパーレスUX設計",
+        "画面パターン検証"
+      ],
+      "url": "https://cocoda.design/keitah/p/p3b65fb795ca8"
     }
   ]
 }

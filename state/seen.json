@@ -1,10 +1,5 @@
 {
   "urls": [
-    "https://www.concentinc.jp/works/jre_designseminar_202503/",
-    "https://contentsquare.com/ja-ja/customers/golf-digest-online/",
-    "https://appmarketinglabo.net/（2025.9.22 SUZURI 成長施策 記事）",
-    "https://appmarketinglabo.net/（2025.9.8 LIPS 継続率 記事）",
-    "https://www.underworks.co.jp/case/a001",
     "https://www.digital.go.jp/resources/user-centered-approach-guidebook/case-study",
     "https://artory.co.jp/casestudy/271",
     "https://go.contentsquare.com/ja/customer-stories",
@@ -299,14 +294,14 @@
     "https://toyokeizai.net/articles/-/321526",
     "https://corp.shinryo.jp/ec_images/webcatalogmebis35.pdf#page=8",
     "https://ytkhamaoka.sakura.ne.jp/pages/GRAD_14/4akao.pdf#page=12",
-    "https://appmarketinglabo.net/list/ (該当記事)"
+    "https://appmarketinglabo.net/list/ (該当記事)",
+    "https://congbakpao.com/project-sk-ii-skin-destiny-concierge",
+    "https://martechlab.gaprise.jp/archives/contentsquare/dxclub-qsai/",
+    "https://appmarketinglabo.net/curama-growth/",
+    "https://appmarketinglabo.net/mikan-kaizen/",
+    "https://cocoda.design/keitah/p/p3b65fb795ca8"
   ],
   "titles": [
-    "Contentsquare × ゴルフダイジェスト・オンライン：UX改善サイクルを高速化",
-    "ハードルを下げたらアイテムの新規作成者数がデイリーで2倍に—「SUZURI」の成長施策",
-    "「続ける理由」を訴求したら広告経由の継続率が約2倍に—コスメアプリLIPS",
-    "百貨店のWebリニューアルでO2O戦略を強化し顧客体験を向上",
-    "行政の「利用者視点」デジタル事例集（デジタル庁）",
     "予約の瞬間から“特別な体験”が始まる対話型UIによる写真撮影サービス事例",
     "Contentsquareによる「ロストジャーニー」可視化でCX改善",
     "matoca：LINEで順番待ち業務を見える化し待ち時間の負担を軽減",
@@ -601,6 +596,11 @@
     "三井住友カードのCX推進が生んだ“電話いらず”の顧客体験",
     "クリニック待ち時間ゼロへ“まちみる”の軽量デザイン",
     "病院の待ち時間を55％短縮した電子カルテ連動掲示型可視化",
-    "売上66億円の「北欧、暮らしの道具店」アプリを支えるUXリサーチのコツ"
+    "売上66億円の「北欧、暮らしの道具店」アプリを支えるUXリサーチのコツ",
+    "SK‑II「Skin Destiny Concierge」アプリで美容カウンセラーの管理業務を40分短縮、顧客体験向上",
+    "キューサイ、Contentsquare活用でECジャーニー分析→UI改善し誤タップ10分の1に",
+    "暮らしのマーケット、アプリ誘導ステップでリピートと単価改善",
+    "mikan、利用シーン想起型リマインダーで継続率向上",
+    "TOKYOGASのmyTOKYOGAS、ペーパーレス検針票UX設計"
   ]
 }
