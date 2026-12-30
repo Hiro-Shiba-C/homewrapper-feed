@@ -1,80 +1,65 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "id": "ea2461c0b5e136c1",
+      "id": "7f7256f4ef509c56",
       "category": "honmei",
-      "title": "SK‑II「Skin Destiny Concierge」アプリで美容カウンセラーの管理業務を40分短縮、顧客体験向上",
-      "excerpt": "美容カウンセラー用アプリが顧客対応と事務作業を統合し、多忙な業務を削減、対話に集中できる仕組みを構築。",
-      "source": "Project: SK‑II Skin Destiny Concierge",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "化粧品",
-      "mechanismTags": [
-        "業務デジタル統合",
-        "顧客対応効率化"
-      ],
-      "url": "https://congbakpao.com/project-sk-ii-skin-destiny-concierge"
-    },
-    {
-      "id": "c9eb0ec633eb7b79",
-      "category": "honmei",
-      "title": "キューサイ、Contentsquare活用でECジャーニー分析→UI改善し誤タップ10分の1に",
-      "excerpt": "ECサイトの動線分析とセッションリプレイでUI課題を特定し、誤タップ減少とCVR向上に成功したCX改善事例。",
-      "source": "MarTechLab（マーテックラボ）",
+      "title": "UI/UX改善の工数をAIで劇的短縮しCVR 約26％向上—GDOの仕組みづくり",
+      "excerpt": "GDOがContentsquareとAI ClaudeをAPI連携し、分析〜改善提案の工程を標準化。工数を40時間→約4時間に短縮し、CVR 26%向上",
+      "source": "MarTechLab",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "eコマース",
+      "industryTag": "EC・予約",
       "mechanismTags": [
-        "行動分析によるUI改善",
+        "DX自動化",
         "データ駆動改善"
       ],
-      "url": "https://martechlab.gaprise.jp/archives/contentsquare/dxclub-qsai/"
+      "url": "https://martechlab.gaprise.jp/archives/interview/golfdigest_claude/"
     },
     {
-      "id": "486823fdf3710096",
-      "category": "ekkyou",
-      "title": "暮らしのマーケット、アプリ誘導ステップでリピートと単価改善",
-      "excerpt": "予約後にアプリダウンロードをステップ表示で促し、リピート率とエンゲージメントを高めたマーケットプレイス設計。",
-      "source": "アプリマーケティング研究所",
+      "id": "bda43ef95ee082b0",
+      "category": "honmei",
+      "title": "東京ガスがtoitta導入で全社リサーチハブ構築、工数削減とUX改善を両立",
+      "excerpt": "ユーザーインタビューの分析・共有にtoittaを導入し、分析工数を圧縮。リサーチ内製化とナレッジ共有の仕組みを実現",
+      "source": "toitta case",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "サービス（生活支援）",
+      "industryTag": "エネルギー・リサーチ",
       "mechanismTags": [
-        "ステップ誘導設計",
-        "リピート導線強化"
+        "リサーチ自動化",
+        "ナレッジ共有"
       ],
-      "url": "https://appmarketinglabo.net/curama-growth/"
+      "url": "https://ja.toitta.com/cases/tokyogas/"
     },
     {
-      "id": "3a81eea26adef6cf",
+      "id": "4271c8139dddf5c1",
       "category": "ekkyou",
-      "title": "mikan、利用シーン想起型リマインダーで継続率向上",
-      "excerpt": "「通勤」「昼休み」など生活シーンを意識したリマインダー設定で学習継続率を大きく改善したUX設計。",
-      "source": "アプリマーケティング研究所",
+      "title": "住宅建材ECにネット発注＋要望反映体制を構築し顧客体験を革新—中堅建材C社",
+      "excerpt": "施主も使いやすいネット注文と見積提示、問い合わせ分析→業務設計改善により、需要の顕在化と事業構造の深化を実現",
+      "source": "PwC Japan Emerging Technology Insights",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "教育・語学",
+      "estimatedMinutes": 6,
+      "industryTag": "建材・建設",
       "mechanismTags": [
-        "習慣想起型通知",
-        "継続体験設計"
+        "業務設計連携",
+        "問い合わせ起点改善"
       ],
-      "url": "https://appmarketinglabo.net/mikan-kaizen/"
+      "url": "https://www.pwc.com/jp/ja/services/consulting/intelligence/assets/pdf/emerging-technology-insights260603.pdf#page=4"
     },
     {
-      "id": "b361b88d55e0075d",
+      "id": "8391121b43710725",
       "category": "ekkyou",
-      "title": "TOKYOGASのmyTOKYOGAS、ペーパーレス検針票UX設計",
-      "excerpt": "オンラインインタビューと複数契約種別の表示検証を重ね、紙媒体からペーパーレスへの移行をUX中心に進めた取り組み。",
-      "source": "Cocoda",
+      "title": "パナソニックがリサーチコスト低減で“リサーチの民主化”を推進",
+      "excerpt": "パナソニック オートモーティブシステムズがセルフ顧客調査ツール導入でリサーチコスト低減し、社内でリサーチ実施を日常化",
+      "source": "ユニーリサーチ導入事例",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "公共・インフラ",
+      "industryTag": "モビリティ・自動車",
       "mechanismTags": [
-        "ペーパーレスUX設計",
-        "画面パターン検証"
+        "リサーチ民主化",
+        "セルフ調査"
       ],
-      "url": "https://cocoda.design/keitah/p/p3b65fb795ca8"
+      "url": "https://unii-research.com/business/case/panasonic-automotive/"
     }
   ]
 }
