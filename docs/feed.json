@@ -1,65 +1,65 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
-      "id": "7f7256f4ef509c56",
-      "category": "honmei",
-      "title": "UI/UX改善の工数をAIで劇的短縮しCVR 約26％向上—GDOの仕組みづくり",
-      "excerpt": "GDOがContentsquareとAI ClaudeをAPI連携し、分析〜改善提案の工程を標準化。工数を40時間→約4時間に短縮し、CVR 26%向上",
-      "source": "MarTechLab",
+      "id": "73bd1ecc22e0f91b",
+      "category": "ekkyou",
+      "title": "スターバックス、配送でも店舗体験を再現",
+      "excerpt": "配送に熟練スタッフを使い、待ち時間や品質をあえて高コストでも体験として担保した仕組み",
+      "source": "やました／AFTER DIGITAL 2 UXと自由",
       "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "EC・予約",
+      "estimatedMinutes": 4,
+      "industryTag": "飲食／デリバリー",
       "mechanismTags": [
-        "DX自動化",
-        "データ駆動改善"
+        "体験の再現",
+        "配送スタッフ教育"
       ],
-      "url": "https://martechlab.gaprise.jp/archives/interview/golfdigest_claude/"
+      "url": "https://note.com/maelop/n/n43edace0da1d"
     },
     {
-      "id": "bda43ef95ee082b0",
-      "category": "honmei",
-      "title": "東京ガスがtoitta導入で全社リサーチハブ構築、工数削減とUX改善を両立",
-      "excerpt": "ユーザーインタビューの分析・共有にtoittaを導入し、分析工数を圧縮。リサーチ内製化とナレッジ共有の仕組みを実現",
-      "source": "toitta case",
+      "id": "052b8f9bcb04fb59",
+      "category": "ekkyou",
+      "title": "行政サービスにサービスデザイン思考の適用",
+      "excerpt": "オンライン申請から職員対応まで、市民と職員双方の体験をひととして再設計する仕組み設計",
+      "source": "仙台市DX計画資料",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "エネルギー・リサーチ",
+      "industryTag": "行政",
       "mechanismTags": [
-        "リサーチ自動化",
-        "ナレッジ共有"
+        "サービスデザイン思考",
+        "オンライン／オフライン統合"
       ],
-      "url": "https://ja.toitta.com/cases/tokyogas/"
+      "url": "https://www.city.sendai.jp/system/shise/security/johoka/documents/dxplan20242026.pdf"
     },
     {
-      "id": "4271c8139dddf5c1",
+      "id": "05dcadf60fb3a8ea",
       "category": "ekkyou",
-      "title": "住宅建材ECにネット発注＋要望反映体制を構築し顧客体験を革新—中堅建材C社",
-      "excerpt": "施主も使いやすいネット注文と見積提示、問い合わせ分析→業務設計改善により、需要の顕在化と事業構造の深化を実現",
-      "source": "PwC Japan Emerging Technology Insights",
+      "title": "Shake Shack、公園店舗でアプリUX改善による待ちと混乱の解消",
+      "excerpt": "注文から受け取りまでの店内動線をリサーチで可視化し、アプリを通じた待ち時間短縮を実現",
+      "source": "モンスターラボ",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "建材・建設",
+      "industryTag": "観光／飲食",
       "mechanismTags": [
-        "業務設計連携",
-        "問い合わせ起点改善"
+        "待ち時間の再設計",
+        "デジタルツール導入"
       ],
-      "url": "https://www.pwc.com/jp/ja/services/consulting/intelligence/assets/pdf/emerging-technology-insights260603.pdf#page=4"
+      "url": "https://monstar-lab.com/dx/portfolio/case_shake‑shack/"
     },
     {
-      "id": "8391121b43710725",
-      "category": "ekkyou",
-      "title": "パナソニックがリサーチコスト低減で“リサーチの民主化”を推進",
-      "excerpt": "パナソニック オートモーティブシステムズがセルフ顧客調査ツール導入でリサーチコスト低減し、社内でリサーチ実施を日常化",
-      "source": "ユニーリサーチ導入事例",
+      "id": "38c9088afa27a52a",
+      "category": "teiten",
+      "title": "スムーズ、店舗UXリサーチで利用件数1.2倍に",
+      "excerpt": "UXリサーチ起点で店舗施策（ポップ配置等）試作→検証し、利用件数向上の仕組みを構築",
+      "source": "アプリマーケティング研究所",
       "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "モビリティ・自動車",
+      "estimatedMinutes": 4,
+      "industryTag": "アプリマーケティング",
       "mechanismTags": [
-        "リサーチ民主化",
-        "セルフ調査"
+        "UXリサーチ導入",
+        "試作品活用"
       ],
-      "url": "https://unii-research.com/business/case/panasonic-automotive/"
+      "url": "https://markelabo.com/ (ポップ配置 スムーズ 利用件数1.2倍 など検索)"
     }
   ]
 }
