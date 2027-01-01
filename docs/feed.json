@@ -1,65 +1,75 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
-      "id": "73bd1ecc22e0f91b",
-      "category": "ekkyou",
-      "title": "スターバックス、配送でも店舗体験を再現",
-      "excerpt": "配送に熟練スタッフを使い、待ち時間や品質をあえて高コストでも体験として担保した仕組み",
-      "source": "やました／AFTER DIGITAL 2 UXと自由",
-      "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "飲食／デリバリー",
-      "mechanismTags": [
-        "体験の再現",
-        "配送スタッフ教育"
-      ],
-      "url": "https://note.com/maelop/n/n43edace0da1d"
-    },
-    {
-      "id": "052b8f9bcb04fb59",
-      "category": "ekkyou",
-      "title": "行政サービスにサービスデザイン思考の適用",
-      "excerpt": "オンライン申請から職員対応まで、市民と職員双方の体験をひととして再設計する仕組み設計",
-      "source": "仙台市DX計画資料",
-      "format": "article",
-      "estimatedMinutes": 5,
-      "industryTag": "行政",
-      "mechanismTags": [
-        "サービスデザイン思考",
-        "オンライン／オフライン統合"
-      ],
-      "url": "https://www.city.sendai.jp/system/shise/security/johoka/documents/dxplan20242026.pdf"
-    },
-    {
-      "id": "05dcadf60fb3a8ea",
-      "category": "ekkyou",
-      "title": "Shake Shack、公園店舗でアプリUX改善による待ちと混乱の解消",
-      "excerpt": "注文から受け取りまでの店内動線をリサーチで可視化し、アプリを通じた待ち時間短縮を実現",
-      "source": "モンスターラボ",
+      "id": "5df196dacffca514",
+      "category": "honmei",
+      "title": "lululemon、Unwrap.aiでクロスチャネル顧客フィードバックを統合し返品プロセスUXの課題を事前に解消した事例",
+      "excerpt": "Unwrap.aiでサポートチケット・レビュー・SNSの声を統一分析し、返品フローのUXバグを早期発見・修正した",
+      "source": "Unwrap.ai case study",
       "format": "article",
       "estimatedMinutes": 6,
-      "industryTag": "観光／飲食",
+      "industryTag": "リテール",
       "mechanismTags": [
-        "待ち時間の再設計",
-        "デジタルツール導入"
+        "クロスチャネルフィードバック統合"
       ],
-      "url": "https://monstar-lab.com/dx/portfolio/case_shake‑shack/"
+      "url": "https://www.unwrap.ai/case-studies/lululemon"
     },
     {
-      "id": "38c9088afa27a52a",
-      "category": "teiten",
-      "title": "スムーズ、店舗UXリサーチで利用件数1.2倍に",
-      "excerpt": "UXリサーチ起点で店舗施策（ポップ配置等）試作→検証し、利用件数向上の仕組みを構築",
-      "source": "アプリマーケティング研究所",
+      "id": "a608ebddbe65a3c4",
+      "category": "honmei",
+      "title": "Blue Nile、Motivational UX™でオンラインジュエリー購入体験をパーソナル化しCVR向上",
+      "excerpt": "Motivational UX™で購入導線を支えるデザイン言語・検索フィルター・コンテンツを再設計し、信頼感とCVR向上に寄与",
+      "source": "Luxoft case study",
       "format": "article",
-      "estimatedMinutes": 4,
-      "industryTag": "アプリマーケティング",
+      "estimatedMinutes": 5,
+      "industryTag": "リテール",
       "mechanismTags": [
-        "UXリサーチ導入",
-        "試作品活用"
+        "パーソナライズ接客設計"
       ],
-      "url": "https://markelabo.com/ (ポップ配置 スムーズ 利用件数1.2倍 など検索)"
+      "url": "https://www.luxoft.com/case-studies/redesigning-blue-nile-s-customer-experience-with-motivational-ux"
+    },
+    {
+      "id": "a1634373487b7256",
+      "category": "honmei",
+      "title": "Starbucks、アプリUX改善でロイヤルティ会員を67％増加させたCX強化の仕組み",
+      "excerpt": "UXリサーチで94のペインポイント抽出し、カスタマイズ・お気に入り登録など改善しアプリ体験と会員数増を両立",
+      "source": "Inviqa case study",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "飲食",
+      "mechanismTags": [
+        "クロスファンクショナルUXチーム"
+      ],
+      "url": "https://inviqa.com/case-studies/starbucks"
+    },
+    {
+      "id": "84c65c47b869b925",
+      "category": "ekkyou",
+      "title": "Nespresso、Contentsquareでサイトの摩擦を可視化し600％ROI・売上600万ドル増とCVR向上",
+      "excerpt": "Zoning分析でUXボトルネックを明確化し、ナビ最適化で600％ROI・CVR20‑30％向上・600万ドル売上増",
+      "source": "Contentsquare video case study",
+      "format": "video",
+      "estimatedMinutes": 4,
+      "industryTag": "小売",
+      "mechanismTags": [
+        "ゾーニング分析によるUX可視化"
+      ],
+      "url": "https://www.youtube.com/watch?v=itcw1_EZ7Bo"
+    },
+    {
+      "id": "c15355853ae7ad0c",
+      "category": "ekkyou",
+      "title": "Sandvik、テキスト分析とフィードバックでサポートUX改善を組織意思決定に組み込んだCX推進",
+      "excerpt": "顧客フィードバックとテキスト分析でロイヤルティと満足のドライバーを特定し、サポート体験を構造的に改善",
+      "source": "Resonate case study",
+      "format": "article",
+      "estimatedMinutes": 6,
+      "industryTag": "製造業",
+      "mechanismTags": [
+        "テキスト分析での洞察活用"
+      ],
+      "url": "https://www.resonate.cx/wp-content/uploads/2021/10/Resonate-Case-Study-Sandvik.pdf"
     }
   ]
 }
