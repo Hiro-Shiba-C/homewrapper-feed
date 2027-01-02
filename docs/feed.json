@@ -1,75 +1,65 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "items": [
     {
-      "id": "5df196dacffca514",
+      "id": "8ad4263b42204aa0",
       "category": "honmei",
-      "title": "lululemon、Unwrap.aiでクロスチャネル顧客フィードバックを統合し返品プロセスUXの課題を事前に解消した事例",
-      "excerpt": "Unwrap.aiでサポートチケット・レビュー・SNSの声を統一分析し、返品フローのUXバグを早期発見・修正した",
-      "source": "Unwrap.ai case study",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "リテール",
-      "mechanismTags": [
-        "クロスチャネルフィードバック統合"
-      ],
-      "url": "https://www.unwrap.ai/case-studies/lululemon"
-    },
-    {
-      "id": "a608ebddbe65a3c4",
-      "category": "honmei",
-      "title": "Blue Nile、Motivational UX™でオンラインジュエリー購入体験をパーソナル化しCVR向上",
-      "excerpt": "Motivational UX™で購入導線を支えるデザイン言語・検索フィルター・コンテンツを再設計し、信頼感とCVR向上に寄与",
-      "source": "Luxoft case study",
+      "title": "ペットフード定期購買：transactional→emotionalへUX変革でLTV向上",
+      "excerpt": "技術基盤整備と感情価値を軸にUXを再構築し、顧客ポータルをトランザクションから感情体験へ進化させリピートとLTVを増大",
+      "source": "AND Digital case study",
       "format": "article",
       "estimatedMinutes": 5,
-      "industryTag": "リテール",
+      "industryTag": "ペット・購買サービス",
       "mechanismTags": [
-        "パーソナライズ接客設計"
+        "エモーショナルUX",
+        "デザインシステム"
       ],
-      "url": "https://www.luxoft.com/case-studies/redesigning-blue-nile-s-customer-experience-with-motivational-ux"
+      "url": "https://www.and.digital/our-work/increasing-customer-lifetime-value-with-new-digital-user-experiences"
     },
     {
-      "id": "a1634373487b7256",
-      "category": "honmei",
-      "title": "Starbucks、アプリUX改善でロイヤルティ会員を67％増加させたCX強化の仕組み",
-      "excerpt": "UXリサーチで94のペインポイント抽出し、カスタマイズ・お気に入り登録など改善しアプリ体験と会員数増を両立",
-      "source": "Inviqa case study",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "飲食",
-      "mechanismTags": [
-        "クロスファンクショナルUXチーム"
-      ],
-      "url": "https://inviqa.com/case-studies/starbucks"
-    },
-    {
-      "id": "84c65c47b869b925",
+      "id": "9ea7278a501d8794",
       "category": "ekkyou",
-      "title": "Nespresso、Contentsquareでサイトの摩擦を可視化し600％ROI・売上600万ドル増とCVR向上",
-      "excerpt": "Zoning分析でUXボトルネックを明確化し、ナビ最適化で600％ROI・CVR20‑30％向上・600万ドル売上増",
-      "source": "Contentsquare video case study",
-      "format": "video",
-      "estimatedMinutes": 4,
-      "industryTag": "小売",
+      "title": "FabFitFun、物流最適化で急成長時も高品質体験を維持",
+      "excerpt": "箱サイズ最適化や季節労働適用、明確な顧客コミュニケーションで、高成長期にも物流UXを維持し顧客満足を実現",
+      "source": "EasyPost Podcast",
+      "format": "podcast",
+      "estimatedMinutes": 37,
+      "industryTag": "物流・小売",
       "mechanismTags": [
-        "ゾーニング分析によるUX可視化"
+        "カートン最適化",
+        "労働スケーリング"
       ],
-      "url": "https://www.youtube.com/watch?v=itcw1_EZ7Bo"
+      "url": "https://www.easypost.com/podcast/scaling-logistics-to-deliver-an-unforgettable-customer-experience/"
     },
     {
-      "id": "c15355853ae7ad0c",
+      "id": "d72eb0e914f00e68",
       "category": "ekkyou",
-      "title": "Sandvik、テキスト分析とフィードバックでサポートUX改善を組織意思決定に組み込んだCX推進",
-      "excerpt": "顧客フィードバックとテキスト分析でロイヤルティと満足のドライバーを特定し、サポート体験を構造的に改善",
-      "source": "Resonate case study",
-      "format": "article",
-      "estimatedMinutes": 6,
-      "industryTag": "製造業",
+      "title": "TOMRA、自動返金機器の現場UXと運用統合で稼働品質を向上",
+      "excerpt": "複数システムの統合→“ゴールデンステート”設計→社内巻き込みで現場操作性と稼働率向上を達成したサービス改善の裏側",
+      "source": "Wave AI Podcast",
+      "format": "podcast",
+      "estimatedMinutes": 49,
+      "industryTag": "リサイクル・設備サービス",
       "mechanismTags": [
-        "テキスト分析での洞察活用"
+        "現場統合システム",
+        "AI運用"
       ],
-      "url": "https://www.resonate.cx/wp-content/uploads/2021/10/Resonate-Case-Study-Sandvik.pdf"
+      "url": "https://pod.wave.co/podcast/experts-of-experience/the-trick-to-aligning-tech-people-process-for-operational-success-ec2f17d0"
+    },
+    {
+      "id": "fc49b5bb24d6ed28",
+      "category": "ekkyou",
+      "title": "Prologis、物流施設に“REXマネージャー”導入しB2B CXを深化",
+      "excerpt": "物流不動産に顧客成功機軸の“REXマネージャー”を配置し、AIと顧客感情解析で危機管理と長期価値に対応する仕組みへ進化",
+      "source": "The Modern Customer Podcast",
+      "format": "podcast",
+      "estimatedMinutes": 30,
+      "industryTag": "物流不動産",
+      "mechanismTags": [
+        "CX専門職配置",
+        "AIによる先読み"
+      ],
+      "url": "https://www.blakemichellemorgan.com/podcast/b2b-cx-at-scale-inside-the-worlds-largest-logistics-real-estate-network/"
     }
   ]
 }
